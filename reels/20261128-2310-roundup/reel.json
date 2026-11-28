@@ -1,0 +1,108 @@
+{
+  "id": "20261128-2310-roundup",
+  "covers": [
+    "20261128-2004-sungtae-postmen-the-more-you-love-mv",
+    "20261128-2004-kimjaewon-line1-teaser",
+    "20261128-2004-imgayoung-be-happier-than-me-mv"
+  ],
+  "order_hooks": [
+    4.0,
+    3.0,
+    2.0
+  ],
+  "music": {
+    "audio_id": "622819303274042",
+    "title": "Good Time",
+    "display_artist": "Alex Blue"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "music_search": [
+    {
+      "query": "SUNGTAE The more you love",
+      "results": []
+    },
+    {
+      "query": "SUNGTAE",
+      "results": []
+    },
+    {
+      "query": "KIM JAE WON Line1",
+      "results": []
+    },
+    {
+      "query": "KIM JAE WON",
+      "results": []
+    },
+    {
+      "query": "Im Ga Young Be Happier Than Me",
+      "results": []
+    },
+    {
+      "query": "Im Ga Young",
+      "results": [
+        {
+          "audio_id": "2371659366443335",
+          "title": "Good Day",
+          "display_artist": "COACH"
+        },
+        {
+          "audio_id": "2257207031127327",
+          "title": "It's Okay",
+          "display_artist": "Ruby Amanfu"
+        },
+        {
+          "audio_id": "1043917344672967",
+          "title": "Pop It",
+          "display_artist": "Giulio Cercato"
+        },
+        {
+          "audio_id": "2395559753958387",
+          "title": "Walking On A Dream",
+          "display_artist": "Giulio Cercato"
+        },
+        {
+          "audio_id": "2616435871950254",
+          "title": "Just Like You",
+          "display_artist": "Dawn Beyer"
+        }
+      ]
+    },
+    {
+      "query": "kpop",
+      "results": [
+        {
+          "audio_id": "622819303274042",
+          "title": "Good Time",
+          "display_artist": "Alex Blue"
+        },
+        {
+          "audio_id": "476469597922928",
+          "title": "Rock It",
+          "display_artist": "Tony Dark Eyes"
+        },
+        {
+          "audio_id": "897193789954241",
+          "title": "Carnaval (Instrumental)",
+          "display_artist": "Sara Jaramillo"
+        },
+        {
+          "audio_id": "908369400924600",
+          "title": "Melt",
+          "display_artist": "YUNGDAN"
+        },
+        {
+          "audio_id": "2120570715052169",
+          "title": "Shibuya (Instrumental)",
+          "display_artist": "Sugartapes"
+        }
+      ]
+    }
+  ],
+  "caption": "📰 K-pop roundup · NOV 28 — POSTMEN's SUNGTAE drops MV for 'The more you love'\n\n1️⃣ POSTMEN's SUNGTAE drops MV for 'The more you love'\n2️⃣ KIM JAE WON teases 'Line1' ahead of Nov 29 release\n3️⃣ Im Ga Young drops MV for 'Be Happier Than Me'\n\nFull story on each in our latest posts 👆 Follow for K-pop news straight from Korean sources.\n\n#SUNGTAE #KIMJAEWON #ImGaYoung #kpop #kpopnews #kpoproundup",
+  "music_attached": true,
+  "video_sent_as": "video_url",
+  "status": "published",
+  "media_id": "17919129873519513",
+  "permalink": "https://www.instagram.com/reel/DgScGC0Ew5f/",
+  "published_at": "2026-11-28T14:11:44Z"
+}
