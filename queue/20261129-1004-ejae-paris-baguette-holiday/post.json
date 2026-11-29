@@ -1,0 +1,28 @@
+{
+  "id": "20261129-1004-ejae-paris-baguette-holiday",
+  "created_at": "2026-11-29T01:04:54Z",
+  "news_key": "ejae-paris-baguette-us-holiday-cake-collab",
+  "group": "EJAE",
+  "category": "AD",
+  "headline": "EJAE teams up with Paris Baguette for US holiday cakes",
+  "highlight": "EJAE",
+  "sub": "'Golden' singer joins the bakery's year-end push in America",
+  "photo": "https://korean-vibe.com/news/data/20261129/yna1065624916303316_334.jpg",
+  "photo_alternates": ["https://korean-vibe.com/news/data/20261129/yna1065624916303316_988.jpg"],
+  "focus": "50% 35%",
+  "credit": "Photo: Paris Baguette North America",
+  "info": {"title": "At a glance", "rows": [
+    ["Brand", "Paris Baguette North America"],
+    ["Season", "Winter & Christmas cakes"],
+    ["Event", "Rockefeller tree lighting, Dec 2"],
+    ["Stores", "330+ across the US"]
+  ]},
+  "source": "Source: Paris Baguette North America via Korean media",
+  "caption": "EJAE, the voice behind 'Golden', is teaming up with Paris Baguette for the holidays in the US 🎂\n\nParis Baguette North America announced on LinkedIn that it is working with the singer-songwriter alongside NBCUniversal's Rockefeller Center Christmas tree lighting this year. EJAE posed with CEO Darren Tipton in front of the brand's winter and Christmas cakes. Paris Baguette cakes will appear at the tree lighting on Dec 2 for the third year in a row.\n\n📌 Source: Paris Baguette North America (LinkedIn), via Korean media\n#EJAE #Golden #KPopDemonHunters #HUNTRX #ParisBaguette #이재 #kpop #kpopnews",
+  "sources": ["https://news.jkn.co.kr/post/1130523", "https://www.munhwatoday.co.kr/news/article.html?no=179079", "https://korean-vibe.com/article/179534107085287"],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {"title": "Golden", "artist": "HUNTR/X"},
+  "candidate_ids": ["545ae1ecf705"],
+  "status": "draft"
+}
