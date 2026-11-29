@@ -216,7 +216,7 @@ def wait_video(ig, cid, minutes=10):
 MEDIA_BRANCH = "reel-media"
 
 
-def host_video(video, name):
+def host_video(video, name, extra=None):
     """Put the MP4 on a public URL: a one-file orphan commit force-pushed to the `reel-media`
     branch (main never carries videos; each push replaces the previous one). Instagram's Audio
     API documents music attachment with `video_url`; the resumable upload accepted
@@ -225,8 +225,10 @@ def host_video(video, name):
         return None
     git = lambda *a, **kw: subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True,
                                           text=True, **kw).stdout.strip()
-    blob = git("hash-object", "-w", str(video))
-    tree = git("mktree", input=f"100644 blob {blob}\t{name}\n")
+    files = {name: video, **(extra or {})}
+    entries = "".join(f"100644 blob {git('hash-object', '-w', str(path))}\t{fname}\n"
+                      for fname, path in sorted(files.items()))
+    tree = git("mktree", input=entries)
     commit = git("-c", "user.name=cardnews-bot", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
                  "commit-tree", tree, "-m", f"reel video {name}")
     git("push", "-q", "-f", "origin", f"{commit}:refs/heads/{MEDIA_BRANCH}")
@@ -234,15 +236,19 @@ def host_video(video, name):
     for _ in range(12):   # wait until the raw CDN serves it
         try:
             if requests.head(url, timeout=20, allow_redirects=True).status_code == 200:
-                return url
+                break
         except requests.RequestException:
             pass
         time.sleep(5)
-    return url
+    return url, {fname: raw_url(fname, ref=MEDIA_BRANCH) for fname in (extra or {})}
 
 
-def create_and_upload(ig, uid, video, caption, audio_id, ai_label, thumb_ms, video_url=None):
-    params = dict(media_type="REELS", caption=caption, share_to_feed="true", thumb_offset=str(thumb_ms))
+def create_and_upload(ig, uid, video, caption, audio_id, ai_label, thumb_ms, video_url=None, cover_url=None):
+    params = dict(media_type="REELS", caption=caption, share_to_feed="true")
+    if cover_url:
+        params["cover_url"] = cover_url          # custom thumbnail (headline card)
+    else:
+        params["thumb_offset"] = str(thumb_ms)
     if ai_label:
         params["is_ai_generated"] = "true"
     if audio_id:
@@ -268,14 +274,19 @@ def make_container(ig, uid, video, caption, audio, ai_label, n, log):
     """Returns (container id, audio used or None, how the video was sent)."""
     thumb = int((reel.STORY * 0.6) * 1000)          # lead story with its headline fully in
     audio_id = audio and audio["audio_id"]
+    base = Path(video).parent.name
+    cover = Path(video).with_suffix(".jpg")
+    cover_url = None
     try:
-        url = host_video(video, Path(video).parent.name + ".mp4")
+        hosted = host_video(video, base + ".mp4", {base + ".jpg": cover} if cover.exists() else None)
+        url, extra = hosted if hosted else (None, {})
+        cover_url = extra.get(base + ".jpg")
     except Exception as ex:
         url = None
         log.append({"host_video_error": str(ex)[:300]})
     if url:
         try:
-            return create_and_upload(ig, uid, video, caption, audio_id, ai_label, thumb, url), audio, "video_url"
+            return create_and_upload(ig, uid, video, caption, audio_id, ai_label, thumb, url, cover_url), audio, "video_url"
         except Exception as ex:
             if is_block_error(str(ex)):
                 raise

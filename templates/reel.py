@@ -220,7 +220,8 @@ def duration(n):
     return n * STORY + OUTRO
 
 
-def _render_html(page_html, dur, out_path, fps=FPS):
+def _render_html(page_html, dur, out_path, fps=FPS, still_at=None):
+    """still_at: seconds; that frame is also saved next to the video as <name>.jpg (reel cover)."""
     from playwright.sync_api import sync_playwright
     out_path = Path(out_path)
     with tempfile.TemporaryDirectory() as tmp:
@@ -237,6 +238,9 @@ def _render_html(page_html, dur, out_path, fps=FPS):
             for i in range(int(dur * fps)):
                 page.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={i * 1000 / fps})")
                 page.screenshot(path=str(tmp / f"f{i:04d}.jpg"), type="jpeg", quality=95)
+            if still_at is not None:
+                page.evaluate(f"document.getAnimations().forEach(a=>a.currentTime={still_at * 1000})")
+                page.screenshot(path=str(out_path.with_suffix(".jpg")), type="jpeg", quality=92)
             br.close()
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", str(tmp / "f%04d.jpg"),
@@ -254,6 +258,7 @@ def render(posts, handle, out_path, fps=FPS):
 
 
 def render_single(post, handle, out_path, fps=FPS):
-    """One card as one reel (~13.6 s with details, ~8.2 s without)."""
+    """One card as one reel (~13.6 s with details, ~8.2 s without) + <name>.jpg cover with the headline."""
     page_html, dur = build_single(post, handle)
-    return _render_html(page_html, dur, out_path, fps)
+    # cover = the title card with headline, sub and credit fully in (photo push-in near its end)
+    return _render_html(page_html, dur, out_path, fps, still_at=SINGLE_COVER - 0.4)
