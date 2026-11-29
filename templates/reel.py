@@ -1,4 +1,5 @@
-"""Night Gradient roundup reel (1080x1920, 9:16).
+"""Night Gradient reels (1080x1920, 9:16): one card as one reel (build_single / render_single,
+the default publishing format since 2026-11-29) or a roundup of several cards (build / render).
 
 One video that strings several posts together, the most eye-catching one first:
   story 1..N  photo slow push-in, "K-POP ROUNDUP 01/04" tag, pill + date,
@@ -70,6 +71,18 @@ h1 em{font-style:normal;color:var(--accent-text)}
 .sub{margin-top:32px;font-size:40px;font-weight:500;line-height:1.42;color:var(--ink-2)}
 .credit{margin-top:40px;font-size:26px;font-weight:500;color:var(--ink-3)}
 
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,26,.84),rgba(13,10,26,.93))}
+.info{position:absolute;left:var(--pad-x);right:140px;top:360px;bottom:400px;
+  display:flex;flex-direction:column;justify-content:center}
+h2{font-size:80px;font-weight:900;letter-spacing:-.03em;margin-bottom:40px}
+.rule{height:2px;background:var(--rule);transform-origin:left;animation:bar .6s ease-out both}
+.row{padding:34px 0;border-bottom:2px solid var(--rule)}
+.row dt{font-size:30px;font-weight:700;color:var(--accent-text);margin-bottom:8px}
+.row dd{font-size:48px;font-weight:700;line-height:1.25;letter-spacing:-.02em}
+.items li{list-style:none;display:flex;gap:28px;padding:40px 0;border-bottom:2px solid var(--rule);
+  font-size:46px;font-weight:700;line-height:1.35;letter-spacing:-.02em}
+.items li::before{content:'';flex:none;width:18px;height:18px;border-radius:50%%;background:var(--accent);margin-top:.5em}
+.src{margin-top:36px;font-size:26px;font-weight:500;color:var(--ink-3)}
 .glow{position:absolute;left:50%%;top:640px;width:1000px;height:1000px;transform:translate(-50%%,-50%%);
   background:radial-gradient(closest-side,rgba(255,46,136,.32),rgba(255,46,136,0))}
 .outro{position:absolute;left:var(--pad-x);right:var(--pad-x);top:330px;bottom:400px;
@@ -111,16 +124,20 @@ def _lines(post, width=18):
     return out
 
 
-def _story(post, i, n, t0):
+def _story(post, i, n, t0, single=False, length=None):
+    length = length or STORY
     photo = post.get("photo")
     bg = f"background-image:url('{e(photo)}')" if photo else ""
     focus = e(post.get("focus", "50% 40%"))
     cls = "scene" + (" fadein" if i else "")
     prog = "".join(
         "<i class='done'></i>" if k < i else
-        (f"<i class='now' style='animation-duration:{STORY:.2f}s;animation-delay:{t0:.2f}s'></i>" if k == i else "<i></i>")
+        (f"<i class='now' style='animation-duration:{length:.2f}s;animation-delay:{t0:.2f}s'></i>" if k == i else "<i></i>")
         for k in range(n))
     lead = 0.1 if i == 0 else 0.35          # the first second decides whether people keep watching
+    head = (f"<header class='top'><span>{e(post.get('handle', ''))}</span></header>" if single else
+            f"<header class='top'><span>K-POP ROUNDUP</span><span class='num'><b>{i + 1:02d}</b> / {n:02d}</span></header>"
+            f"<div class='prog'>{prog}</div>")
     t = t0 + lead
     h1 = ""
     for ln in _lines(post):
@@ -128,13 +145,40 @@ def _story(post, i, n, t0):
     sub = f"<p class='sub a' {_d(t + 0.1)}>{e(post['sub'])}</p>" if post.get("sub") else ""
     credit = f"<p class='credit a' {_d(t + 0.35)}>{e(post['credit'])}</p>" if post.get("credit") and photo else ""
     visual = (f"<div class='bgblur' style=\"{bg}\"></div><div class='hero' style=\"{bg};background-position:{focus};"
-              f"animation-duration:{STORY + FADE:.2f}s;animation-delay:{t0:.2f}s\"></div>") if photo \
+              f"animation-duration:{length + FADE:.2f}s;animation-delay:{t0:.2f}s\"></div>") if photo \
         else "<div class='brand-bg'></div>"
     return (f"<section class='{cls}' {_d(t0)}>{visual}<div class='scrim'></div>"
-            f"<header class='top'><span>K-POP ROUNDUP</span><span class='num'><b>{i + 1:02d}</b> / {n:02d}</span></header>"
-            f"<div class='prog'>{prog}</div>"
+            f"{head}"
             f"<main class='cover'><div class='tags a' {_d(t0 + lead - 0.1)}><span class='pill'>{e(post['category'])}</span>"
             f"<span>{e(post.get('date', ''))}</span></div><h1>{h1}</h1>{sub}{credit}</main></section>")
+
+
+def _detail(post, t0):
+    """'At a glance' rows or key points from the card, over the blurred photo."""
+    d = post.get("info") or post.get("points")
+    if not d:
+        return ""
+    photo = post.get("photo")
+    bg = f"background-image:url('{e(photo)}')" if photo else ""
+    t = t0 + 0.3
+    body = f"<h2 class='a' {_d(t)}>{e(d.get('title', ''))}</h2><div class='rule' {_d(t + 0.2)}></div>"
+    t += 0.5
+    if post.get("info"):
+        body += "<dl>"
+        for k, v in d["rows"][:5]:
+            body += f"<div class='row a' {_d(t)}><dt>{e(k)}</dt><dd>{e(v)}</dd></div>"; t += 0.25
+        body += "</dl>"
+    else:
+        body += "<ul class='items'>"
+        for it in d["items"][:4]:
+            body += f"<li class='a' {_d(t)}>{e(it)}</li>"; t += 0.3
+        body += "</ul>"
+    if post.get("source"):
+        body += f"<p class='src a' {_d(t + 0.1)}>{e(post['source'])}</p>"
+    visual = f"<div class='bgblur' style=\"{bg}\"></div>" if photo else "<div class='brand-bg'></div>"
+    return (f"<section class='scene fadein' {_d(t0)}>{visual}<div class='veil'></div>"
+            f"<header class='top'><span>{e(post.get('handle', ''))}</span></header>"
+            f"<main class='info'>{body}</main></section>")
 
 
 def _outro(handle, t0):
@@ -157,19 +201,32 @@ def build(posts, handle):
             f"</head><body>{scenes}{_outro(handle, n * STORY)}</body></html>")
 
 
+SINGLE_COVER, SINGLE_DETAIL = 5.0, 5.4
+
+
+def build_single(post, handle):
+    """One card as one reel: cover -> details (if the card has them) -> outro."""
+    post = {**post, "handle": handle}
+    has_detail = bool(post.get("info") or post.get("points"))
+    t_out = SINGLE_COVER + (SINGLE_DETAIL if has_detail else 0)
+    scenes = _story(post, 0, 1, 0, single=True, length=SINGLE_COVER)
+    if has_detail:
+        scenes += _detail(post, SINGLE_COVER)
+    return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><style>{ng.FONTS}{CSS}</style>"
+            f"</head><body>{scenes}{_outro(handle, t_out)}</body></html>"), t_out + OUTRO
+
+
 def duration(n):
     return n * STORY + OUTRO
 
 
-def render(posts, handle, out_path, fps=FPS):
-    """Render to H.264 MP4 with a silent AAC track. Returns the path."""
+def _render_html(page_html, dur, out_path, fps=FPS):
     from playwright.sync_api import sync_playwright
     out_path = Path(out_path)
-    dur = duration(len(posts))
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         page_file = tmp / "reel.html"
-        page_file.write_text(build(posts, handle), encoding="utf-8")
+        page_file.write_text(page_html, encoding="utf-8")
         with sync_playwright() as pw:
             br = pw.chromium.launch()
             page = br.new_page(viewport={"width": W, "height": H})
@@ -189,3 +246,14 @@ def render(posts, handle, out_path, fps=FPS):
             "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(out_path)],
             check=True)
     return out_path
+
+
+def render(posts, handle, out_path, fps=FPS):
+    """Roundup reel of several posts. H.264 MP4 with a silent AAC track."""
+    return _render_html(build(posts, handle), duration(len(posts)), out_path, fps)
+
+
+def render_single(post, handle, out_path, fps=FPS):
+    """One card as one reel (~13.6 s with details, ~8.2 s without)."""
+    page_html, dur = build_single(post, handle)
+    return _render_html(page_html, dur, out_path, fps)

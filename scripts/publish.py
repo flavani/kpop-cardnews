@@ -4,6 +4,7 @@ Needs secrets: IG_ACCESS_TOKEN (required), IG_USER_ID (optional; looked up if mi
 Without a token it only reports what it would publish (dry run).
 """
 import json
+from pathlib import Path
 import os
 import shutil
 import sys
@@ -153,6 +154,39 @@ def publish(ig, uid, d, post, ai_label):
     return media_id, link
 
 
+def publish_reel_single(ig, uid, d, post, cfg):
+    """2026-11-29~: each card goes up as its own Reel (cover -> details -> outro) with the
+    artist's song (or an upbeat catalog track) attached through the Audio API."""
+    import tempfile
+    import publish_reel as pr          # imported here: publish_reel imports from this module
+    from render import card_data
+    handle = cfg.get("handle", "@kpop.quokka")
+    data = card_data(d, post, cfg)
+    if not data.get("photo"):
+        raise RuntimeError("no photo for reel")
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / d.name / "reel.mp4"          # parent dir name = file name on reel-media
+        out.parent.mkdir(parents=True)
+        pr.reel.render_single(data, handle, out)
+        log = []
+        audio, _, why = pr.pick_music(ig, uid, [data], log)
+        if not audio and cfg.get("reel_fallback_music", True):
+            audio = pr.fallback_music(ig, uid, log)
+            why = "artist not in Instagram's API catalog; upbeat catalog track instead" if audio else why
+        caption = post.get("caption", "")[:2200]
+        cid, used, how = pr.make_container(ig, uid, out, caption, audio, cfg.get("ai_label", True), 1, log)
+    media_id = ig.call("POST", f"{uid}/media_publish", creation_id=cid)["id"]
+    post.update(format="reel", video_sent_as=how,
+                music={k: used.get(k) for k in ("audio_id", "title", "display_artist")} if used else None,
+                music_reason=why)
+    try:  # the reel is live at this point; a failed permalink lookup must not cause a retry
+        link = ig.call("GET", media_id, fields="permalink").get("permalink")
+    except Exception as ex:
+        print(f"[warn] permalink lookup failed: {ex}", file=sys.stderr)
+        link = None
+    return media_id, link
+
+
 def record_published(d, post, media_id, link):
     post.update(status="published", media_id=media_id, permalink=link, published_at=iso(now_utc()))
     save_json(d / "post.json", post)
@@ -222,7 +256,10 @@ def main():
         return
 
     try:
-        media_id, link = publish(ig, uid, d, post, cfg.get("ai_label", True))
+        if cfg.get("publish_format", "post") == "reel":
+            media_id, link = publish_reel_single(ig, uid, d, post, cfg)
+        else:
+            media_id, link = publish(ig, uid, d, post, cfg.get("ai_label", True))
     except Exception as ex:
         msg = str(ex)
         post["attempts"] = post.get("attempts", 0) + 1

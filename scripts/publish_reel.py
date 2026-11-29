@@ -328,6 +328,9 @@ def main():
     handle = cfg.get("handle", "@kpop.quokka")
 
     if mode == "--run":
+        if not cfg.get("roundup_reel", True):
+            print("roundup reels are off (every card is published as its own reel)")
+            return
         if not gate(cfg):
             return
         dirs = latest_batch()
