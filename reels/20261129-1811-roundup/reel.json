@@ -1,0 +1,135 @@
+{
+  "id": "20261129-1811-roundup",
+  "covers": [
+    "20261129-1505-txt-angel-bite-music-core",
+    "20261129-1505-nmixx-incheon-finale-lift-malfunction",
+    "20261129-1004-ejae-paris-baguette-holiday",
+    "20261129-1505-kimjaewon-line1-mv"
+  ],
+  "order_hooks": [
+    8.0,
+    7.0,
+    6.0,
+    3.0
+  ],
+  "music": {
+    "audio_id": "622819303274042",
+    "title": "Good Time",
+    "display_artist": "Alex Blue"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "music_search": [
+    {
+      "query": "TOMORROW X TOGETHER Angel Bite",
+      "results": []
+    },
+    {
+      "query": "TOMORROW X TOGETHER",
+      "results": []
+    },
+    {
+      "query": "NMIXX Birthday Wish",
+      "results": []
+    },
+    {
+      "query": "NMIXX",
+      "results": [
+        {
+          "audio_id": "645910111263591",
+          "title": "Might Just Lose My Mind (feat. Conrad Taylor)",
+          "display_artist": "Sangarang"
+        }
+      ]
+    },
+    {
+      "query": "HUNTR/X Golden",
+      "results": [
+        {
+          "audio_id": "1032171746983079",
+          "title": "Feel Goods",
+          "display_artist": "Tickwanya"
+        },
+        {
+          "audio_id": "5914193432001877",
+          "title": "Golden (feat. Jacquire King, Stephan Sharp)",
+          "display_artist": "The K Club"
+        }
+      ]
+    },
+    {
+      "query": "HUNTR/X",
+      "results": [
+        {
+          "audio_id": "1032171746983079",
+          "title": "Feel Goods",
+          "display_artist": "Tickwanya"
+        },
+        {
+          "audio_id": "5914193432001877",
+          "title": "Golden (feat. Jacquire King, Stephan Sharp)",
+          "display_artist": "The K Club"
+        },
+        {
+          "audio_id": "635461244441867",
+          "title": "Memory Lane (Loop)",
+          "display_artist": "Marshall Rogalski"
+        },
+        {
+          "audio_id": "853946358343143",
+          "title": "Nakama",
+          "display_artist": "Golden Braid Productions"
+        },
+        {
+          "audio_id": "1124659047670049",
+          "title": "Venom",
+          "display_artist": "Elevated Mind"
+        }
+      ]
+    },
+    {
+      "query": "KIM JAE WON Line1",
+      "results": []
+    },
+    {
+      "query": "KIM JAE WON",
+      "results": []
+    },
+    {
+      "query": "kpop",
+      "results": [
+        {
+          "audio_id": "622819303274042",
+          "title": "Good Time",
+          "display_artist": "Alex Blue"
+        },
+        {
+          "audio_id": "476469597922928",
+          "title": "Rock It",
+          "display_artist": "Tony Dark Eyes"
+        },
+        {
+          "audio_id": "897193789954241",
+          "title": "Carnaval (Instrumental)",
+          "display_artist": "Sara Jaramillo"
+        },
+        {
+          "audio_id": "908369400924600",
+          "title": "Melt",
+          "display_artist": "YUNGDAN"
+        },
+        {
+          "audio_id": "2120570715052169",
+          "title": "Shibuya (Instrumental)",
+          "display_artist": "Sugartapes"
+        }
+      ]
+    }
+  ],
+  "caption": "📰 K-pop roundup · NOV 29 — TXT take 3rd 'Angel Bite' win on 'Music Core'\n\n1️⃣ TXT take 3rd 'Angel Bite' win on 'Music Core'\n2️⃣ NMIXX's agency apologizes after stage lift malfunction\n3️⃣ EJAE teams up with Paris Baguette for US holiday cakes\n4️⃣ KIM JAE WON drops MV for 'Line1'\n\nFull story on each in our latest posts 👆 Follow for K-pop news straight from Korean sources.\n\n#TXT #NMIXX #EJAE #KIMJAEWON #kpop #kpopnews #kpoproundup",
+  "music_attached": true,
+  "video_sent_as": "video_url",
+  "status": "published",
+  "media_id": "18655230943026966",
+  "permalink": "https://www.instagram.com/reel/DgUex-vE6Jx/",
+  "published_at": "2026-11-29T09:13:39Z"
+}
