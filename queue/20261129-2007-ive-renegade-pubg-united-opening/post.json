@@ -1,0 +1,54 @@
+{
+  "id": "20261129-2007-ive-renegade-pubg-united-opening",
+  "created_at": "2026-11-29T11:07:20Z",
+  "news_key": "ive-the-squad-renegade-pubg-united-2026-opening-ceremony",
+  "group": "IVE",
+  "category": "CONCERT",
+  "headline": "IVE to debut 'Renegade' live at PUBG UNITED in Istanbul",
+  "highlight": "IVE",
+  "sub": "First-ever 'Renegade' stage opens the Grand Finals Dec 11",
+  "photo": "https://cdn.gamemeca.com/data_center/349/002/20261125094306.webp",
+  "photo_alternates": [
+    "https://img.mydaily.co.kr/photos/2026/11/25/2026112513541300374_l.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: KRAFTON",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Date",
+        "Dec 11 (Fri), Grand Finals Day 1"
+      ],
+      [
+        "Event",
+        "PUBG UNITED 2026 opening ceremony"
+      ],
+      [
+        "City",
+        "Istanbul, Türkiye"
+      ],
+      [
+        "Song",
+        "'Renegade' (THE SQUAD feat. IVE)"
+      ]
+    ]
+  },
+  "source": "Source: Official announcement from PUBG: BATTLEGROUNDS",
+  "caption": "IVE will perform 'Renegade' live for the very first time at the PUBG UNITED 2026 opening ceremony in Istanbul! 🎮\n\nPUBG announced on Nov 28 that THE SQUAD feat. IVE will take the stage on Dec 11, Day 1 of the Grand Finals in Istanbul, Türkiye. 'Renegade' is the first track of THE SQUAD, the new music project from PUBG: BATTLEGROUNDS and PUBG MOBILE.\n\n📌 Source: PUBG: BATTLEGROUNDS official announcement\n#IVE #아이브 #Renegade #THESQUAD #PUBG #PUBGUNITED #kpop #kpopnews",
+  "sources": [
+    "https://x.com/PUBG/status/2126677689989730359",
+    "https://happygamer.com/the-squad-feat-ive-renegade-pubg-united-2026-187080/",
+    "https://www.soompi.com/article/1891661wpp/ive-to-perform-at-pubg-united-2026-opening-ceremony"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Renegade",
+    "artist": "IVE"
+  },
+  "candidate_ids": [
+    "b56d1a1c48f5"
+  ],
+  "status": "draft"
+}

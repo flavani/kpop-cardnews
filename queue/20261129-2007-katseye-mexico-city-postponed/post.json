@@ -1,0 +1,58 @@
+{
+  "id": "20261129-2007-katseye-mexico-city-postponed",
+  "created_at": "2026-11-29T11:07:20Z",
+  "news_key": "katseye-wildworld-mexico-city-nov28-postponed-illness",
+  "group": "KATSEYE",
+  "category": "TOUR",
+  "headline": "KATSEYE postpone 2nd Mexico City show due to illness",
+  "highlight": "KATSEYE",
+  "sub": "\"Please hold on to your tickets\" — new date to be announced",
+  "photo": "https://wimg.heraldcorp.com/news/cms/2026/11/25/news-p.v1.20261125.bcd12d81f30b4fefb05855e04444abcf_P1.jpg",
+  "photo_alternates": [
+    "https://news.stv.tv/wp-content/uploads/2026/11/1fe495365a5cb965088921c7dee87e3a-1795540908-1200x720.jpeg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: HYBE x Geffen Records",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "Nov 28 (local), night 2"
+      ],
+      [
+        "Venue",
+        "Palacio de los Deportes, Mexico City"
+      ],
+      [
+        "Reason",
+        "Illness"
+      ],
+      [
+        "Tickets",
+        "Valid for the new date"
+      ],
+      [
+        "New date",
+        "To be announced"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from KATSEYE",
+  "caption": "KATSEYE have postponed the second night of their Mexico City concert just hours before showtime.\n\nIn an official statement on Nov 28 (local time), the group said tonight's show at Palacio de los Deportes was \"being postponed due to illness.\" Tickets stay valid for the new date, which the team says it is working to set.\n\n📌 Source: KATSEYE official statement\n#KATSEYE #캣츠아이 #THEWILDWORLDTOUR #MexicoCity #kpop #kpopnews",
+  "sources": [
+    "https://www.yahoo.com/entertainment/music/concerts/articles/katseye-postpones-mexico-city-concert-025118888.html",
+    "https://acento21.com/deportes/katseye-pospone-concierto-palacio-de-los-deportes-salud-integrante/88499/",
+    "https://tribune.com.pk/story/2642957/katseye-postpones-mexico-city-concert-due-to-illness-as-megans-health-sparks-fan-concerns"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "Animal",
+    "artist": "KATSEYE"
+  },
+  "candidate_ids": [
+    "4b71670a58c5"
+  ],
+  "status": "draft"
+}
