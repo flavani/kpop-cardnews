@@ -26,6 +26,9 @@
   "candidate_ids": [
     "3b50a955c754"
   ],
-  "status": "draft",
-  "created_at": "2026-11-29T20:11:00Z"
+  "status": "approved",
+  "created_at": "2026-11-29T20:11:00Z",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }

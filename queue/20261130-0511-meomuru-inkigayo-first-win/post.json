@@ -65,6 +65,9 @@
     "1354e7d82df4",
     "5fe7fe42d460"
   ],
-  "status": "draft",
-  "created_at": "2026-11-29T20:11:00Z"
+  "status": "approved",
+  "created_at": "2026-11-29T20:11:00Z",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
