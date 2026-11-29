@@ -49,5 +49,8 @@
     "a47e4beac520",
     "100b564e81ba"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
