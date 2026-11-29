@@ -1,0 +1,70 @@
+{
+  "id": "20261130-0511-meomuru-inkigayo-first-win",
+  "news_key": "meomuru-ai-adult-i-dreamed-of-inkigayo-first-win",
+  "group": "MEOMURU",
+  "category": "MUSIC SHOW",
+  "headline": "MEOMURU's AI-sung track wins 'Inkigayo' over TXT, ILLIT",
+  "highlight": "MEOMURU",
+  "sub": "An AI music project takes a terrestrial music show trophy",
+  "photo": "https://cdn.topstarnews.net/news/photo/202611/16288946_2102981_589.jpg",
+  "photo_alternates": [
+    "https://img.khan.co.kr/weekly/2026/11/13/news-p.v1.20261113.6e48a9913d8a4ec48b000bcd02a22601_P1.png",
+    "https://cdn.topstarnews.net/news/photo/202611/16276925_2088954_945.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: MEOMURU album cover",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "SBS 'Inkigayo', Nov 29"
+      ],
+      [
+        "Song",
+        "'The Adult I Dreamed Of'"
+      ],
+      [
+        "Score",
+        "4,997 (ILLIT 4,834, TXT 4,720)"
+      ],
+      [
+        "Digital",
+        "4,883 pts; 0 for album sales"
+      ],
+      [
+        "Release",
+        "June 23"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Vocals were generated with Suno AI",
+      "Producing team Glorywave leads the project",
+      "Hit No. 1 on Melon TOP100 on Nov 13",
+      "No encore stage: MCs wrapped right after"
+    ]
+  },
+  "source": "Source: SBS 'Inkigayo' via Korean media (Star News, Top Star News)",
+  "caption": "AI music project MEOMURU (머무르) took first place on SBS 'Inkigayo' on Nov 29 with '꿈꾸던 어른이 되었나요?' (The Adult I Dreamed Of).\n\nThe song beat ILLIT's 'You're Under Arrest' and TXT's 'Angel Bite' with 4,997 points, almost all from digital sales (4,883), while scoring 0 for album sales. Its vocals were generated with Suno AI, and producing team Glorywave says it handled the planning, lyrics and production direction. Released June 23, the song reached No. 1 on Melon TOP100 earlier this month. With no singer on stage, the show ended without an encore.\n\n📌 Source: SBS 'Inkigayo' via Korean media (Star News, Top Star News)\n#MEOMURU #머무르 #Inkigayo #AImusic #musicshow #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/music/2026/11/29/2026112918523520033",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16288946",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16276925",
+    "https://www.soompi.com/article/1891824wpp/watch-ai-project-meomuru-takes-1st-win-for-the-adult-i-dreamed-of-on-inkigayo-performances-by-txt-enhypen-nayeon-and-more"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "The Adult I Dreamed Of",
+    "artist": "MEOMURU"
+  },
+  "candidate_ids": [
+    "1354e7d82df4",
+    "5fe7fe42d460"
+  ],
+  "status": "draft",
+  "created_at": "2026-11-29T20:11:00Z"
+}
