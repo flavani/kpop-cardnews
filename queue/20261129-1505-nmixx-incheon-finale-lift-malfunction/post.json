@@ -1,0 +1,53 @@
+{
+  "id": "20261129-1505-nmixx-incheon-finale-lift-malfunction",
+  "created_at": "2026-11-29T06:06:00Z",
+  "news_key": "nmixx-zero-frontier-finale-incheon-lift-malfunction-apology",
+  "group": "NMIXX",
+  "category": "OFFICIAL",
+  "headline": "NMIXX's agency apologizes after stage lift malfunction",
+  "highlight": "NMIXX",
+  "sub": "Incheon finale show halted for about 30 minutes, then resumed",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/11/20261129125132_2425430_1200_1065.jpg",
+  "photo_alternates": [],
+  "focus": "50% 40%",
+  "credit": "Photo: NMIXX official SNS",
+  "info": {
+    "title": "What happened",
+    "rows": [
+      [
+        "Show",
+        "'EPISODE 1: ZERO FRONTIER' finale"
+      ],
+      [
+        "Venue",
+        "Inspire Arena, Incheon"
+      ],
+      [
+        "Issue",
+        "Stage lift malfunction"
+      ],
+      [
+        "Halt",
+        "About 30 min, then resumed"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from SQU4D (JYP), via Korean media",
+  "caption": "NMIXX's agency has apologized after a stage equipment malfunction halted the group's world tour finale concert in Incheon.\n\nDuring Day 2 of 'EPISODE 1: ZERO FRONTIER' finale at Inspire Arena, a stage lift malfunctioned at the opening, and the show was stopped for about 30 minutes for an emergency safety check before resuming. SQU4D, the JYP label behind NMIXX, said it \"feels a heavy sense of responsibility\" for a situation that could have led to a safety accident, sincerely apologized to the members and fans, and promised a full inspection of the equipment to prevent it from happening again. The Incheon run wraps up today, Nov 29.\n\n📌 Source: Official statement from SQU4D, via Korean media (Ilgan Sports, Etoday)\n#NMIXX #엔믹스 #ZEROFRONTIER #NSWER #JYP #kpop #kpopnews",
+  "sources": [
+    "https://isplus.com/article/view/isp202611290037",
+    "https://www.etoday.co.kr/news/view/2654308",
+    "https://www.soompi.com/article/1891662wpp/jyp-apologizes-for-nmixx-concert-delay-caused-by-stage-equipment-malfunction"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "Birthday Wish",
+    "artist": "NMIXX"
+  },
+  "candidate_ids": [
+    "a47e4beac520",
+    "100b564e81ba"
+  ],
+  "status": "draft"
+}
