@@ -1,0 +1,130 @@
+{
+  "id": "20261129-2210-roundup",
+  "covers": [
+    "20261129-2007-ive-renegade-pubg-united-opening",
+    "20261129-2007-katseye-mexico-city-postponed"
+  ],
+  "order_hooks": [
+    7.0,
+    6.0
+  ],
+  "music": {
+    "audio_id": "622819303274042",
+    "title": "Good Time",
+    "display_artist": "Alex Blue"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "music_search": [
+    {
+      "query": "IVE Renegade",
+      "results": []
+    },
+    {
+      "query": "IVE",
+      "results": [
+        {
+          "audio_id": "2087419598803266",
+          "title": "うさぎラップ (リズム感のある者たちver.) ちいかわ 人魚の島のひみつ Usagi Rap 烏薩奇兔兔 Chiikawa 치이카와",
+          "display_artist": "Sliverk"
+        },
+        {
+          "audio_id": "897193789954241",
+          "title": "Carnaval (Instrumental)",
+          "display_artist": "Sara Jaramillo"
+        },
+        {
+          "audio_id": "408780303018298",
+          "title": "Four Hands, Many Drummers",
+          "display_artist": "JD Mayer"
+        },
+        {
+          "audio_id": "1005053937846758",
+          "title": "Masquerade",
+          "display_artist": "Company Money"
+        },
+        {
+          "audio_id": "1590653441788978",
+          "title": "Shield",
+          "display_artist": "Sam Marshall"
+        }
+      ]
+    },
+    {
+      "query": "KATSEYE Animal",
+      "results": [
+        {
+          "audio_id": "3906782642922048",
+          "title": "Rhythm Of The Casbah",
+          "display_artist": "Loga Ramin Torkian"
+        }
+      ]
+    },
+    {
+      "query": "KATSEYE",
+      "results": [
+        {
+          "audio_id": "929770494337134",
+          "title": "Backflip",
+          "display_artist": "Matan KG"
+        },
+        {
+          "audio_id": "988333355589920",
+          "title": "Stay Out",
+          "display_artist": "half.cool"
+        },
+        {
+          "audio_id": "1510426590204744",
+          "title": "Affection (Instrumental)",
+          "display_artist": "Giulio Cercato"
+        },
+        {
+          "audio_id": "358491660004363",
+          "title": "Our Love (Reels Sound - Listicle)",
+          "display_artist": "Ruby Amanfu"
+        },
+        {
+          "audio_id": "1415057302854519",
+          "title": "Favorite",
+          "display_artist": "Tash"
+        }
+      ]
+    },
+    {
+      "query": "kpop",
+      "results": [
+        {
+          "audio_id": "622819303274042",
+          "title": "Good Time",
+          "display_artist": "Alex Blue"
+        },
+        {
+          "audio_id": "476469597922928",
+          "title": "Rock It",
+          "display_artist": "Tony Dark Eyes"
+        },
+        {
+          "audio_id": "897193789954241",
+          "title": "Carnaval (Instrumental)",
+          "display_artist": "Sara Jaramillo"
+        },
+        {
+          "audio_id": "908369400924600",
+          "title": "Melt",
+          "display_artist": "YUNGDAN"
+        },
+        {
+          "audio_id": "2120570715052169",
+          "title": "Shibuya (Instrumental)",
+          "display_artist": "Sugartapes"
+        }
+      ]
+    }
+  ],
+  "caption": "📰 K-pop roundup · NOV 29 — IVE to debut 'Renegade' live at PUBG UNITED in Istanbul\n\n1️⃣ IVE to debut 'Renegade' live at PUBG UNITED in Istanbul\n2️⃣ KATSEYE postpone 2nd Mexico City show due to illness\n\nFull story on each in our latest posts 👆 Follow for K-pop news straight from Korean sources.\n\n#IVE #KATSEYE #kpop #kpopnews #kpoproundup",
+  "music_attached": true,
+  "video_sent_as": "video_url",
+  "status": "published",
+  "media_id": "18084379109375133",
+  "permalink": "https://www.instagram.com/reel/DgU6GFriCar/",
+  "published_at": "2026-11-29T13:12:23Z"
+}
