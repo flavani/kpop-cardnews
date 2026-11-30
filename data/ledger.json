@@ -1,210 +1,6 @@
 {
- "last_run": "2026-11-30T11:06:41Z",
+ "last_run": "2026-11-30T15:10:00Z",
  "processed": {
-  "5a66d5dd2c09": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "20261123-2007-illit-showkpop-triple-crown"
-  },
-  "d680b8c0a420": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "20261123-2007-kimjiwoong-noise-in-blue"
-  },
-  "0d528d746305": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "20261123-2007-rescene-concert-tickets"
-  },
-  "bf1f9c9685ac": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:excluded"
-  },
-  "58664b43a0bd": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:excluded"
-  },
-  "37f030c987f3": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:excluded"
-  },
-  "a200ef966758": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:excluded"
-  },
-  "47415c8fa998": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "aa406bc60f5a": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "95ee82924493": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "3143cdd3ca8c": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "6ecf2623b1ad": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "8fae341ec882": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "7ac1fe5970f3": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "cc138c79e878": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "cdff6dcab768": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "f848bcdce0af": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "0c6fe1f784de": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "e676c159c8c0": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "fa84c53d3afb": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "3983eaab096f": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "eb537da8e547": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "6a52919aad49": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "1fc71afeec2e": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "474fc218e8fc": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "6ca0ed9b5eaa": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "1047a0a99851": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "c2c3bd944fba": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "483b35472db6": {
-   "at": "2026-11-23T11:07:31Z",
-   "result": "skip:not-kpop"
-  },
-  "1e464a8a909d": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "20261124-0007-hanhae-moonseyoon-zena-love-again"
-  },
-  "42034c6fbe29": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "20261124-0007-jungseunghwan-leaves-antenna"
-  },
-  "02bac28f2218": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c0944570c679": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f17eb9a7436e": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7f864120ab0e": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "dfa2b540d32c": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b734a7b8f467": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "593155a47538": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "56a9bcbfb2a1": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "a0fbbc7af3c4": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "9337f650b3ce": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "d6505955c52d": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "79848cc2aaa9": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "b1b417e2354e": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "c2d4b32dbc7a": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "7040bef03c58": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "678620d41f6f": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "cb41db125b4c": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "8ffc46da0fdb": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "6704957e152b": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:excluded"
-  },
-  "bb7972b4caa4": {
-   "at": "2026-11-23T15:07:00Z",
-   "result": "skip:unverified"
-  },
   "5a110fe4330f": {
    "at": "2026-11-23T20:05:00Z",
    "result": "20261124-0505-2xfe-korean-debut"
@@ -3008,6 +2804,70 @@
   "b27756e99fae": {
    "at": "2026-11-30T11:06:41Z",
    "result": "skip:not-kpop"
+  },
+  "2def6b3a001c": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "20261201-0010-yeonjeong-dancing-in-love-teaser"
+  },
+  "1705accdf94c": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "20261201-0010-dosie-hurts-more-now-mv"
+  },
+  "fccf03857b31": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "87572ffe1e7d": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "76db7cc2faa2": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2e66bb34e02b": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "40888f27cd44": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "855fb8a5b456": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "d02ae4f7ed48": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "99658a311d8f": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "cb0da15d847b": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "b64e55955e69": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "7bcf34a2eb0d": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "08aaea0e5b92": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
+  },
+  "181b5776e7fe": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2f873984d423": {
+   "at": "2026-11-30T15:10:00Z",
+   "result": "skip:excluded"
   }
  }
 }
