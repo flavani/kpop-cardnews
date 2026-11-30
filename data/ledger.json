@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-30T15:10:00Z",
+ "last_run": "2026-11-30T20:04:58Z",
  "processed": {
   "5a110fe4330f": {
    "at": "2026-11-23T20:05:00Z",
@@ -2868,6 +2868,102 @@
   "2f873984d423": {
    "at": "2026-11-30T15:10:00Z",
    "result": "skip:excluded"
+  },
+  "50e84e35dfff": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "49ab9a88241a": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:not-kpop"
+  },
+  "5264159f2299": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:not-kpop"
+  },
+  "721ecfd33fd0": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:not-kpop"
+  },
+  "107193cda95f": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "ab0cd610b3b7": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "997c2f8d7387": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "e1994c7489a1": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:duplicate"
+  },
+  "af21192eca00": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "336d4ba6028f": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "ce15041b124a": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "a7215b54728a": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "b8ada4d253ac": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "19cdfd8bdebc": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "49e48dffb0fc": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "e226fdb5ea3f": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "b28411086642": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "c7a0b914e938": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "0bf691464370": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "9c21569231d0": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "f85083d4c092": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "fc7c72ddabfb": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "039707fa0b67": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "skip:excluded"
+  },
+  "bd1b8b1cad77": {
+   "at": "2026-11-30T20:04:58Z",
+   "result": "20261201-0504-txt-angel-bite-show-kpop"
   }
  }
 }
