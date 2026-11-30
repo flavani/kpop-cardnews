@@ -1,0 +1,55 @@
+{
+  "id": "20261130-1006-got7-mark-marriage",
+  "news_key": "got7-mark-marriage-announcement-letter",
+  "group": "GOT7",
+  "category": "OFFICIAL",
+  "headline": "GOT7's Mark announces he is getting married",
+  "highlight": "GOT7's Mark",
+  "sub": "He shared the news himself in a handwritten letter to fans",
+  "photo": "https://images.khan.co.kr/article/2026/11/30/news-p.v1.20261130.49f3d114aae3409db94afaa6f7358034_P1.png",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/21/2026/11/2026113006582572983_2.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Mark Tuan Instagram",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Date",
+        "Nov 30, around 5 AM KST"
+      ],
+      [
+        "Where",
+        "Mark's Instagram"
+      ],
+      [
+        "Format",
+        "Handwritten letter"
+      ],
+      [
+        "Wedding",
+        "Date not announced"
+      ]
+    ]
+  },
+  "source": "Source: Mark Tuan's official Instagram",
+  "caption": "GOT7's Mark has announced that he is getting married.\n\nIn a handwritten letter posted to Instagram early on Nov 30 KST, Mark wrote: \"There is someone truly precious in my life, and I have decided to spend the rest of my life with that person.\" He said he wanted fans to hear it from him first, hopes to keep this part of his life private, and promised to keep doing his best as Mark and as a member of GOT7.\n\n📌 Source: Mark Tuan's Instagram, via Korean media\n#GOT7 #MarkTuan #Mark #갓세븐 #IGOT7 #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/star/2026/11/30/2026113006582572983",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292",
+    "https://sports.khan.co.kr/en/article/202611300819007/"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "PYTHON",
+    "artist": "GOT7"
+  },
+  "candidate_ids": [
+    "173caa41515e",
+    "f4c172457771"
+  ],
+  "created_at": "2026-11-30T01:06:29Z",
+  "status": "draft"
+}

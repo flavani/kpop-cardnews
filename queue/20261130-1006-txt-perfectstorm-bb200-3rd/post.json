@@ -1,0 +1,65 @@
+{
+  "id": "20261130-1006-txt-perfectstorm-bb200-3rd",
+  "news_key": "txt-perfect-storm-billboard200-3rd-dec5",
+  "group": "TXT",
+  "category": "CHART",
+  "headline": "TXT debut at No. 3 on Billboard 200 with 'PERFECT STORM'",
+  "highlight": "TXT",
+  "sub": "Their 9th straight Korean album to land in the top 5",
+  "photo": "https://img.sportsworldi.com/content/image/2026/11/30/20261130503292.jpg",
+  "photo_alternates": [
+    "https://img.etoday.co.kr/pto_db/2026/11/20261130080818_2425611_1066_1600.jpg",
+    "https://image.starnewskorea.com/21/2026/11/2026113007085712319_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Chart",
+        "Billboard 200 dated Dec 5"
+      ],
+      [
+        "Rank",
+        "No. 3 debut"
+      ],
+      [
+        "Sales",
+        "60,000 album copies"
+      ],
+      [
+        "Streams",
+        "3,000 SEA units"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "9 albums in a row in the top 5 since 2021's FREEZE",
+      "14 Billboard 200 entries: 11 Korean, 3 Japanese",
+      "Sold 1.72M copies in week one on Hanteo",
+      "'Angel Bite' won Show Champion, Music Bank, Music Core"
+    ]
+  },
+  "source": "Source: Billboard chart preview via Korean media",
+  "caption": "TXT's 9th mini album 'PERFECT STORM' has debuted at No. 3 on the Billboard 200 dated Dec 5.\n\nThe album moved 60,000 copies plus 3,000 streaming units in the US. It's TXT's 9th Korean album in a row to reach the top 5, and their 14th Billboard 200 entry overall. Back home, title track 'Angel Bite' has already picked up three music show wins.\n\n📌 Source: Billboard chart preview, via Korean media (Etoday, Sports World, Star News)\n#TXT #TOMORROW_X_TOGETHER #투모로우바이투게더 #PERFECTSTORM #AngelBite #Billboard200 #kpop #kpopnews",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2654423",
+    "https://www.sportsworldi.com/newsView/20261130503293",
+    "https://www.starnewskorea.com/music/2026/11/30/2026113007085712319"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "Angel Bite",
+    "artist": "TOMORROW X TOGETHER"
+  },
+  "candidate_ids": [
+    "eeb8a5123672",
+    "c55535e1f38e"
+  ],
+  "created_at": "2026-11-30T01:06:29Z",
+  "status": "draft"
+}
