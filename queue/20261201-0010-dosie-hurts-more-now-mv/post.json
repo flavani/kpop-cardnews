@@ -28,5 +28,8 @@
   "candidate_ids": [
     "1705accdf94c"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }
