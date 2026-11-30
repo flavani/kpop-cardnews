@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-30T06:07:34Z",
+ "last_run": "2026-11-30T11:06:41Z",
  "processed": {
   "5a66d5dd2c09": {
    "at": "2026-11-23T11:07:31Z",
@@ -2879,6 +2879,134 @@
   },
   "5ce4e88c2ec9": {
    "at": "2026-11-30T06:07:34Z",
+   "result": "skip:not-kpop"
+  },
+  "b637d25c23f1": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "20261130-2006-txt-sweet-dreams-release"
+  },
+  "cfeeaad93aa3": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "20261130-2006-hma2026-kintex-jan29"
+  },
+  "323e762c6881": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "20261130-2006-hyolyn-my-santa"
+  },
+  "6b9a31170662": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "20261130-2006-onewe-yonghoon-always-ost"
+  },
+  "3fc377335e06": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:duplicate"
+  },
+  "af6fcb6768a2": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:duplicate"
+  },
+  "0caf48b45c78": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "129486620137": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "66ab677ed813": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:excluded"
+  },
+  "5c7fae2364d9": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:excluded"
+  },
+  "ca9bf19d6f90": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:excluded"
+  },
+  "44d2efb46827": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "d0412a918d3b": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "3174a50120e6": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "f2b580f70d96": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "3157c3627eff": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "84edac27cb39": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "8d8c1e760bbe": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "b8c4b8b45a76": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "ecbb0750cef8": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "df2de31b9bf8": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "bd1b2940f8e3": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "fbee57987cc4": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "42a4c2517d20": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "fcd53b35ad94": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "bd0fb23b2612": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "35e2ad95b0ce": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "cffde4d485bb": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "8693ef80f94c": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "725c21c5b4a4": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "1a9a16b549a2": {
+   "at": "2026-11-30T11:06:41Z",
+   "result": "skip:not-kpop"
+  },
+  "b27756e99fae": {
+   "at": "2026-11-30T11:06:41Z",
    "result": "skip:not-kpop"
   }
  }
