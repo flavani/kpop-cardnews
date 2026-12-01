@@ -60,5 +60,8 @@
     "1b24aacc4f22"
   ],
   "sensitivity": "normal",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }

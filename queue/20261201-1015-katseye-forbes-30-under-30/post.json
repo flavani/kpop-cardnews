@@ -57,5 +57,8 @@
     "3f696c2860a3"
   ],
   "sensitivity": "normal",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
