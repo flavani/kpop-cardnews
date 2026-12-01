@@ -1,0 +1,59 @@
+{
+  "id": "20261201-2006-taeyeon-unspecial-itunes",
+  "created_at": "2026-12-01T11:06:00Z",
+  "news_key": "taeyeon-unspecial-itunes-10-regions-no1-qq-triple-gold",
+  "group": "TAEYEON",
+  "category": "CHART",
+  "headline": "TAEYEON's 'Unspecial' hits No. 1 on iTunes in 10 regions",
+  "highlight": "TAEYEON",
+  "sub": "Her 4th full album also goes triple gold on China's QQ Music",
+  "photo": "https://images.khan.co.kr/article/2026/12/01/news-p.v1.20261201.145d9c37c6e84869be52b0b87f487569_P1.jpg",
+  "photo_alternates": [
+    "https://photo.newsen.com/news_photo/2026/12/01/202612011145540410_1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "Chart highlights",
+    "rows": [
+      [
+        "iTunes",
+        "No. 1 in 10 regions"
+      ],
+      [
+        "Top 10",
+        "17 regions on iTunes"
+      ],
+      [
+        "QQ Music",
+        "No. 1, triple gold"
+      ],
+      [
+        "Kugou",
+        "No. 1 in album sales"
+      ],
+      [
+        "Release",
+        "Nov 30"
+      ]
+    ]
+  },
+  "source": "Source: SM Entertainment via Korean media",
+  "caption": "TAEYEON's 4th full album 'Unspecial' has topped the iTunes Top Albums chart in 10 regions.\n\nReleased Nov 30, the album reached the top 10 in 17 regions in total. In China, it hit No. 1 on QQ Music's digital album sales chart and earned triple gold, and also topped Kugou Music's album sales chart. TAEYEON's 'F.L.Y.' concerts in Seoul follow Jan 15–17 at KSPO DOME.\n\n📌 Source: SM Entertainment (via Korean media)\n#TAEYEON #태연 #Unspecial #GirlsGeneration #SNSD #iTunes #kpop #kpopnews",
+  "sources": [
+    "https://www.yna.co.kr/view/AKR20261201137100005",
+    "https://sports.khan.co.kr/article/202612011020003/",
+    "https://www.newsen.com/news_view.php?uid=202612011145540410",
+    "https://www.sportsworldi.com/newsView/20261201505997"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Unspecial",
+    "artist": "TAEYEON"
+  },
+  "candidate_ids": [
+    "e0689f33ed66"
+  ],
+  "status": "draft"
+}
