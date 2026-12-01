@@ -57,5 +57,8 @@
     "81f0c5334140",
     "a0b858c7f1d0"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
