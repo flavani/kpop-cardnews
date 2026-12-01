@@ -1,0 +1,54 @@
+{
+  "id": "20261201-1015-solar-lee-changsub-duet",
+  "created_at": "2026-12-01T01:15:00Z",
+  "news_key": "solar-lee-changsub-duet-single-dec1",
+  "group": "Solar",
+  "category": "RELEASE",
+  "headline": "Solar and Lee Changsub release duet ballad today",
+  "highlight": "Solar",
+  "sub": "MAMAMOO and BTOB's vocal best friends sing about a breakup",
+  "photo": "https://img.tenasia.co.kr/photo/202611/BF.46562517.1.jpg",
+  "photo_alternates": [
+    "https://cdn.stardailynews.co.kr/news/photo/202611/603289_603635_929.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Fantagio, RBW",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 1 (Tue), 6 PM KST"
+      ],
+      [
+        "Format",
+        "Digital single"
+      ],
+      [
+        "Title",
+        "'아침에 혼자 눈을 뜨더라도'"
+      ],
+      [
+        "Meaning",
+        "'Even If I Wake Up Alone'"
+      ]
+    ]
+  },
+  "source": "Source: Fantagio, RBW via Korean media",
+  "caption": "MAMAMOO's Solar and BTOB's Lee Changsub release a duet single today at 6 PM KST.\n\nThe ballad '아침에 혼자 눈을 뜨더라도' (roughly 'Even If I Wake Up Alone in the Morning') follows two people who still worry about each other after a breakup, trading lines that ask how the other is doing. The pair are known as close friends in the industry.\n\n📌 Source: Korean media (TenAsia, Star Daily News)\n#Solar #솔라 #LeeChangsub #이창섭 #MAMAMOO #BTOB #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026112740404",
+    "https://www.stardailynews.co.kr/news/articleView.html?idxno=603289",
+    "https://www.slist.kr/news/articleView.html?idxno=786030"
+  ],
+  "hook": 5,
+  "song": {
+    "title": "Achime Honja Nuneul Tteudeorado",
+    "artist": "Solar, LEE CHANGSUB"
+  },
+  "candidate_ids": [
+    "a098e1fb9703"
+  ],
+  "sensitivity": "normal",
+  "status": "draft"
+}

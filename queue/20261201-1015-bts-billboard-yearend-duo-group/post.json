@@ -1,0 +1,58 @@
+{
+  "id": "20261201-1015-bts-billboard-yearend-duo-group",
+  "created_at": "2026-12-01T01:15:00Z",
+  "news_key": "bts-billboard-2026-yearend-top-duo-group-no1",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "BTS top Billboard's 2026 year-end Top Duo/Group chart",
+  "highlight": "BTS",
+  "sub": "No. 18 on the overall Top Artists list, Taylor Swift is No. 1",
+  "photo": "https://newsimg.koreatimes.co.kr/2026/12/01/e1bb7330-d4d7-434a-849c-feb8244c79c4.jpeg",
+  "photo_alternates": [
+    "https://cdn.www.cineplay.co.kr/w900/q75/article-images/2026-06-11/4770a53e-337e-481c-a86e-095ec800199c.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Year-end ranks",
+    "rows": [
+      [
+        "Duo/Group",
+        "No. 1 · BTS"
+      ],
+      [
+        "Overall",
+        "No. 18 · BTS"
+      ],
+      [
+        "HUNTR/X",
+        "No. 20 overall"
+      ],
+      [
+        "KATSEYE",
+        "No. 25 overall"
+      ],
+      [
+        "Others",
+        "Stray Kids 60, JENNIE 76"
+      ]
+    ]
+  },
+  "source": "Source: Billboard 2026 Year-End Charts via Yonhap News",
+  "caption": "BTS are the No. 1 act on Billboard's 2026 year-end Top Artists – Duo/Group chart.\n\nThe group also landed at No. 18 on the overall Top Artists ranking, which combines the Hot 100, Billboard 200 and touring revenue. Their 5th studio album 'ARIRANG', led by 'Swim', became the first K-pop album to spend three weeks at No. 1 on the Billboard 200. HUNTR/X (No. 20), KATSEYE (No. 25), Stray Kids (No. 60) and JENNIE (No. 76) also made the overall list.\n\n📌 Source: Billboard, via Korean media (Yonhap News)\n#BTS #방탄소년단 #ARIRANG #Billboard #YearEndCharts #ARMY #kpop #kpopnews",
+  "sources": [
+    "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/bts-tops-billboards-year-end-top-duogroup-chart",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008871119",
+    "https://www.cineplay.co.kr/en-us/articles/31071"
+  ],
+  "hook": 9,
+  "song": {
+    "title": "Swim",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "fe993713e4d4"
+  ],
+  "sensitivity": "normal",
+  "status": "draft"
+}

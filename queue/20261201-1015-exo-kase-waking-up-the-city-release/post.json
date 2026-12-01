@@ -1,0 +1,64 @@
+{
+  "id": "20261201-1015-exo-kase-waking-up-the-city-release",
+  "created_at": "2026-12-01T01:15:00Z",
+  "news_key": "exo-kase-waking-up-the-city-debut-release-dec1",
+  "group": "EXO-KASE",
+  "category": "DEBUT",
+  "headline": "EXO-KASE debut today with 'Waking Up The City'",
+  "highlight": "EXO-KASE",
+  "sub": "Kai and Sehun's 1st mini album drops at 6 PM KST",
+  "photo": "https://newsimg.koreatimes.co.kr/2026/11/11/98c96e9f-0b0a-4b83-aff7-4e1e4c47dadf.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/GiJia0NC7uY/maxresdefault.jpg",
+    "https://image.koreajoongangdaily.com/12967358.jpg?imageId=12967358&width=1200&height=683"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "Debut details",
+    "rows": [
+      [
+        "Release",
+        "Dec 1 (Tue), 6 PM KST"
+      ],
+      [
+        "Album",
+        "1st mini 'Waking Up The City'"
+      ],
+      [
+        "Tracks",
+        "7, incl. a solo for each"
+      ],
+      [
+        "Showcase",
+        "Dec 1, 7:30 PM, YES24 Live Hall"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Title track is a rough hip-hop number",
+      "First live stage comes at the showcase",
+      "EXO's 3rd unit after EXO-CBX and EXO-SC",
+      "Sehun on the songs: 'the performance is incredible'"
+    ]
+  },
+  "source": "Source: SM Entertainment via Korean media",
+  "caption": "EXO-KASE, the new EXO unit of Kai and Sehun, officially debut today.\n\nTheir 1st mini album 'Waking Up The City' arrives at 6 PM KST with seven tracks, including a solo song from each member. The title track is a rough hip-hop song built on distorted bass and explosive drums, and the duo will perform it live for the first time at their 7:30 PM showcase at YES24 Live Hall in Seoul.\n\n📌 Source: SM Entertainment, via Korean media\n#EXOKASE #EXO #엑소 #KAI #SEHUN #WakingUpTheCity #kpop #kpopnews #kpopdebut",
+  "sources": [
+    "https://www.koreatimes.co.kr/entertainment/k-pop/20261111/exos-kai-sehun-to-debut-as-duo-exo-kase-on-dec-1",
+    "https://en.koreadaily.com/exo-kase-kai-sehun-unit-debut/",
+    "https://www.koreajoongangdaily.com/entertainment/exos-new-subunit-exokase-to-release-new-ep-in-december/12967318"
+  ],
+  "hook": 8,
+  "song": {
+    "title": "Waking Up The City",
+    "artist": "EXO-KASE"
+  },
+  "candidate_ids": [
+    "1b24aacc4f22"
+  ],
+  "sensitivity": "normal",
+  "status": "draft"
+}
