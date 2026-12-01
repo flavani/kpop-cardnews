@@ -1,0 +1,55 @@
+{
+  "id": "20261202-0011-xlov-2027-tour-cities",
+  "created_at": "2026-12-01T15:11:50Z",
+  "news_key": "xlov-2027-tour-lov-or-x-cities-melbourne-sydney-taipei",
+  "group": "XLOV",
+  "category": "TOUR",
+  "headline": "XLOV add Melbourne, Sydney, Taipei to 2027 tour",
+  "highlight": "XLOV",
+  "sub": "'L:(O)v or (X)' kicks off in Seoul on Jan 9–10",
+  "photo": "https://img.tenasia.co.kr/photo/202611/BF.46382170.1.jpg",
+  "photo_alternates": [
+    "https://0.soompi.io/wp-content/uploads/2026/12/01204548/xlov-2027-tour.jpeg",
+    "https://i3n.news1.kr/system/photos/2026/11/11/8209410/high.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: RBW, Strange Lab",
+  "info": {
+    "title": "Tour dates",
+    "rows": [
+      [
+        "Tour",
+        "'L:(O)v or (X)'"
+      ],
+      [
+        "Seoul",
+        "Jan 9–10, 2027"
+      ],
+      [
+        "Venue",
+        "Sungshin Women's Univ."
+      ],
+      [
+        "Next",
+        "Melbourne, Sydney, Taipei"
+      ]
+    ]
+  },
+  "source": "Source: Official announcement from RBW and Strange Lab",
+  "caption": "XLOV are taking their 2027 tour 'L:(O)v or (X)' overseas.\n\nOn Dec 1, the group revealed the tour cities: after opening in Seoul on Jan 9–10 at Sungshin Women's University's Woonjung Green Campus, XLOV head to Melbourne, Sydney and Taipei, with more cities to be announced. The Seoul shows also celebrate the group's 2nd debut anniversary on Jan 7.\n\n📌 Source: RBW, Strange Lab via Korean media (TenAsia, News1), Soompi\n#XLOV #엑스러브 #LOvorX #XLOVtour #kpoptour #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x",
+    "https://www.tenasia.co.kr/article/2026111188754",
+    "https://nol.yanolja.com/ticket/products/26016164"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "Hush",
+    "artist": "XLOV"
+  },
+  "candidate_ids": [
+    "6ef10b8f240e"
+  ],
+  "status": "draft"
+}
