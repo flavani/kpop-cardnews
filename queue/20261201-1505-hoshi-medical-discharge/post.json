@@ -1,0 +1,61 @@
+{
+  "id": "20261201-1505-hoshi-medical-discharge",
+  "created_at": "2026-12-01T06:06:00Z",
+  "news_key": "seventeen-hoshi-medical-discharge-acl-nov30",
+  "group": "SEVENTEEN",
+  "category": "OFFICIAL",
+  "headline": "SEVENTEEN's HOSHI medically discharged after ACL tear",
+  "highlight": "HOSHI",
+  "sub": "Left service Nov 30, 3 months early, to focus on rehab",
+  "photo": "https://image.fnnews.com/resource/media/image/2026/12/01/202612011426544003_l.jpg",
+  "photo_alternates": [
+    "https://image.fnnews.com/resource/media/image/2026/12/01/202612011426544003_e.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: HOSHI Instagram",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Discharged",
+        "Nov 30 (medical discharge)"
+      ],
+      [
+        "Injury",
+        "Complete right ACL tear"
+      ],
+      [
+        "When",
+        "Sept, during army troupe practice"
+      ],
+      [
+        "Original",
+        "Was due out Mar 15, 2027"
+      ],
+      [
+        "Return",
+        "TBD after medical advice"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from PLEDIS Entertainment",
+  "caption": "SEVENTEEN's HOSHI has been medically discharged from the military, about three and a half months ahead of schedule.\n\nAccording to PLEDIS Entertainment, HOSHI completely tore the ACL in his right knee in September while practicing with the army's performance team. He had surgery and has been in treatment since, and after a military review found normal service was no longer possible, he was discharged on Nov 30. He'll focus on rehab for now, and the agency says his return to official activities will be decided after consulting medical staff. Wishing him a full recovery 🙏\n\n📌 Source: Official statement from PLEDIS Entertainment (via Korean media)\n#SEVENTEEN #HOSHI #세븐틴 #호시 #CARAT #kpop #kpopnews",
+  "sources": [
+    "https://www.newsen.com/news_view.php?uid=202612011006092410",
+    "https://www.hankyung.com/article/202612011706H",
+    "https://www.dispatch.co.kr/2351557",
+    "https://www.fnnews.com/news/202612011417558472"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 9,
+  "song": {
+    "title": "Spider",
+    "artist": "HOSHI"
+  },
+  "candidate_ids": [
+    "00f1efe7c025",
+    "81f0c5334140",
+    "a0b858c7f1d0"
+  ],
+  "status": "draft"
+}

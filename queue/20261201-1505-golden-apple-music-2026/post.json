@@ -1,0 +1,58 @@
+{
+  "id": "20261201-1505-golden-apple-music-2026",
+  "created_at": "2026-12-01T06:06:00Z",
+  "news_key": "huntrx-golden-apple-music-2026-yearend-global-no4",
+  "group": "HUNTR/X",
+  "category": "CHART",
+  "headline": "HUNTR/X's 'Golden' ranks No. 4 on Apple Music's 2026 list",
+  "highlight": "HUNTR/X",
+  "sub": "Tops Apple Music's 'Sing' year-end chart for 2nd straight year",
+  "photo": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQX5lZF77eIpLgp-aWBwpSe00r8utGfkjZfng8LrtH7HqcrhaFo-ETZ9KFckatzQyYJS0HCuKBsHIZANQS2ekYpvwI-aBdAp3B8wELzmxSGNy-FUQlFroQD1hM4HVYGtVLXBgvm1ZgjKab1VV47l91fjmfcg.jpg?r=f68",
+  "photo_alternates": [
+    "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQVNu31_LOLcIi84BHBVusf1PdHbiZJsfJc6AFP5J_X0fU4VybNIXGmkZGk817xiB_KzqO4ryq2LG0P3QCMI8bJ4uE8-87TQ16JFxd-J9lTOUh99vj01CVRKS9uZnbC6fQm70s9Of-Jtr3RwKAdnM19eN.jpg?r=f68"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Netflix",
+  "info": {
+    "title": "Apple Music 2026",
+    "rows": [
+      [
+        "Global",
+        "No. 4 – 'Golden'"
+      ],
+      [
+        "Sing",
+        "No. 1 (2nd year)"
+      ],
+      [
+        "Lyrics",
+        "No. 5"
+      ],
+      [
+        "No. 1",
+        "Ella Langley 'Choosin' Texas'"
+      ],
+      [
+        "BTS",
+        "'Swim' at No. 23"
+      ]
+    ]
+  },
+  "source": "Source: Apple Music via Korean media",
+  "caption": "'Golden' from KPop Demon Hunters is No. 4 on Apple Music's global Top 100 of 2026.\n\nThe HUNTR/X hit also topped Apple Music's year-end Sing chart for the second year in a row and placed No. 5 on its lyrics chart. Ella Langley's 'Choosin' Texas' took No. 1 overall, while BTS' 'Swim' landed at No. 23. On the Korea list, CORTIS' 'REDRED' was No. 1.\n\n📌 Source: Apple Music (via Korean media)\n#HUNTRX #Golden #KPopDemonHunters #AppleMusic #BTS #kpop #kpopnews",
+  "sources": [
+    "https://news.jkn.co.kr/post/1136393",
+    "https://supple.kr/news/cmx43a6xrgqizkwp8eaph7sqr",
+    "https://korean-vibe.com/article/179542809117458"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Golden",
+    "artist": "HUNTR/X"
+  },
+  "candidate_ids": [
+    "ad4fe371cfc5"
+  ],
+  "status": "draft"
+}

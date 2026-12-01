@@ -1,0 +1,64 @@
+{
+  "id": "20261201-1505-ive-5th-anniversary",
+  "created_at": "2026-12-01T06:06:00Z",
+  "news_key": "ive-5th-debut-anniversary-dec1-2026",
+  "group": "IVE",
+  "category": "NEWS",
+  "headline": "IVE celebrate 5 years since debut",
+  "highlight": "IVE",
+  "sub": "\"We now understand each other without words,\" says Yujin",
+  "photo": "https://isp.edailystatic.com/data/isp/image/2026/12/01/isp20261201000175.1280x.0.jpg",
+  "photo_alternates": [
+    "https://cdn.stardailynews.co.kr/news/photo/202612/603611_603967_3459.jpeg",
+    "https://img.mydaily.co.kr/photos/2026/12/01/2026120111245903307_l.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Starship Entertainment",
+  "info": {
+    "title": "5 years of IVE",
+    "rows": [
+      [
+        "Debut",
+        "Dec 1, 2021 – 'ELEVEN'"
+      ],
+      [
+        "Daesang",
+        "11 grand prizes in total"
+      ],
+      [
+        "Albums",
+        "9 million-sellers in a row"
+      ],
+      [
+        "Encore",
+        "Jan 29–31, KSPO DOME"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "'BANG BANG' won the 2026 MMA daesang",
+      "Fan live on Berriz at 6 PM KST today",
+      "'Dive Day' content coming Dec 9",
+      "Rei: \"We achieved dreams we never imagined\""
+    ]
+  },
+  "source": "Source: Starship Entertainment via Korean media",
+  "caption": "IVE mark their 5th debut anniversary today, five years after 'ELEVEN' on Dec 1, 2021.\n\n\"There are now many things we understand without saying a word,\" Yujin said, adding that the team has grown stronger. The group has collected 11 daesang (grand prizes) in total and nine million-selling albums in a row since 'LOVE DIVE'. Next up: a fan live on Berriz tonight at 6 PM KST and the 'SHOW WHAT I AM' encore at KSPO DOME, Jan 29–31.\n\n📌 Source: Starship Entertainment (via Korean media)\n#IVE #아이브 #DIVE #IVE5thAnniversary #ELEVEN #kpop #kpopnews",
+  "sources": [
+    "https://www.stardailynews.co.kr/news/articleView.html?idxno=603611",
+    "https://isplus.com/article/view/isp202612010104",
+    "https://www.mydaily.co.kr/page/view/2026120111185091967"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "BANG BANG",
+    "artist": "IVE"
+  },
+  "candidate_ids": [
+    "dee31ee4643d"
+  ],
+  "status": "draft"
+}
