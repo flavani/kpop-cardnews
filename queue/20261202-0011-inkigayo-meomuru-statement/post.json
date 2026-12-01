@@ -51,5 +51,8 @@
     "777c0db9d1af",
     "c6db732d7ca7"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
