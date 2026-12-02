@@ -1,0 +1,49 @@
+{
+  "id": "20261203-0506-bts-spotify-wrapped-2026",
+  "created_at": "2026-12-02T20:06:00Z",
+  "news_key": "bts-spotify-wrapped-2026-global-top10",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "BTS land on all three of Spotify's 2026 global top 10s",
+  "highlight": "BTS",
+  "sub": "'ARIRANG' is the year's No. 2 most-streamed album worldwide",
+  "photo": "https://wimg.heraldcorp.com/news/cms/2026/04/16/news-p.v1.20260416.3c34ff3109e8424a95d4940bc8ad9e2a_P1.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/_gyultVTesk/maxresdefault.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Spotify Wrapped 2026",
+    "rows": [
+      [
+        "Albums",
+        "No. 2 – 'ARIRANG'"
+      ],
+      [
+        "Songs",
+        "No. 5 – 'SWIM'"
+      ],
+      [
+        "Artists",
+        "No. 5 – BTS"
+      ]
+    ]
+  },
+  "source": "Source: Spotify Wrapped 2026 global lists",
+  "caption": "BTS made Spotify's 2026 global top 10 lists for songs, artists AND albums.\n\nIn Spotify Wrapped 2026, released Dec 2, comeback album 'ARIRANG' ranked No. 2 among the year's most-streamed albums worldwide, behind only Bad Bunny. Title track 'SWIM' came in at No. 5 on the global songs list, and BTS ranked No. 5 among artists.\n\n📌 Source: Spotify Wrapped 2026\n#BTS #방탄소년단 #ARIRANG #SWIM #SpotifyWrapped #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1893171wpp/bts-makes-spotify-wrappeds-2026-global-lists-of-top-10-songs-artists-and-albums",
+    "https://www.yahoo.com/entertainment/music/articles/spotify-wrapped-2026-results-revealed-162744796.html"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "ac130106eddf"
+  ],
+  "status": "draft"
+}
