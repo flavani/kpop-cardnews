@@ -1,62 +1,6 @@
 {
- "last_run": "2026-12-02T01:05:27Z",
+ "last_run": "2026-12-02T06:07:00Z",
  "processed": {
-  "d67219052f6f": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "20261125-1005-ateez-up-hot100-3rd-entry"
-  },
-  "2747186a7dce": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "20261125-1005-riize-palnorte-2027"
-  },
-  "8ac5aa922b91": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "20261125-1005-illit-breakeven-bb200-3weeks"
-  },
-  "0786df1faed1": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "20261125-1005-ampersone-pathfinder-career-high"
-  },
-  "668dd07805b8": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "23c243be6f84": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "327d2d845d3a": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4502d1c6cf49": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "af8d0c97f8ae": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "07cfed0a0660": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4fdb0fd493f4": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b30686a7232a": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a0e9516de5c7": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e9c9ed972823": {
-   "at": "2026-11-25T01:06:00Z",
-   "result": "skip:excluded"
-  },
   "cadd1c403749": {
    "at": "2026-11-25T06:10:00Z",
    "result": "20261125-1510-straykids-run-it-seoul-special"
@@ -2952,6 +2896,138 @@
   "b2886c3638aa": {
    "at": "2026-12-02T01:05:27Z",
    "result": "skip:not-kpop"
+  },
+  "09a092c20292": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "20261202-1507-youtube-2026-yearend-h2h-rude"
+  },
+  "64cd79975492": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "20261202-1508-sm-2027-global-audition"
+  },
+  "9316708e4f66": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "20261202-1509-unicef-green-heart-bazaar-uknow"
+  },
+  "3abb0856ffd7": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "d783a40db3f0": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "6c324b44b2a0": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "2a82cecd6c38": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "85534a1e783b": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "ccc0c0c1ab37": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "574e54953657": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "057ddbe26858": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "d86553376845": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "9ae4e0042dfe": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "2f3df44e3c73": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "c038b410b459": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "565973368efd": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "38e358b4d5a0": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "fcf04995e945": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:excluded"
+  },
+  "5852b530b339": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6a2b4ced6e03": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d6943ea0812b": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "7c0a62e3e36b": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "b14cd8a7d6ee": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a8efff8e3c25": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e8a8b7e3bebd": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6218cd362faa": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "84a12de285fe": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5af079db7a27": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "ef01d5b48df9": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "8edbcdcfbab7": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0cd2868d2822": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a83f4f1f4740": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:duplicate"
+  },
+  "b7b57a2f77a0": {
+   "at": "2026-12-02T06:07:00Z",
+   "result": "skip:duplicate"
   }
  }
 }

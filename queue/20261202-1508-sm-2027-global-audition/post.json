@@ -1,0 +1,60 @@
+{
+  "id": "20261202-1508-sm-2027-global-audition",
+  "created_at": "2026-12-02T06:07:00Z",
+  "news_key": "sm-2027-global-audition-announce",
+  "group": "SM Entertainment",
+  "category": "OFFICIAL",
+  "headline": "SM opens 2027 Global Audition in 5 countries",
+  "highlight": "SM",
+  "sub": "Open to anyone born 2008–2016, regardless of nationality",
+  "photo": "https://images.khan.co.kr/article/2026/12/01/news-p.v1.20261201.b6833a3dadbf4fc39bcf47e4de5f17db_P1.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/Co3uWmu4r-w/maxresdefault.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "Audition details",
+    "rows": [
+      [
+        "Countries",
+        "Korea, Japan, US, Canada, China"
+      ],
+      [
+        "Eligible",
+        "Born 2008–2016"
+      ],
+      [
+        "Fields",
+        "Vocal, dance, rap, acting"
+      ],
+      [
+        "Apply",
+        "Pre-register on SM Audition site"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Schedule",
+    "items": [
+      "Korea: Busan Jan 9 to Seoul Jan 23, 2027",
+      "Japan: Tokyo, Fukuoka, Nagoya, Osaka in March",
+      "North America: Toronto, New Jersey, LA, Mar 20–Apr 3",
+      "China dates and sign-up details due around March"
+    ]
+  },
+  "source": "Source: SM Entertainment, via Korean media",
+  "caption": "SM Entertainment is looking for its next K-pop stars with the 2027 SM Global Audition.\n\nAuditions will be held in Korea, Japan, the US, Canada and China, and anyone born between 2008 and 2016 can apply regardless of nationality, in vocal, dance, rap or acting. Pre-registration for Korea, Japan, the US and Canada opened Dec 1 at noon KST on the official SM Audition website. The Korea leg runs from Busan (Jan 9) to Seoul (Jan 23), with Japan and North America in March and April.\n\n📌 Source: SM Entertainment, via Korean media (Sports Kyunghyang, Joy News 24)\n#SMEntertainment #SMTOWN #SMGlobalAudition #kpopaudition #audition #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612011314003/",
+    "https://www.joynews24.com/view/2032616",
+    "https://www.youtube.com/shorts/Co3uWmu4r-w"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": null,
+  "candidate_ids": [
+    "64cd79975492"
+  ],
+  "status": "draft"
+}
