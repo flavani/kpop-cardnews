@@ -1,0 +1,53 @@
+{
+  "id": "20261203-1506-newjeans-omg-1b-spotify",
+  "created_at": "2026-12-03T06:06:00Z",
+  "news_key": "newjeans-omg-spotify-1-billion-streams-dec1",
+  "group": "NewJeans",
+  "category": "CHART",
+  "headline": "NewJeans' 'OMG' tops 1 billion streams on Spotify",
+  "highlight": "NewJeans",
+  "sub": "The group's first song to join Spotify's Billions Club",
+  "photo": "https://images.khan.co.kr/article/2026/12/03/news-p.v1.20261203.0598e86e33fb46179370fcf1d8dac1f9_P1.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16292245_2107098_3325.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: ADOR",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Song",
+        "'OMG' (released Jan 2, 2023)"
+      ],
+      [
+        "Streams",
+        "1,000,092,863 as of Dec 1"
+      ],
+      [
+        "Next up",
+        "'Ditto', 'Super Shy' at 900M+"
+      ],
+      [
+        "Total",
+        "8.3B+ streams on Spotify"
+      ]
+    ]
+  },
+  "source": "Source: Spotify data via Korean media",
+  "caption": "NewJeans' 'OMG' has officially crossed 1 billion streams on Spotify! 🎉\n\nThe 2023 hit logged 1,000,092,863 streams as of Dec 1, making it the group's first song to enter Spotify's Billions Club. 'Ditto' and 'Super Shy' are close behind with over 900 million streams each, and NewJeans' songs have now passed 8.3 billion streams combined on the platform.\n\n📌 Source: Spotify data, via Korean media (Sports Kyunghyang, Topstar News)\n#NewJeans #뉴진스 #OMG #Spotify #BillionsClub #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/en/article/202612031053007/",
+    "https://global.topstarnews.net/en/articleView.html?idxno=16292245"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "OMG",
+    "artist": "NewJeans"
+  },
+  "candidate_ids": [
+    "8ec1ccdd15cf"
+  ],
+  "status": "draft"
+}

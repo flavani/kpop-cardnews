@@ -1,0 +1,67 @@
+{
+  "id": "20261203-1506-zb1-into-the-v-tour",
+  "created_at": "2026-12-03T06:06:00Z",
+  "news_key": "zerobaseone-2027-world-tour-into-the-v-seoul-feb5-7-cities",
+  "group": "ZEROBASEONE",
+  "category": "TOUR",
+  "headline": "ZEROBASEONE announce 2027 world tour 'INTO THE V'",
+  "highlight": "ZEROBASEONE",
+  "sub": "Kicks off in Seoul Feb 5–7, with their first North America tour",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261203141429_2427925_1200_1698.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16292455_2107316_132.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: WAKEONE",
+  "info": {
+    "title": "Tour details",
+    "rows": [
+      [
+        "Tour",
+        "'INTO THE V'"
+      ],
+      [
+        "Kickoff",
+        "Seoul, Feb 5–7, 2027"
+      ],
+      [
+        "Scale",
+        "14 shows in 10 regions"
+      ],
+      [
+        "Asia",
+        "Kaohsiung, Singapore, Tokyo"
+      ],
+      [
+        "N. America",
+        "6 cities incl. LA, NY"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "First North America tour for the group",
+      "Seattle, SF, LA, Dallas, Chicago, New York",
+      "More cities to be announced later",
+      "New album drops Jan 18, before the tour"
+    ]
+  },
+  "source": "Source: WAKEONE via Korean media",
+  "caption": "ZEROBASEONE are heading out on their 2027 world tour, 'INTO THE V'! 🌍\n\nThe five-member group will open the tour in Seoul from Feb 5 to 7, 2027, then visit Kaohsiung, Singapore, Tokyo, Seattle, San Francisco, Los Angeles, Dallas, Chicago and New York — 14 shows across 10 regions so far. It marks their first North American tour, and more cities are set to be announced. Before that, ZEROBASEONE return with a new album on Jan 18.\n\n📌 Source: WAKEONE, via Korean media (Etoday, Joy News 24)\n#ZEROBASEONE #ZB1 #제로베이스원 #INTO_THE_V #ZB1WorldTour #kpoptour #kpop #kpopnews",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2656495",
+    "https://www.joynews24.com/view/2033513",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16292455"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "TOP 5",
+    "artist": "ZEROBASEONE"
+  },
+  "candidate_ids": [
+    "fe8a11c25f97"
+  ],
+  "status": "draft"
+}

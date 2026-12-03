@@ -1,78 +1,6 @@
 {
- "last_run": "2026-12-03T01:05:00Z",
+ "last_run": "2026-12-03T06:06:00Z",
  "processed": {
-  "6b304efbc7d4": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "20261126-1007-txt-perfectstorm-circle-album"
-  },
-  "0048e55c9b9c": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "20261126-1007-yooksungjae-ninetosix-premiere"
-  },
-  "26e33bc6212c": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "20261126-1007-yooksungjae-ninetosix-premiere"
-  },
-  "e4ac51c92e0e": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:excluded"
-  },
-  "f55b80a4f5cc": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:excluded"
-  },
-  "87f54ab9ab08": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:excluded"
-  },
-  "4bee3b1f7a79": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:excluded"
-  },
-  "3dd60ed74fc7": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:excluded"
-  },
-  "b48e0b807341": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8ff405ee9532": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "738987151da1": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1cee2ce01d20": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "58d841b3dcf5": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d245398408f5": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e6cb326e10a5": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "9a1f40610436": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "43ed1c45cae6": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
-  "db927cd7fa27": {
-   "at": "2026-11-26T01:07:00Z",
-   "result": "skip:not-kpop"
-  },
   "59a757d584c9": {
    "at": "2026-11-26T06:06:00Z",
    "result": "20261126-1506-code-kunst-prankstar-jungkook"
@@ -3024,6 +2952,98 @@
   "889a5d90df37": {
    "at": "2026-12-03T01:05:00Z",
    "result": "skip:no-photo"
+  },
+  "fe8a11c25f97": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "20261203-1506-zb1-into-the-v-tour"
+  },
+  "8ec1ccdd15cf": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "20261203-1506-newjeans-omg-1b-spotify"
+  },
+  "8d3a241ba033": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "20261203-1506-twice-mufg-stadium-bluray"
+  },
+  "3e9ca68d9594": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "20261203-1506-junggigo-wonderland"
+  },
+  "d8bedeadbdec": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "c3268c13c67e": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "822c028f231e": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "a46246e38259": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "34750ab524e5": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "2c21e1e43f67": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "9e998ad8190f": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "20f720756615": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "54c7c83509ef": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "027dd5599c63": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "9e2b4e8b2d14": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5f8a8739e279": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2f4755cb1281": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d4364425c538": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d7514e221db3": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6ee90a883496": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "73b9c1b00b40": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f05f116b7501": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "c88580b97007": {
+   "at": "2026-12-03T06:06:00Z",
+   "result": "skip:duplicate"
   }
  }
 }
