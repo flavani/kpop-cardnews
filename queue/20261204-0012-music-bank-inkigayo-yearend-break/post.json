@@ -1,0 +1,51 @@
+{
+  "id": "20261204-0012-music-bank-inkigayo-yearend-break",
+  "news_key": "music-bank-inkigayo-4-week-yearend-hiatus-dec2026",
+  "group": "Music Bank",
+  "category": "NEWS",
+  "headline": "Music Bank and Inkigayo take a 4-week year-end break",
+  "highlight": "Music Bank",
+  "sub": "Both KBS and SBS shows return in January 2027",
+  "photo": "https://i.ytimg.com/vi/sB0GFVaKP5w/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/sB0GFVaKP5w/sddefault.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: KBS Kpop",
+  "info": {
+    "title": "Break schedule",
+    "rows": [
+      [
+        "Music Bank",
+        "Off Dec 11 – Jan 1"
+      ],
+      [
+        "Returns",
+        "Jan 8 (Fri), KBS2"
+      ],
+      [
+        "Inkigayo",
+        "Off Dec 13 – Jan 3"
+      ],
+      [
+        "Returns",
+        "Jan 10 (Sun), SBS"
+      ]
+    ]
+  },
+  "source": "Source: Official notices from 'Music Bank' and 'Inkigayo'",
+  "caption": "Two of K-pop's weekly music shows are going quiet for the holidays 📺\n\nKBS2's 'Music Bank' will skip Dec 11, 18, 25 and Jan 1, returning Jan 8. SBS's 'Inkigayo' will be off Dec 13, 20, 27 and Jan 3, coming back Jan 10. Both shows posted the notices on their official websites on Dec 3.\n\n📌 Source: Official program notices (KBS, SBS) via Korean media\n#MusicBank #Inkigayo #뮤직뱅크 #KBS #SBS #kpopmusicshow #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1893402wpp/music-bank-to-go-on-4-week-hiatus",
+    "https://www.soompi.com/article/1893461wpp/inkigayo-to-not-air-for-4-weeks"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": null,
+  "candidate_ids": [
+    "928bc4a628c7",
+    "03268da57716"
+  ],
+  "created_at": "2026-12-03T15:12:00Z",
+  "status": "draft"
+}

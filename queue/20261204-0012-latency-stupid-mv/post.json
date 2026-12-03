@@ -1,0 +1,33 @@
+{
+  "id": "20261204-0012-latency-stupid-mv",
+  "news_key": "latency-stupid-mv-release-dec3",
+  "group": "LATENCY",
+  "category": "MV",
+  "headline": "LATENCY release music video for 'STUPID'",
+  "highlight": "LATENCY",
+  "sub": "The band of former girl group members is back with a new track",
+  "photo": "https://i.ytimg.com/vi/or6bhV-f34Q/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/HyTAPIeJjZA/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: 1theK",
+  "source": "Source: Official MV via 1theK",
+  "caption": "LATENCY are back with a new music video for 'STUPID' 🎸\n\nThe band, made up of members who previously debuted in girl groups, unveiled the MV on Dec 3 at 6 PM KST following an official teaser.\n\n📌 Source: Official MV on 1theK\n#LATENCY #레이턴시 #STUPID #kband #newmusic #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=or6bhV-f34Q",
+    "https://www.youtube.com/watch?v=HyTAPIeJjZA",
+    "https://www.allkpop.com/article/2026/03/latency-debut-with-self-titled-track-latency"
+  ],
+  "sensitivity": "normal",
+  "hook": 3,
+  "song": {
+    "title": "STUPID",
+    "artist": "LATENCY"
+  },
+  "candidate_ids": [
+    "f64649800bbc"
+  ],
+  "created_at": "2026-12-03T15:12:00Z",
+  "status": "draft"
+}
