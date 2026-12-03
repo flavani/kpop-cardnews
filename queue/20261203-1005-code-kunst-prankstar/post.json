@@ -1,0 +1,65 @@
+{
+  "id": "20261203-1005-code-kunst-prankstar",
+  "created_at": "2026-12-03T01:05:00Z",
+  "news_key": "code-kunst-prankstar-6th-album-jungkook-release-dec3",
+  "group": "CODE KUNST",
+  "category": "RELEASE",
+  "headline": "CODE KUNST drops 6th album 'Prankstar' with BTS' Jung Kook",
+  "highlight": "CODE KUNST",
+  "sub": "Jung Kook features on double title track 'Love Is Blind'",
+  "photo": "https://img.mydaily.co.kr/photos/2026/11/26/2026112613305114724_l.JPG",
+  "photo_alternates": [
+    "https://image.mediapen.com/news/202611/news_1140454_1795683057_m.jpg",
+    "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high/21/2026/11/2026112613212565362_1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Duover Entertainment",
+  "info": {
+    "title": "Release details",
+    "rows": [
+      [
+        "Release",
+        "Dec 3 (Thu), 6 PM KST"
+      ],
+      [
+        "Album",
+        "6th full album 'Prankstar'"
+      ],
+      [
+        "Tracks",
+        "14 songs"
+      ],
+      [
+        "Titles",
+        "'Prankstar', 'Love Is Blind'"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "First full album in about 3 years",
+      "'Prankstar' features DPR IAN",
+      "Also with Crush, WOODZ, DAY6's Young K, Colde",
+      "Actress Kim Min-ha also joins the album"
+    ]
+  },
+  "source": "Source: Duover Entertainment via Korean media",
+  "caption": "Producer CODE KUNST releases his 6th full album 'Prankstar' today, Dec 3, at 6 PM KST, with BTS' Jung Kook on a title track.\n\nThe 14-track album, his first full-length in about three years, has two title tracks: 'Love Is Blind (Feat. Jung Kook of BTS)' and 'Prankstar (Feat. DPR IAN)'. The lineup also includes Crush, WOODZ, DAY6's Young K, Colde, DeVita, Joyce Wrice and actress Kim Min-ha.\n\n📌 Source: Duover Entertainment, via Korean media (TenAsia, Star News, MyDaily)\n#CODEKUNST #Prankstar #JungKook #BTS #LoveIsBlind #DPRIAN #WOODZ #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026120361094",
+    "https://www.starnewskorea.com/music/2026/11/26/2026112613212565362",
+    "https://www.mydaily.co.kr/page/view/2026112613282786212",
+    "https://www.mediapen.com/news/view/1140454"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "Love Is Blind (Feat. Jung Kook of BTS)",
+    "artist": "CODE KUNST"
+  },
+  "candidate_ids": [
+    "cf266826bb1a"
+  ],
+  "status": "draft"
+}
