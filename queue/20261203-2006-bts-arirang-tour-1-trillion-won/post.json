@@ -1,0 +1,63 @@
+{
+  "id": "20261203-2006-bts-arirang-tour-1-trillion-won",
+  "created_at": "2026-12-03T11:07:00Z",
+  "news_key": "bts-arirang-tour-ticket-revenue-755m-billboard-oct-boxscore",
+  "group": "BTS",
+  "category": "TOUR",
+  "headline": "BTS' 'ARIRANG' tour nears ₩1 trillion in ticket sales",
+  "highlight": "BTS",
+  "sub": "$755.8M and 3.8M tickets sold from April through October",
+  "photo": "https://cphoto.asiae.co.kr/listimglink/1/2026120316341833856_1796283258.jpg",
+  "photo_alternates": [
+    "https://image.fnnews.com/resource/media/image/2026/12/03/202612031640359011_l.jpg",
+    "https://cphoto.asiae.co.kr/listimglink/1/2026120316352333858_1796283323.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Gross",
+        "$755.8M (about ₩997.9B)"
+      ],
+      [
+        "Tickets",
+        "3.8 million sold"
+      ],
+      [
+        "Period",
+        "April to October 2026"
+      ],
+      [
+        "October",
+        "14 shows, $169.5M"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "No. 1 on Billboard's October Top Tours chart",
+      "Their 4th monthly No. 1 this year, 6th overall",
+      "Billboard sees an all-time top 5 tour by the end",
+      "Asia leg continues in Bangkok Dec 3, 5 and 6"
+    ]
+  },
+  "source": "Source: Billboard boxscore via Korean media",
+  "caption": "BTS' 'ARIRANG' world tour is closing in on 1 trillion won in ticket sales.\n\nAccording to Billboard's latest boxscore, the tour grossed $755.8 million (about ₩997.9 billion) from 3.8 million tickets between April and October. The 14-show South America run in October alone brought in $169.5 million and about 850,000 fans, topping Billboard's monthly Top Tours chart. Billboard expects the tour to finish among the five highest-grossing tours of all time.\n\n📌 Source: Billboard boxscore, via Korean media (Financial News, Asia Economy)\n#BTS #방탄소년단 #ARIRANG #BTSWorldTour #ARMY #Billboard #kpop #kpopnews",
+  "sources": [
+    "https://www.fnnews.com/news/202612031635094346",
+    "https://view.asiae.co.kr/article/2026120316392769463"
+  ],
+  "sensitivity": "normal",
+  "hook": 10,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "cfe329c2a78a"
+  ],
+  "status": "draft"
+}
