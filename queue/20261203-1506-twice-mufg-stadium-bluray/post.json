@@ -7,7 +7,7 @@
   "headline": "TWICE release Tokyo National Stadium concert on Blu-ray",
   "highlight": "TWICE",
   "sub": "Their record-making stadium show from April, now on DVD and Blu-ray",
-  "photo": "https://img.sportsworldi.com/content/image/2026/12/03/20261203507172.jpg",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16292205_2107066_48.jpg",
   "photo_alternates": [
     "https://cdn.topstarnews.net/news/photo/202612/16292205_2107066_48.jpg"
   ],
@@ -59,5 +59,8 @@
   "candidate_ids": [
     "8d3a241ba033"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
