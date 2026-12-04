@@ -1,0 +1,54 @@
+{
+  "id": "20261204-1505-jin-birthday-donation-3-hospitals",
+  "created_at": "2026-12-04T06:05:00Z",
+  "news_key": "bts-jin-birthday-donation-2026-three-hospitals-300m-won",
+  "group": "BTS",
+  "category": "NEWS",
+  "headline": "BTS' Jin donates ₩300 million to 3 hospitals on his birthday",
+  "highlight": "BTS' Jin",
+  "sub": "₩100 million each to support patients in need",
+  "photo": "https://wimg.heraldcorp.com/news/cms/2026/12/04/news-p.v1.20261204.579ded2a2d32460897f3f3d75f704d4f_P1.jpg",
+  "photo_alternates": [
+    "https://cdn.kormedi.com/wp-content/uploads/2026/12/bts.jpg",
+    "https://kormedi.com/wp-content/uploads/2026/12/bts.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Where it goes",
+    "rows": [
+      [
+        "Asan",
+        "Seoul Asan Medical Center"
+      ],
+      [
+        "SCH",
+        "Soonchunhyang Univ. Seoul Hospital"
+      ],
+      [
+        "KU",
+        "Korea Univ. Anam Hospital"
+      ],
+      [
+        "Each",
+        "₩100 million (about $76K)"
+      ]
+    ]
+  },
+  "source": "Source: Korean media, citing the hospitals",
+  "caption": "BTS' Jin marked his Dec 4 birthday by donating a total of ₩300 million (about $228K) to three hospitals in Seoul 💜\n\nSeoul Asan Medical Center, Soonchunhyang University Seoul Hospital and Korea University Anam Hospital each received ₩100 million. The funds will help cover treatment costs for patients who are struggling financially. \"I wanted to take part in something meaningful on my birthday,\" Jin said, according to the hospital.\n\n📌 Source: Korean media, via the hospitals\n#Jin #BTS #HappyJinDay #방탄소년단 #donation #kpop #kpopnews",
+  "sources": [
+    "https://biz.heraldcorp.com/article/10959081",
+    "https://kormedi.com/2918457/"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "Don't Say You Love Me",
+    "artist": "Jin"
+  },
+  "candidate_ids": [
+    "85297ab4edb3"
+  ],
+  "status": "draft"
+}
