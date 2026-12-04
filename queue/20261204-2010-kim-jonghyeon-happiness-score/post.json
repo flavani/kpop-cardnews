@@ -1,0 +1,57 @@
+{
+  "id": "20261204-2010-kim-jonghyeon-happiness-score",
+  "created_at": "2026-12-04T11:10:00Z",
+  "news_key": "kim-jonghyeon-happiness-score-release-mv-dec4",
+  "group": "KIM JONGHYEON",
+  "category": "RELEASE",
+  "headline": "KIM JONGHYEON releases new single 'Happiness Score'",
+  "highlight": "KIM JONGHYEON",
+  "sub": "His first comeback since finishing military service in March",
+  "photo": "https://i.ytimg.com/vi/6hDHIKm0FQE/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/11/30/news-p.v1.20261130.9f817f33de804661a358b1dea9a04ae2_P1.jpg",
+    "https://cdn.specialtimes.co.kr/news/photo/202611/488978_474558_1520.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Evermore Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Single",
+        "'Happiness Score'"
+      ],
+      [
+        "Release",
+        "Dec 4, 6 PM KST"
+      ],
+      [
+        "Stage",
+        "KBS 'Music Bank' Dec 4"
+      ],
+      [
+        "Fan concert",
+        "'HAPPY CEREMONY' Dec 13"
+      ]
+    ]
+  },
+  "source": "Source: Evermore Entertainment, via Korean media",
+  "caption": "KIM JONGHYEON is back with his new single 'Happiness Score', out now with its music video.\n\nIt's the former NU'EST leader's first release since completing his military service in March. He performed the song on KBS 'Music Bank' on Dec 4, and will meet fans at his fan concert 'HAPPY CEREMONY' on Dec 13 at Mapo Art Center in Seoul.\n\n📌 Source: Evermore Entertainment, via Korean media\n#KIMJONGHYEON #김종현 #HappinessScore #NUEST #comeback #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/en/article/202611302201017",
+    "https://www.specialtimes.co.kr/news/articleView.html?idxno=488978"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Happiness Score",
+    "artist": "KIM JONGHYEON"
+  },
+  "candidate_ids": [
+    "c038b88e0b3c",
+    "86827e298547",
+    "d9bbafedf85a",
+    "323ebdfa91ef"
+  ],
+  "status": "draft"
+}

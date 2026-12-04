@@ -1,338 +1,6 @@
 {
- "last_run": "2026-12-04T06:05:00Z",
+ "last_run": "2026-12-04T11:10:00Z",
  "processed": {
-  "6747dac68f66": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "20261127-1525-txt-see-you-tomorrow-spotify-100m"
-  },
-  "0a9e96acde51": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "20261127-1525-illit-moka-gradual-return"
-  },
-  "132bd286e21c": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "20261127-1525-sjde-destival-2027-tour"
-  },
-  "6b9e200bbfc8": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "20261127-1525-jeonwoong-solo-debut"
-  },
-  "de02e373f929": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4c12d3edb2a9": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e99a4575c685": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "66e29a251ebd": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ccc325793d66": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "798bdf429844": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "749fa1c5e856": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "87c5452320bd": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7782f160a229": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "29e6cff67c36": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "38e09cbb2294": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c862eece3ec7": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "eee0ae2d6430": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b44385c98507": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1cb552c98555": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "13be379d7408": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "38c01595b9f9": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:not-kpop"
-  },
-  "fe9eb0c734ca": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "a3a5844f20a6": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "983d4f26cdf1": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "477cb1dd33a5": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "a4f67111d06b": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "473e2cd0568c": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "417d55f9757b": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "ac80dee2bee0": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "0fd022ff7109": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "e4a750904009": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "4a0400b93060": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "880c6c4b85cc": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "6226e46ac682": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "3b09374a1075": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "beeb18e295b5": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "019d276375dc": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "6f1ca9af6cb8": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "bd0e6968ba3a": {
-   "at": "2026-11-27T06:25:00Z",
-   "result": "skip:excluded"
-  },
-  "522a74c016a8": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "79f1901d22eb": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "4fb17f5c8554": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b88eeed18c6f": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "9bb484e820ea": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "28f307bfd462": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "2a72be6e666c": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a922a7b7ffdc": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "276c91b26e3a": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "5ae039b21852": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "443521d6740b": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "6255553af5f7": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "4ac5f5ee50e6": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f5714f635f1e": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3cf3fd6446b1": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3b2599ea8045": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d1459b6694fb": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "746728a54ea5": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f9ec16911451": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "badf0012e2e4": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f9b860cdf0e7": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a1b05f3faa2a": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "1faa8904e2e3": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d0ff96003bd3": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "ad382abffbe7": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "8f0900fe2906": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f0e605e16c12": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "ac2bf46da936": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "06abf505ff19": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "9d137b8cf6a9": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "5a4c9af234ad": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "20261127-2005-exo-kase-mv-teaser"
-  },
-  "c5495ffa0523": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "16e9b0921f82": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "aab9c9a31940": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "843cd49effd6": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d53c595c9064": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4ebe639454c4": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "57eb72db4c68": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bd0dfebadb05": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1f3e3334cd3b": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ee94fd398b60": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6425e337197a": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "0b0f8a999d4f": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "dd6d0196573c": {
-   "at": "2026-11-27T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
   "88af838e8e1a": {
    "at": "2026-11-27T15:06:00Z",
    "result": "skip:not-kpop"
@@ -3016,6 +2684,186 @@
   "31261dca2cdd": {
    "at": "2026-12-04T06:05:00Z",
    "result": "skip:excluded"
+  },
+  "f5f844b482cc": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-bts-rollingstone-2026-hooligan-19"
+  },
+  "66a01faebc7c": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-bts-rollingstone-2026-hooligan-19"
+  },
+  "5c3563b45646": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-hwang-minhyun-iseops-romance"
+  },
+  "c038b88e0b3c": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-kim-jonghyeon-happiness-score"
+  },
+  "86827e298547": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-kim-jonghyeon-happiness-score"
+  },
+  "d9bbafedf85a": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-kim-jonghyeon-happiness-score"
+  },
+  "323ebdfa91ef": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "20261204-2010-kim-jonghyeon-happiness-score"
+  },
+  "4601e17aeb16": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "4162f9b0e326": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "4e94f3632a90": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "80a16ae6883c": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "f9e3f8ccfe06": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "a421ffb32785": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "01eddc58fec8": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "aad71bdcc140": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "74c221e8bb88": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "bdf65a88dac1": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "d7892829cb39": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "005c98118bfa": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "bf3009056873": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "29cde44ce1dd": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "cd1b37446bc5": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "0a5161827d92": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "c7be47c5813b": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "7a51a9e3e589": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "1ae7cd81bfd8": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "6ae888725bcb": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "2e42a44a796b": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "cfcb733b4ae7": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "9156664d924a": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "1ce4f0bb137c": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "b995e3add3a7": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4adff9c1ea18": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d8151b15b342": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f50c2a2bcd70": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "713590fa6cbf": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "000619d0f52d": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "ea28878a078a": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "c66fc85b827b": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "c3f1f813ba21": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "fbdda1c0d1ac": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "728ba919435d": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bafb07bad9b5": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:duplicate"
+  },
+  "1960d15ce90f": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:duplicate"
+  },
+  "6ee28ab1e08a": {
+   "at": "2026-12-04T11:10:00Z",
+   "result": "skip:no-photo"
   }
  }
 }
