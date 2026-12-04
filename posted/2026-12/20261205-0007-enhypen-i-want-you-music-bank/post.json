@@ -30,8 +30,19 @@
     "cf6ce365aaea"
   ],
   "created_at": "2026-12-04T15:07:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "359619438592783",
+    "title": "Money",
+    "display_artist": "Mika Lett"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18077348435772264",
+  "permalink": "https://www.instagram.com/reel/DgiGngolIUK/",
+  "published_at": "2026-12-04T16:11:48Z"
 }
