@@ -1,0 +1,34 @@
+{
+  "id": "20261205-0007-enhypen-i-want-you-music-bank",
+  "news_key": "enhypen-i-want-you-music-bank-first-win-dec4",
+  "group": "ENHYPEN",
+  "category": "MUSIC SHOW",
+  "headline": "ENHYPEN take first 'I Want You' win on 'Music Bank'",
+  "highlight": "ENHYPEN",
+  "sub": "They beat ILLIT's 'You're Under Arrest' with 11,414 points",
+  "photo": "https://i.ytimg.com/vi/1Ym2ZWYdpuA/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/_8dsPmA3xg4/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: KBS Kpop",
+  "source": "Source: KBS 'Music Bank' (Dec 4 broadcast)",
+  "caption": "ENHYPEN just picked up their first music show trophy for 'I Want You'! 🏆\n\nOn the Dec 4 episode of KBS 'Music Bank', ENHYPEN topped the chart with 11,414 points, beating ILLIT's 'You're Under Arrest'. It's the first win for 'I Want You', the fan song whose lyrics were written by all six members.\n\n📌 Source: KBS 'Music Bank'\n#ENHYPEN #엔하이픈 #IWantYou #MusicBank #ENGENE #musicshowwin #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1893868wpp/watch-txt-takes-2nd-win-for-angel-bite-on-music-bank-performances-by-nayeon-enhypen-and-more-2",
+    "https://www.youtube.com/watch?v=_8dsPmA3xg4",
+    "https://sports.khan.co.kr/en/article/202611010812007"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "I Want You",
+    "artist": "ENHYPEN"
+  },
+  "candidate_ids": [
+    "fc136b79fbdf",
+    "cf6ce365aaea"
+  ],
+  "created_at": "2026-12-04T15:07:00Z",
+  "status": "draft"
+}
