@@ -53,5 +53,8 @@
     "d9bbafedf85a",
     "323ebdfa91ef"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
