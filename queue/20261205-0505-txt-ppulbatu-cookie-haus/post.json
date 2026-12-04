@@ -8,16 +8,36 @@
   "highlight": "TXT",
   "sub": "The five characters turn into cookies at Shinsegae Gangnam",
   "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261203163319_2428070_1200_1600.jpg",
-  "photo_alternates": ["https://cdn.thefairnews.co.kr/news/photo/202612/96475_144068_3749.jpg"],
+  "photo_alternates": [
+    "https://cdn.thefairnews.co.kr/news/photo/202612/96475_144068_3749.jpg"
+  ],
   "focus": "50% 40%",
   "credit": "Photo: Shinsegae Department Store",
-  "info": {"title": "At a glance", "rows": [
-    ["Dates", "Dec 4 – Dec 13"],
-    ["Venue", "Shinsegae Gangnam, B1 event hall"],
-    ["Merch", "Reservation via Weverse Spot"],
-    ["Collab", "3 desserts with Maison M.O"],
-    ["Perk", "Random photocard w/ ₩50,000+ buy"]
-  ]},
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Dates",
+        "Dec 4 – Dec 13"
+      ],
+      [
+        "Venue",
+        "Shinsegae Gangnam, B1 event hall"
+      ],
+      [
+        "Merch",
+        "Reservation via Weverse Spot"
+      ],
+      [
+        "Collab",
+        "3 desserts with Maison M.O"
+      ],
+      [
+        "Perk",
+        "Random photocard w/ ₩50,000+ buy"
+      ]
+    ]
+  },
   "source": "Source: Shinsegae Department Store via Korean media",
   "caption": "TXT's characters PPULBATU have opened their new 'COOKIE HAUS' pop-up in Seoul! 🍪\n\nRunning Dec 4–13 at Shinsegae Department Store's Gangnam branch (B1), the pop-up recreates the animation's cookie shop with a baking room, cookie shelves and photo zones — the characters' looks change with how 'baked' they are. New theme merch (keyrings, ornaments, snow globe makers and more) is sold by reservation, plus three desserts made with French bakery brand Maison M.O. Spend ₩50,000+ on character goods to get a random TXT member photocard.\n\n📌 Source: Shinsegae Department Store via Korean media (Etoday, The Fair News)\n#TXT #TOMORROW_X_TOGETHER #투모로우바이투게더 #PPULBATU #COOKIEHAUS #MOA #popupstore #kpop #kpopnews",
   "sources": [
@@ -27,7 +47,15 @@
   ],
   "sensitivity": "normal",
   "hook": 5,
-  "song": {"title": "Angel Bite", "artist": "TOMORROW X TOGETHER"},
-  "candidate_ids": ["46c8f4d432f6"],
-  "status": "draft"
+  "song": {
+    "title": "Angel Bite",
+    "artist": "TOMORROW X TOGETHER"
+  },
+  "candidate_ids": [
+    "46c8f4d432f6"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
