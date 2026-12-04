@@ -1,0 +1,33 @@
+{
+  "id": "20261205-0505-txt-ppulbatu-cookie-haus",
+  "created_at": "2026-12-04T20:05:00Z",
+  "news_key": "txt-ppulbatu-cookie-haus-popup-shinsegae-gangnam-dec4-13",
+  "group": "TXT",
+  "category": "NEWS",
+  "headline": "TXT's PPULBATU open 'Cookie Haus' pop-up in Seoul",
+  "highlight": "TXT",
+  "sub": "The five characters turn into cookies at Shinsegae Gangnam",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261203163319_2428070_1200_1600.jpg",
+  "photo_alternates": ["https://cdn.thefairnews.co.kr/news/photo/202612/96475_144068_3749.jpg"],
+  "focus": "50% 40%",
+  "credit": "Photo: Shinsegae Department Store",
+  "info": {"title": "At a glance", "rows": [
+    ["Dates", "Dec 4 – Dec 13"],
+    ["Venue", "Shinsegae Gangnam, B1 event hall"],
+    ["Merch", "Reservation via Weverse Spot"],
+    ["Collab", "3 desserts with Maison M.O"],
+    ["Perk", "Random photocard w/ ₩50,000+ buy"]
+  ]},
+  "source": "Source: Shinsegae Department Store via Korean media",
+  "caption": "TXT's characters PPULBATU have opened their new 'COOKIE HAUS' pop-up in Seoul! 🍪\n\nRunning Dec 4–13 at Shinsegae Department Store's Gangnam branch (B1), the pop-up recreates the animation's cookie shop with a baking room, cookie shelves and photo zones — the characters' looks change with how 'baked' they are. New theme merch (keyrings, ornaments, snow globe makers and more) is sold by reservation, plus three desserts made with French bakery brand Maison M.O. Spend ₩50,000+ on character goods to get a random TXT member photocard.\n\n📌 Source: Shinsegae Department Store via Korean media (Etoday, The Fair News)\n#TXT #TOMORROW_X_TOGETHER #투모로우바이투게더 #PPULBATU #COOKIEHAUS #MOA #popupstore #kpop #kpopnews",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2656611",
+    "https://www.thefairnews.co.kr/news/articleView.html?idxno=96475",
+    "https://www.koreadaily.com/article/20261127004849938"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {"title": "Angel Bite", "artist": "TOMORROW X TOGETHER"},
+  "candidate_ids": ["46c8f4d432f6"],
+  "status": "draft"
+}
