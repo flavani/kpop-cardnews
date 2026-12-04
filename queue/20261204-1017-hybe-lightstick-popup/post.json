@@ -1,0 +1,59 @@
+{
+  "id": "20261204-1017-hybe-lightstick-popup",
+  "created_at": "2026-12-04T01:17:00Z",
+  "news_key": "hybe-music-group-official-lightstick-popup-yongsan-dec15-27",
+  "group": "HYBE",
+  "category": "NEWS",
+  "headline": "HYBE gathers 14 artists' lightsticks in one pop-up",
+  "highlight": "HYBE",
+  "sub": "From BTS to CORTIS, about 1,200 lightsticks light up a media wall",
+  "photo": "https://cphoto.asiae.co.kr/listimglink/1/2026120409213134441_1796343691.jpg",
+  "photo_alternates": [
+    "https://cdn.slist.kr/news/photo/202612/787108_1201232_426.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: HYBE",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Dates",
+        "Dec 15–27"
+      ],
+      [
+        "Hours",
+        "Daily, 12–8 PM KST"
+      ],
+      [
+        "Venue",
+        "HYBE building 1F, Yongsan, Seoul"
+      ],
+      [
+        "Entry",
+        "Advance booking via Weverse Spot"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to see",
+    "items": [
+      "BTS, SEVENTEEN, TXT, ENHYPEN, LE SSERAFIM & more",
+      "4m x 17.5m media wall synced to ~1,200 lightsticks",
+      "Design-concept videos for each lightstick",
+      "Mini lightstick keyrings & parts on sale"
+    ]
+  },
+  "source": "Source: HYBE via Korean media",
+  "caption": "Every HYBE lightstick, in one room.\n\nHYBE will run an official lightstick pop-up on the 1st floor of its Yongsan building in Seoul from Dec 15 to 27 (daily, 12–8 PM KST). Lightsticks from 14 acts — ZICO, BTS, SEVENTEEN, TXT, ENHYPEN, Evan, LE SSERAFIM, NewJeans, &TEAM, BOYNEXTDOOR, TWS, ILLIT, KATSEYE and CORTIS — are on display, and about 1,200 of them sync in real time with a 4m x 17.5m media art wall. Entry is by advance reservation on Weverse Spot.\n\n📌 Source: HYBE (via Korean media)\n#HYBE #lightstick #BTS #SEVENTEEN #TXT #ENHYPEN #LESSERAFIM #kpop #kpopnews",
+  "sources": [
+    "https://view.asiae.co.kr/article/2026120409312308032",
+    "https://www.slist.kr/news/articleView.html?idxno=787108"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": null,
+  "candidate_ids": [
+    "20aa77c5c5af"
+  ],
+  "status": "draft"
+}

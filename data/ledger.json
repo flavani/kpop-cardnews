@@ -1,90 +1,6 @@
 {
- "last_run": "2026-12-03T20:05:00Z",
+ "last_run": "2026-12-04T01:17:00Z",
  "processed": {
-  "b6b8d126a8d7": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "20261127-0505-taeyeon-unspecial-mv-teaser"
-  },
-  "b923fc1fc4ff": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "20261127-0505-niziu-jolly-jolly-teaser2"
-  },
-  "b9b26a0072f6": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "50418686ea9f": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "8eaac1bef299": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "7e04f3a378a4": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "173934627d4f": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "14e6b0ed87dc": {
-   "at": "2026-11-26T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "b35b64f67ad9": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "20261127-1010-enhypen-mad-cool-2027"
-  },
-  "4ced14072317": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "20261127-1010-mnet-bandai-namco-virtual-survival"
-  },
-  "87cbd62076e1": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "20261127-1010-mnet-bandai-namco-virtual-survival"
-  },
-  "4418bb741fd5": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "20261127-1010-ftisland-ftsode-asia-2027"
-  },
-  "ff9032b40248": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "70ce3ecbf996": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "47fe5f6abe64": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:duplicate"
-  },
-  "a0a110965900": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bb0f1867028b": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2bf6a33ebc6d": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8cff0134719c": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0198cdffc05a": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:duplicate"
-  },
-  "f33fc92c290a": {
-   "at": "2026-11-27T01:10:00Z",
-   "result": "skip:excluded"
-  },
   "6747dac68f66": {
    "at": "2026-11-27T06:25:00Z",
    "result": "20261127-1525-txt-see-you-tomorrow-spotify-100m"
@@ -2931,6 +2847,58 @@
   },
   "bc5a7eb2e659": {
    "at": "2026-12-03T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "c6ed305b52b5": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "20261204-1017-gdragon-galaxy-denies-departure"
+  },
+  "20aa77c5c5af": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "20261204-1017-hybe-lightstick-popup"
+  },
+  "af4a1155f8ba": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "20261204-1017-boynextdoor-asia-tour-jakarta"
+  },
+  "8b6bab96266a": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "20261204-1017-andteam-shilla-duty-free"
+  },
+  "236aa561a6a3": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "153bd6b796bd": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f497cb2e49a7": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "3a9d82bc068b": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "08ff42342ce5": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e36aee8e353c": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "9672e9e2ba22": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:not-kpop"
+  },
+  "867d5cd739ef": {
+   "at": "2026-12-04T01:17:00Z",
+   "result": "skip:excluded"
+  },
+  "ff8b7f9007a5": {
+   "at": "2026-12-04T01:17:00Z",
    "result": "skip:excluded"
   }
  }

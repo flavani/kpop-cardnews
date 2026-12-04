@@ -1,0 +1,32 @@
+{
+  "id": "20261204-1017-gdragon-galaxy-denies-departure",
+  "created_at": "2026-12-04T01:17:00Z",
+  "news_key": "gdragon-galaxy-corporation-denies-contract-expiry-departure",
+  "group": "G-DRAGON",
+  "category": "OFFICIAL",
+  "headline": "G-DRAGON's agency denies departure rumors",
+  "highlight": "G-DRAGON",
+  "sub": "Galaxy Corporation: \"We plan to keep working together\"",
+  "photo": "https://images.khan.co.kr/article/2026/05/26/news-p.v1.20260526.2ea9dc2d3d7d4daf88159c235b3a90f6_P1.png",
+  "photo_alternates": [
+    "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1800,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/02/2026020910237286231_1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Galaxy Corporation",
+  "source": "Source: Official statement from Galaxy Corporation",
+  "caption": "G-DRAGON isn't leaving Galaxy Corporation, his agency says.\n\nOn Dec 3, Galaxy Corporation responded to reports that G-DRAGON's exclusive contract had expired: \"The claim that G-DRAGON's exclusive contract with us has expired is not true. We can't disclose the remaining contract period, but we plan to keep working together going forward.\"\n\n📌 Source: Official statement from Galaxy Corporation (via Korean media)\n#GDRAGON #GD #지드래곤 #BIGBANG #GalaxyCorporation #kpop #kpopnews",
+  "sources": [
+    "https://www.newsen.com/news_view.php?uid=202612031035330410",
+    "https://www.soompi.com/article/1893538wpp/bigbangs-g-dragons-agency-denies-rumors-of-his-departure"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 8,
+  "song": {
+    "title": "TOO BAD (feat. Anderson .Paak)",
+    "artist": "G-DRAGON"
+  },
+  "candidate_ids": [
+    "c6ed305b52b5"
+  ],
+  "status": "draft"
+}
