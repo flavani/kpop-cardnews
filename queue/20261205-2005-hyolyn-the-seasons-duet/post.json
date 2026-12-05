@@ -63,5 +63,8 @@
     "ec160f2b159d",
     "b438b17ba94a"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
