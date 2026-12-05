@@ -1,0 +1,69 @@
+{
+  "id": "20261206-0005-aaa-2026-day1-daesang",
+  "created_at": "2026-12-05T15:05:35Z",
+  "news_key": "aaa-2026-day1-daesang-ateez-riize-itzy-dec5",
+  "group": "ATEEZ",
+  "category": "AWARD",
+  "headline": "ATEEZ, RIIZE and ITZY win grand prizes at AAA 2026 Day 1",
+  "highlight": "ATEEZ",
+  "sub": "Day 1 of the Asia Artist Awards took place in Kaohsiung, Taiwan",
+  "photo": "https://i.ytimg.com/vi/SGovymtCzvA/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/-q_S27LbNKU/maxresdefault.jpg",
+    "https://i.ytimg.com/vi/SGovymtCzvA/hqdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: KQ ENTERTAINMENT",
+  "info": {
+    "title": "Daesang winners",
+    "rows": [
+      [
+        "ATEEZ",
+        "Album of the Year"
+      ],
+      [
+        "RIIZE",
+        "Stage of the Year"
+      ],
+      [
+        "ITZY",
+        "Music Icon of the Year"
+      ],
+      [
+        "Date",
+        "Dec 5 (Day 1 of 2)"
+      ],
+      [
+        "Venue",
+        "Kaohsiung National Stadium"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "RIIZE take a daesang for the 2nd year in a row",
+      "ATEEZ: \"We received the most love this year\"",
+      "Kim Seon-ho and Go Youn-jung won acting daesangs",
+      "Day 2 of AAA 2026 follows on Dec 6"
+    ]
+  },
+  "source": "Source: Star News, SPOTV News",
+  "caption": "ATEEZ, RIIZE and ITZY took home grand prizes (daesang) on Day 1 of the 2026 Asia Artist Awards.\n\nThe ceremony was held Dec 5 at Kaohsiung National Stadium in Taiwan. ATEEZ won Album of the Year, RIIZE won Stage of the Year for a second straight daesang, and ITZY were named Music Icon of the Year. Accepting their award, ATEEZ said that in their 9th year since debut, \"it feels like we received the most love this year.\" Day 2 continues Dec 6.\n\n📌 Source: Star News, SPOTV News (via Korean media)\n#ATEEZ #RIIZE #ITZY #AAA2026 #AsiaArtistAwards #에이티즈 #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/star/2026/12/05/2026120522455015857",
+    "https://www.starnewskorea.com/music/2026/12/05/2026120523365675291",
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023705"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "UP",
+    "artist": "ATEEZ"
+  },
+  "candidate_ids": [
+    "cd6c5056e7a9",
+    "cabfdaabfb34"
+  ],
+  "status": "draft"
+}

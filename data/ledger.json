@@ -1,10 +1,6 @@
 {
- "last_run": "2026-12-05T11:06:00Z",
+ "last_run": "2026-12-05T15:05:35Z",
  "processed": {
-  "9a4158787fbd": {
-   "at": "2026-11-28T15:04:15Z",
-   "result": "skip:not-kpop"
-  },
   "22b34f3b6427": {
    "at": "2026-11-28T20:04:12Z",
    "result": "skip:not-kpop"
@@ -3031,6 +3027,30 @@
   },
   "73ca32f4ec49": {
    "at": "2026-12-05T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "cd6c5056e7a9": {
+   "at": "2026-12-05T15:05:35Z",
+   "result": "20261206-0005-aaa-2026-day1-daesang"
+  },
+  "cabfdaabfb34": {
+   "at": "2026-12-05T15:05:35Z",
+   "result": "20261206-0005-aaa-2026-day1-daesang"
+  },
+  "2e73b44fefb5": {
+   "at": "2026-12-05T15:05:35Z",
+   "result": "skip:excluded"
+  },
+  "087cc1e3ef93": {
+   "at": "2026-12-05T15:05:35Z",
+   "result": "skip:excluded"
+  },
+  "64467bc94828": {
+   "at": "2026-12-05T15:05:35Z",
+   "result": "skip:excluded"
+  },
+  "bd9580546fdf": {
+   "at": "2026-12-05T15:05:35Z",
    "result": "skip:not-kpop"
   }
  }
