@@ -58,8 +58,19 @@
   "candidate_ids": [
     "f2990eae71a5"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "359619438592783",
+    "title": "Money",
+    "display_artist": "Mika Lett"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17915448645306359",
+  "permalink": "https://www.instagram.com/reel/DgkPywYgDNR/",
+  "published_at": "2026-12-05T12:10:39Z"
 }
