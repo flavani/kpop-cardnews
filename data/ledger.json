@@ -1,46 +1,6 @@
 {
- "last_run": "2026-12-05T15:05:35Z",
+ "last_run": "2026-12-05T20:05:00Z",
  "processed": {
-  "22b34f3b6427": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:not-kpop"
-  },
-  "6b9795c4b977": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:not-kpop"
-  },
-  "5627ee58e0a7": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:not-kpop"
-  },
-  "b2da5271a769": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
-  "b8008ec4df3f": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
-  "505dce3eeffd": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
-  "b9559a1281b0": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
-  "04dbbfeb89ae": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
-  "096398c33569": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
-  "356d7be71513": {
-   "at": "2026-11-28T20:04:12Z",
-   "result": "skip:excluded"
-  },
   "545ae1ecf705": {
    "at": "2026-11-29T01:04:54Z",
    "result": "20261129-1004-ejae-paris-baguette-holiday"
@@ -3051,6 +3011,42 @@
   },
   "bd9580546fdf": {
    "at": "2026-12-05T15:05:35Z",
+   "result": "skip:not-kpop"
+  },
+  "0944e01895be": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "20261206-0505-jisoo-blissoo-legal-action"
+  },
+  "11ffd38bafbe": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "131be54c9ec1": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "70d1894e964e": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "a9679bee8a71": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "f4899a3d42e9": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "d1fa56473d8d": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "cb61e010a9eb": {
+   "at": "2026-12-05T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "694235cdb207": {
+   "at": "2026-12-05T20:05:00Z",
    "result": "skip:not-kpop"
   }
  }

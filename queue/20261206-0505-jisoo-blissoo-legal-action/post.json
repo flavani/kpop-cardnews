@@ -1,0 +1,54 @@
+{
+  "id": "20261206-0505-jisoo-blissoo-legal-action",
+  "created_at": "2026-12-05T20:05:00Z",
+  "news_key": "jisoo-blissoo-legal-action-malicious-posts-dec5-2026",
+  "group": "BLACKPINK",
+  "category": "OFFICIAL",
+  "headline": "Jisoo's agency takes legal action over malicious posts",
+  "highlight": "Jisoo",
+  "sub": "BLISSOO says anonymous and overseas accounts are included",
+  "photo": "https://images.khan.co.kr/article/2026/10/28/news-p.v1.20261028.3924530d3d4f428180df51bd63a16049_P1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/11/03/news-p.v1.20261103.fc28351dd8214ed7af8a7ea437e13e16_P1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BLISSOO",
+  "info": {
+    "title": "What BLISSOO said",
+    "rows": [
+      [
+        "Targets",
+        "Insults, defamation, false rumors"
+      ],
+      [
+        "Status",
+        "Criminal complaints after legal review"
+      ],
+      [
+        "Scope",
+        "Anonymous, overseas accounts too"
+      ],
+      [
+        "Report",
+        "protect@blissoo.com"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from BLISSOO",
+  "caption": "BLACKPINK's Jisoo's agency BLISSOO is taking legal action against malicious online posts about her.\n\nIn a statement released Dec 5, BLISSOO said it has been collecting evidence of insults, defamation and unverified rumors presented as fact, and that lawyers are moving ahead with criminal complaints. The agency added that anonymous and overseas accounts are included, and deleting a post won't end the process. Fans can send reports to protect@blissoo.com.\n\n📌 Source: Official statement from BLISSOO\n#JISOO #BLACKPINK #지수 #BLISSOO #BLINK #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1893951wpp/blackpinks-jisoos-agency-to-take-legal-action-against-malicious-posts-and-rumors",
+    "https://inmusicblog.com/k-pop/jisoo-blissoo-legal-action-malicious-posts/",
+    "https://www.yesasia.ru/article/1994533"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "ADDICTED",
+    "artist": "JISOO"
+  },
+  "candidate_ids": [
+    "0944e01895be"
+  ],
+  "status": "draft"
+}
