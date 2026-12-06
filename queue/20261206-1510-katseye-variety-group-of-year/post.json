@@ -1,63 +1,66 @@
 {
- "id": "20261206-1510-katseye-variety-group-of-year",
- "news_key": "katseye-variety-hitmakers-2026-group-of-the-year",
- "group": "KATSEYE",
- "category": "AWARD",
- "headline": "KATSEYE named Variety's Group of the Year",
- "highlight": "KATSEYE",
- "sub": "Joining past winners BTS and BLACKPINK at Variety Hitmakers",
- "photo": "https://cdn.slist.kr/news/photo/202612/787509_1201851_1422.jpg",
- "photo_alternates": [
-  "https://cdn.slist.kr/news/photo/202612/787509_1201852_1641.jpeg",
-  "https://img.tenasia.co.kr/photo/202612/BF.46525417.1.jpg"
- ],
- "focus": "50% 40%",
- "credit": "Photo: HYBE LABELS",
- "info": {
-  "title": "At a glance",
-  "rows": [
-   [
-    "Award",
-    "Group of the Year"
-   ],
-   [
-    "Event",
-    "Variety Hitmakers 2026"
-   ],
-   [
-    "Date",
-    "Dec 5 (local time), Los Angeles"
-   ],
-   [
-    "Accepted",
-    "Megan, Lara"
-   ]
-  ]
- },
- "points": {
-  "title": "What to know",
-  "items": [
-   "Past winners include BTS (2019), BLACKPINK (2020)",
-   "Presented by Jade, formerly of Little Mix",
-   "3rd EP 'WILD' hit No. 1 on the Billboard 200",
-   "First solo concert in Korea set for Feb 2027"
-  ]
- },
- "source": "Source: HYBE x Geffen Records via Korean media",
- "caption": "KATSEYE are Variety's Group of the Year! 🏆\n\nThe HYBE x Geffen girl group received the honor at Variety's 2026 Hitmakers event in Los Angeles on Dec 5 (local time), following past winners including BTS (2019) and BLACKPINK (2020). Members Megan and Lara accepted the award and thanked the HYBE x Geffen team. It caps a huge year that included a Billboard 200 No. 1 with their 3rd EP 'WILD' — and their first solo concert in Korea is coming in February 2027.\n\n📌 Source: HYBE x Geffen Records, via Korean media (Single List, JKN)\n#KATSEYE #캣츠아이 #VarietyHitmakers #GroupOfTheYear #HYBE #kpop #kpopnews",
- "sources": [
-  "https://www.slist.kr/news/articleView.html?idxno=787509",
-  "https://news.jkn.co.kr/post/1147416"
- ],
- "sensitivity": "normal",
- "hook": 8,
- "song": {
-  "title": "Hootie Frutti",
-  "artist": "KATSEYE"
- },
- "candidate_ids": [
-  "a4ea0e153ddd"
- ],
- "created_at": "2026-12-06T06:10:00Z",
- "status": "draft"
+  "id": "20261206-1510-katseye-variety-group-of-year",
+  "news_key": "katseye-variety-hitmakers-2026-group-of-the-year",
+  "group": "KATSEYE",
+  "category": "AWARD",
+  "headline": "KATSEYE named Variety's Group of the Year",
+  "highlight": "KATSEYE",
+  "sub": "Joining past winners BTS and BLACKPINK at Variety Hitmakers",
+  "photo": "https://cdn.slist.kr/news/photo/202612/787509_1201851_1422.jpg",
+  "photo_alternates": [
+    "https://cdn.slist.kr/news/photo/202612/787509_1201852_1641.jpeg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46525417.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: HYBE LABELS",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Award",
+        "Group of the Year"
+      ],
+      [
+        "Event",
+        "Variety Hitmakers 2026"
+      ],
+      [
+        "Date",
+        "Dec 5 (local time), Los Angeles"
+      ],
+      [
+        "Accepted",
+        "Megan, Lara"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Past winners include BTS (2019), BLACKPINK (2020)",
+      "Presented by Jade, formerly of Little Mix",
+      "3rd EP 'WILD' hit No. 1 on the Billboard 200",
+      "First solo concert in Korea set for Feb 2027"
+    ]
+  },
+  "source": "Source: HYBE x Geffen Records via Korean media",
+  "caption": "KATSEYE are Variety's Group of the Year! 🏆\n\nThe HYBE x Geffen girl group received the honor at Variety's 2026 Hitmakers event in Los Angeles on Dec 5 (local time), following past winners including BTS (2019) and BLACKPINK (2020). Members Megan and Lara accepted the award and thanked the HYBE x Geffen team. It caps a huge year that included a Billboard 200 No. 1 with their 3rd EP 'WILD' — and their first solo concert in Korea is coming in February 2027.\n\n📌 Source: HYBE x Geffen Records, via Korean media (Single List, JKN)\n#KATSEYE #캣츠아이 #VarietyHitmakers #GroupOfTheYear #HYBE #kpop #kpopnews",
+  "sources": [
+    "https://www.slist.kr/news/articleView.html?idxno=787509",
+    "https://news.jkn.co.kr/post/1147416"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "Hootie Frutti",
+    "artist": "KATSEYE"
+  },
+  "candidate_ids": [
+    "a4ea0e153ddd"
+  ],
+  "created_at": "2026-12-06T06:10:00Z",
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }

@@ -1,57 +1,60 @@
 {
- "id": "20261206-1510-tiffany-seoul-concert-canceled",
- "news_key": "tiffany-young-edge-of-calm-seoul-concert-dec27-canceled",
- "group": "Tiffany Young",
- "category": "CONCERT",
- "headline": "Tiffany Young's Dec 27 Seoul concert canceled",
- "highlight": "Tiffany Young",
- "sub": "Promoter cites \"unavoidable circumstances\"; full refunds",
- "photo": "https://isp.edailystatic.com/data/isp/image/2026/12/06/isp20261206000169.1170x.0.jpg",
- "photo_alternates": [
-  "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/10/26/46be4532-4e43-4c19-9c5a-4506ea318383.jpg"
- ],
- "focus": "50% 35%",
- "credit": "Photo: ERENDELWORKS",
- "info": {
-  "title": "What happened",
-  "rows": [
-   [
-    "Show",
-    "Edge of Calm Tour in Seoul"
-   ],
-   [
-    "Date",
-    "Dec 27 (canceled)"
-   ],
-   [
-    "Venue",
-    "Ewha Womans Univ. auditorium"
-   ],
-   [
-    "Refunds",
-    "Full refund via Ticketlink"
-   ],
-   [
-    "From",
-    "Dec 7"
-   ]
-  ]
- },
- "source": "Source: Official announcement from ERENDELWORKS",
- "caption": "Tiffany Young's Seoul concert on Dec 27 has been canceled.\n\nPromoter ERENDELWORKS announced on Dec 6 that \"Tiffany Young: Edge of Calm Tour in Seoul,\" the Seoul finale of her Asia tour, will not go ahead due to \"unavoidable circumstances,\" and apologized for the sudden news. All tickets will be fully refunded, with cancellation and refund steps starting Dec 7 on Ticketlink. No further reason was given.\n\n📌 Source: Official announcement from ERENDELWORKS, via Korean media\n#TiffanyYoung #티파니 #GirlsGeneration #EdgeOfCalm #SNSD #kpop #kpopnews",
- "sources": [
-  "https://isplus.com/article/view/isp202612060067",
-  "https://www.mydaily.co.kr/page/view/2026120613343110939"
- ],
- "sensitivity": "official_statement",
- "hook": 6,
- "song": {
-  "title": "Edge of Calm",
-  "artist": "Tiffany Young"
- },
- "candidate_ids": [
-  "b2106eb4d1e0"
- ],
- "created_at": "2026-12-06T06:10:00Z",
- "status": "draft"
+  "id": "20261206-1510-tiffany-seoul-concert-canceled",
+  "news_key": "tiffany-young-edge-of-calm-seoul-concert-dec27-canceled",
+  "group": "Tiffany Young",
+  "category": "CONCERT",
+  "headline": "Tiffany Young's Dec 27 Seoul concert canceled",
+  "highlight": "Tiffany Young",
+  "sub": "Promoter cites \"unavoidable circumstances\"; full refunds",
+  "photo": "https://isp.edailystatic.com/data/isp/image/2026/12/06/isp20261206000169.1170x.0.jpg",
+  "photo_alternates": [
+    "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/10/26/46be4532-4e43-4c19-9c5a-4506ea318383.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: ERENDELWORKS",
+  "info": {
+    "title": "What happened",
+    "rows": [
+      [
+        "Show",
+        "Edge of Calm Tour in Seoul"
+      ],
+      [
+        "Date",
+        "Dec 27 (canceled)"
+      ],
+      [
+        "Venue",
+        "Ewha Womans Univ. auditorium"
+      ],
+      [
+        "Refunds",
+        "Full refund via Ticketlink"
+      ],
+      [
+        "From",
+        "Dec 7"
+      ]
+    ]
+  },
+  "source": "Source: Official announcement from ERENDELWORKS",
+  "caption": "Tiffany Young's Seoul concert on Dec 27 has been canceled.\n\nPromoter ERENDELWORKS announced on Dec 6 that \"Tiffany Young: Edge of Calm Tour in Seoul,\" the Seoul finale of her Asia tour, will not go ahead due to \"unavoidable circumstances,\" and apologized for the sudden news. All tickets will be fully refunded, with cancellation and refund steps starting Dec 7 on Ticketlink. No further reason was given.\n\n📌 Source: Official announcement from ERENDELWORKS, via Korean media\n#TiffanyYoung #티파니 #GirlsGeneration #EdgeOfCalm #SNSD #kpop #kpopnews",
+  "sources": [
+    "https://isplus.com/article/view/isp202612060067",
+    "https://www.mydaily.co.kr/page/view/2026120613343110939"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "Edge of Calm",
+    "artist": "Tiffany Young"
+  },
+  "candidate_ids": [
+    "b2106eb4d1e0"
+  ],
+  "created_at": "2026-12-06T06:10:00Z",
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

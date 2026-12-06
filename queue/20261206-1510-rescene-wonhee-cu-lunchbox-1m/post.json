@@ -1,53 +1,56 @@
 {
- "id": "20261206-1510-rescene-wonhee-cu-lunchbox-1m",
- "news_key": "rescene-wonhee-cu-lunchbox-1-million-sold-dec2026",
- "group": "RESCENE",
- "category": "AD",
- "headline": "RESCENE's Wonhee lunch boxes top 1 million sold",
- "highlight": "RESCENE",
- "sub": "CU collab hits ₩6 billion in sales in under a month",
- "photo": "https://cdn.m-i.kr/news/photo/202612/2027506_2028497_354.jpg",
- "photo_alternates": [
-  "https://www.ddaily.co.kr/photos/2026/12/06/2026120608141980839_l.jpg"
- ],
- "focus": "50% 40%",
- "credit": "Photo: BGF Retail (CU)",
- "info": {
-  "title": "By the numbers",
-  "rows": [
-   [
-    "Sold",
-    "1M+ boxes in under a month"
-   ],
-   [
-    "Revenue",
-    "About ₩6 billion"
-   ],
-   [
-    "Day one",
-    "65,000 boxes"
-   ],
-   [
-    "Launch",
-    "Nov 10"
-   ]
-  ]
- },
- "source": "Source: CU (BGF Retail) via Korean media",
- "caption": "RESCENE's Wonhee has a convenience store hit on her hands! 🍱\n\nKorean convenience store chain CU says its two collab lunch boxes with Wonhee passed 1 million units sold in less than a month, bringing in about ₩6 billion. The kimchi jeyuk (spicy pork) box sold 65,000 on its Nov 10 launch day, about three times a typical hit, and last week the two boxes ranked No. 1 and No. 2 among CU lunch boxes.\n\n📌 Source: CU (BGF Retail), via Korean media (Digital Daily, Maeil Ilbo)\n#RESCENE #리센느 #WONHEE #원이 #CU #kpop #kpopnews",
- "sources": [
-  "https://www.ddaily.co.kr/page/view/2026120608150502564",
-  "https://www.m-i.kr/news/articleView.html?idxno=2027506"
- ],
- "sensitivity": "normal",
- "hook": 5,
- "song": {
-  "title": "With",
-  "artist": "RESCENE"
- },
- "candidate_ids": [
-  "e42fdd690a97"
- ],
- "created_at": "2026-12-06T06:10:00Z",
- "status": "draft"
+  "id": "20261206-1510-rescene-wonhee-cu-lunchbox-1m",
+  "news_key": "rescene-wonhee-cu-lunchbox-1-million-sold-dec2026",
+  "group": "RESCENE",
+  "category": "AD",
+  "headline": "RESCENE's Wonhee lunch boxes top 1 million sold",
+  "highlight": "RESCENE",
+  "sub": "CU collab hits ₩6 billion in sales in under a month",
+  "photo": "https://cdn.m-i.kr/news/photo/202612/2027506_2028497_354.jpg",
+  "photo_alternates": [
+    "https://www.ddaily.co.kr/photos/2026/12/06/2026120608141980839_l.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BGF Retail (CU)",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Sold",
+        "1M+ boxes in under a month"
+      ],
+      [
+        "Revenue",
+        "About ₩6 billion"
+      ],
+      [
+        "Day one",
+        "65,000 boxes"
+      ],
+      [
+        "Launch",
+        "Nov 10"
+      ]
+    ]
+  },
+  "source": "Source: CU (BGF Retail) via Korean media",
+  "caption": "RESCENE's Wonhee has a convenience store hit on her hands! 🍱\n\nKorean convenience store chain CU says its two collab lunch boxes with Wonhee passed 1 million units sold in less than a month, bringing in about ₩6 billion. The kimchi jeyuk (spicy pork) box sold 65,000 on its Nov 10 launch day, about three times a typical hit, and last week the two boxes ranked No. 1 and No. 2 among CU lunch boxes.\n\n📌 Source: CU (BGF Retail), via Korean media (Digital Daily, Maeil Ilbo)\n#RESCENE #리센느 #WONHEE #원이 #CU #kpop #kpopnews",
+  "sources": [
+    "https://www.ddaily.co.kr/page/view/2026120608150502564",
+    "https://www.m-i.kr/news/articleView.html?idxno=2027506"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "With",
+    "artist": "RESCENE"
+  },
+  "candidate_ids": [
+    "e42fdd690a97"
+  ],
+  "created_at": "2026-12-06T06:10:00Z",
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

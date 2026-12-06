@@ -1,63 +1,66 @@
 {
- "id": "20261206-1510-cortis-tiktok-top-artist-2026",
- "news_key": "cortis-tiktok-year-on-tiktok-2026-top-global-artist-no1",
- "group": "CORTIS",
- "category": "CHART",
- "headline": "CORTIS named TikTok's No. 1 global artist of 2026",
- "highlight": "CORTIS",
- "sub": "Ahead of Bad Bunny, Taylor Swift and Justin Bieber",
- "photo": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/05/17f46255-8ca0-4ed3-a24c-91a51fbcc3a8.jpg",
- "photo_alternates": [
-  "https://img.sportsworldi.com/content/image/2026/12/05/20261205504488.jpg",
-  "https://img.tenasia.co.kr/photo/202612/BF.46639025.1.jpg"
- ],
- "focus": "50% 40%",
- "credit": "Photo: BIGHIT MUSIC",
- "info": {
-  "title": "At a glance",
-  "rows": [
-   [
-    "List",
-    "The Year on TikTok 2026"
-   ],
-   [
-    "Artist",
-    "No. 1 Top Global Artist"
-   ],
-   [
-    "Song",
-    "'REDRED' No. 9 Top Global Song"
-   ],
-   [
-    "Announced",
-    "Dec 4 (local time)"
-   ]
-  ]
- },
- "points": {
-  "title": "What to know",
-  "items": [
-   "'REDRED' is the highest-ranked K-pop song on the list",
-   "Their Nov 25 fan anniversary TikTok LIVE drew 8M+ viewers",
-   "That's TikTok's record for a single-artist broadcast",
-   "CORTIS attend AAA 2026 in Kaohsiung on Dec 6"
-  ]
- },
- "source": "Source: TikTok via Korean media (iMBC, Sports World)",
- "caption": "CORTIS topped TikTok's year-end list of Top Global Artists for 2026! 🔥\n\nIn \"The Year on TikTok 2026,\" released Dec 4 (local time), CORTIS came in at No. 1 ahead of Bad Bunny, Taylor Swift, Zara Larsson, Shakira and Justin Bieber. Their mini album title track 'REDRED' also ranked No. 9 on Top Global Songs, the highest of any K-pop track. On top of that, their Nov 25 TikTok LIVE celebrating one year of the COER fandom passed 8 million cumulative viewers, a TikTok record for a single-artist broadcast.\n\n📌 Source: TikTok, via Korean media (iMBC, Sports World)\n#CORTIS #코르티스 #REDRED #COER #TikTok #YearOnTikTok #kpop #kpopnews",
- "sources": [
-  "https://enews.imbc.com/News/RetrieveNewsInfo/527152",
-  "https://www.sportsworldi.com/newsView/20261205504489?OutUrl=google"
- ],
- "sensitivity": "normal",
- "hook": 9,
- "song": {
-  "title": "REDRED",
-  "artist": "CORTIS"
- },
- "candidate_ids": [
-  "52512e52c479"
- ],
- "created_at": "2026-12-06T06:10:00Z",
- "status": "draft"
+  "id": "20261206-1510-cortis-tiktok-top-artist-2026",
+  "news_key": "cortis-tiktok-year-on-tiktok-2026-top-global-artist-no1",
+  "group": "CORTIS",
+  "category": "CHART",
+  "headline": "CORTIS named TikTok's No. 1 global artist of 2026",
+  "highlight": "CORTIS",
+  "sub": "Ahead of Bad Bunny, Taylor Swift and Justin Bieber",
+  "photo": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/05/17f46255-8ca0-4ed3-a24c-91a51fbcc3a8.jpg",
+  "photo_alternates": [
+    "https://img.sportsworldi.com/content/image/2026/12/05/20261205504488.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46639025.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "List",
+        "The Year on TikTok 2026"
+      ],
+      [
+        "Artist",
+        "No. 1 Top Global Artist"
+      ],
+      [
+        "Song",
+        "'REDRED' No. 9 Top Global Song"
+      ],
+      [
+        "Announced",
+        "Dec 4 (local time)"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "'REDRED' is the highest-ranked K-pop song on the list",
+      "Their Nov 25 fan anniversary TikTok LIVE drew 8M+ viewers",
+      "That's TikTok's record for a single-artist broadcast",
+      "CORTIS attend AAA 2026 in Kaohsiung on Dec 6"
+    ]
+  },
+  "source": "Source: TikTok via Korean media (iMBC, Sports World)",
+  "caption": "CORTIS topped TikTok's year-end list of Top Global Artists for 2026! 🔥\n\nIn \"The Year on TikTok 2026,\" released Dec 4 (local time), CORTIS came in at No. 1 ahead of Bad Bunny, Taylor Swift, Zara Larsson, Shakira and Justin Bieber. Their mini album title track 'REDRED' also ranked No. 9 on Top Global Songs, the highest of any K-pop track. On top of that, their Nov 25 TikTok LIVE celebrating one year of the COER fandom passed 8 million cumulative viewers, a TikTok record for a single-artist broadcast.\n\n📌 Source: TikTok, via Korean media (iMBC, Sports World)\n#CORTIS #코르티스 #REDRED #COER #TikTok #YearOnTikTok #kpop #kpopnews",
+  "sources": [
+    "https://enews.imbc.com/News/RetrieveNewsInfo/527152",
+    "https://www.sportsworldi.com/newsView/20261205504489?OutUrl=google"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "REDRED",
+    "artist": "CORTIS"
+  },
+  "candidate_ids": [
+    "52512e52c479"
+  ],
+  "created_at": "2026-12-06T06:10:00Z",
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
