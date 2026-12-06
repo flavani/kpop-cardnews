@@ -1,0 +1,70 @@
+{
+  "id": "20261207-0005-aaa-2026-day2-daesang",
+  "created_at": "2026-12-06T15:05:31Z",
+  "news_key": "aaa-2026-day2-daesang-txt-cortis-nmixx-dec6",
+  "group": "TOMORROW X TOGETHER",
+  "category": "AWARD",
+  "headline": "TXT, CORTIS and NMIXX win grand prizes at AAA 2026 Day 2",
+  "highlight": "TXT",
+  "sub": "TXT named Singer of the Year as AAA wraps up in Kaohsiung",
+  "photo": "https://i.ytimg.com/vi/T_wGArLELD0/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://img.etoday.co.kr/pto_db/2026/11/20261124080110_2422396_1200_800.jpg",
+    "https://img.etoday.co.kr/pto_db/2026/11/20261123111021_2421914_1066_1600.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Daesang winners",
+    "rows": [
+      [
+        "TXT",
+        "Singer of the Year"
+      ],
+      [
+        "CORTIS",
+        "Song of the Year ('REDRED')"
+      ],
+      [
+        "CORTIS",
+        "Music Frontier of the Year"
+      ],
+      [
+        "NMIXX",
+        "Performance of the Year"
+      ],
+      [
+        "Venue",
+        "Kaohsiung National Stadium"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "CORTIS take two daesang in one night",
+      "NMIXX go home with 3 trophies in total",
+      "TXT also won Best Vocal Performance",
+      "Park Ji-hoon named Actor of the Year"
+    ]
+  },
+  "source": "Source: Star News, Ilgan Sports",
+  "caption": "TXT, CORTIS and NMIXX took home grand prizes (daesang) on Day 2 of the 2026 Asia Artist Awards.\n\nThe ceremony was held Dec 6 at Kaohsiung National Stadium in Taiwan. TXT were named Singer of the Year, CORTIS won both Song of the Year for 'REDRED' and Music Frontier of the Year, and NMIXX won Performance of the Year on top of two more awards. On the acting side, Park Ji-hoon was named Actor of the Year, with Kim Yoo-jung and Byeon Woo-seok also taking daesang.\n\n📌 Source: Star News, Ilgan Sports (via Korean media)\n#TXT #TOMORROW_X_TOGETHER #CORTIS #NMIXX #AAA2026 #AsiaArtistAwards #투모로우바이투게더 #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/music/2026/12/06/2026120617455671349",
+    "https://isplus.com/article/view/isp202612060132",
+    "https://supple.kr/news/cmxbxhlek2ogbdgw0ky9x45j2",
+    "https://supple.kr/news/cmxby7ase2oq2dgw0wn8nv1fz"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "Angel Bite",
+    "artist": "TOMORROW X TOGETHER"
+  },
+  "candidate_ids": [
+    "65156ca8bf98",
+    "a856c63bab09"
+  ],
+  "status": "draft"
+}
