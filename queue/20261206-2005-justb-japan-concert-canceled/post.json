@@ -1,0 +1,58 @@
+{
+  "id": "20261206-2005-justb-japan-concert-canceled",
+  "created_at": "2026-12-06T11:05:00Z",
+  "news_key": "justb-2026-live-in-japan-dec6-canceled-members-ill",
+  "group": "JUSTB",
+  "category": "OFFICIAL",
+  "headline": "JUSTB cancel Dec 6 Japan concert as members fall ill",
+  "highlight": "JUSTB",
+  "sub": "Agency says later dates depend on the members' recovery",
+  "photo": "https://cdn.thedailypost.kr/news/photo/202610/116480_120834_1959.jpg",
+  "photo_alternates": [
+    "https://image.xportsnews.com/contents/images/upload/article/2022/1121/1669011701804544.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BLUEDOT Entertainment",
+  "info": {
+    "title": "Official statement",
+    "rows": [
+      [
+        "Show",
+        "2026 JUSTB LIVE IN JAPAN"
+      ],
+      [
+        "Canceled",
+        "Dec 6 show"
+      ],
+      [
+        "Lim Jimin",
+        "Influenza, isolating"
+      ],
+      [
+        "Others",
+        "Bain, Siwoo, Sangwoo: flu-like cold"
+      ],
+      [
+        "Next",
+        "Depends on recovery"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from BLUEDOT Entertainment",
+  "caption": "JUSTB's Dec 6 concert in Japan has been canceled after the members fell ill.\n\nAccording to BLUEDOT Entertainment, Lim Jimin has influenza and is isolating from the group, while Bain, Siwoo and Sangwoo have flu-like cold symptoms. On a doctor's advice, and to protect Geonu and DY's health too, the agency called off the show. It said the schedule after Dec 6 will be decided based on the members' recovery, and apologized to ONLYB.\n\nGet well soon, JUSTB 🖤\n\n📌 Source: Official statement from BLUEDOT Entertainment\n#JUSTB #저스트비 #ONLYB #LimJimin #DY #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1894141wpp/justb-cancels-todays-concert-in-japan-due-to-all-members-falling-ill",
+    "https://k-plaza.com/2026/11/justb-261119.html",
+    "https://www.thedailypost.kr/news/articleView.html?idxno=116480"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 5,
+  "song": {
+    "title": "Party Time",
+    "artist": "JUSTB"
+  },
+  "candidate_ids": [
+    "f8312ea30dc6"
+  ],
+  "status": "draft"
+}

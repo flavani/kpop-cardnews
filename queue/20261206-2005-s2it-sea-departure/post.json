@@ -1,0 +1,53 @@
+{
+  "id": "20261206-2005-s2it-sea-departure",
+  "created_at": "2026-12-06T11:05:00Z",
+  "news_key": "s2it-sea-leaves-group-contract-terminated-trio-dec2026",
+  "group": "S2IT",
+  "category": "OFFICIAL",
+  "headline": "S2IT's Sea leaves group, S2IT to continue as trio",
+  "highlight": "S2IT",
+  "sub": "Second departure since Yeonsoo's exit on Oct 31",
+  "photo": "https://image.koreaboo.com/2026/12/S2IT_Sea_What_I_Want_concept_photo_1.jpg",
+  "photo_alternates": [
+    "https://image.koreaboo.com/2026/12/S2IT_Yeonsoo_What_I_Want_concept_photo_1.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: TH ENM",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Agency",
+        "TH ENM"
+      ],
+      [
+        "Reason",
+        "Unavoidable personal circumstances"
+      ],
+      [
+        "Contract",
+        "Terminated"
+      ],
+      [
+        "Lineup",
+        "Haru, Hyobin, Seungbi"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from TH ENM",
+  "caption": "S2IT's Sea is leaving the group.\n\nTH ENM announced that it has terminated Sea's exclusive contract due to unavoidable personal circumstances, and that she will no longer promote with S2IT. The agency said the decision brought it \"a great deal of sadness and regret.\" It follows Yeonsoo's departure, announced Oct 31. S2IT, who debuted as a five-member group in March 2026, will continue as a trio: Haru, Hyobin and Seungbi.\n\n📌 Source: Official statement from TH ENM\n#S2IT #에스투잇 #Sea #THENM #kpop #kpopnews #rookiegroup",
+  "sources": [
+    "https://www.koreaboo.com/news/rookie-kpop-girl-group-shockingly-loses-2-members-within-1-month/",
+    "https://web.matrixnews.in/news/klcou6h5oxr2o/s2it-loses-a-second-member-in-just-over-a-month"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 3,
+  "song": {
+    "title": "Blue Crush",
+    "artist": "S2IT"
+  },
+  "candidate_ids": [
+    "eeb459e76223"
+  ],
+  "status": "draft"
+}
