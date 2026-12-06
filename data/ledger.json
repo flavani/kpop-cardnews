@@ -1,42 +1,6 @@
 {
- "last_run": "2026-12-05T20:05:00Z",
+ "last_run": "2026-12-06T01:05:07Z",
  "processed": {
-  "545ae1ecf705": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "20261129-1004-ejae-paris-baguette-holiday"
-  },
-  "708ebcaab13a": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:not-kpop"
-  },
-  "1b51e4d9537d": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:not-kpop"
-  },
-  "ca402e2ff3e6": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:not-kpop"
-  },
-  "5c6d8a27d87e": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:not-kpop"
-  },
-  "350a3a684247": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:excluded"
-  },
-  "d43bcf5c3f5b": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:excluded"
-  },
-  "63062ff7e8c7": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:excluded"
-  },
-  "2b317202d5de": {
-   "at": "2026-11-29T01:04:54Z",
-   "result": "skip:excluded"
-  },
   "a47e4beac520": {
    "at": "2026-11-29T06:06:00Z",
    "result": "20261129-1505-nmixx-incheon-finale-lift-malfunction"
@@ -3047,6 +3011,30 @@
   },
   "694235cdb207": {
    "at": "2026-12-05T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "30d0045e8bc3": {
+   "at": "2026-12-06T01:05:07Z",
+   "result": "20261206-1005-illit-musiccore-5th-win"
+  },
+  "89c03d0abaaa": {
+   "at": "2026-12-06T01:05:07Z",
+   "result": "skip:excluded"
+  },
+  "111b01a51597": {
+   "at": "2026-12-06T01:05:07Z",
+   "result": "skip:excluded"
+  },
+  "b1dc0a18b897": {
+   "at": "2026-12-06T01:05:07Z",
+   "result": "skip:excluded"
+  },
+  "298405748e09": {
+   "at": "2026-12-06T01:05:07Z",
+   "result": "skip:excluded"
+  },
+  "bcc692eca7d4": {
+   "at": "2026-12-06T01:05:07Z",
    "result": "skip:not-kpop"
   }
  }
