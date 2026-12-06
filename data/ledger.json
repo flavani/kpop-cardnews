@@ -1,30 +1,6 @@
 {
- "last_run": "2026-12-06T01:05:07Z",
+ "last_run": "2026-12-06T06:10:00Z",
  "processed": {
-  "a47e4beac520": {
-   "at": "2026-11-29T06:06:00Z",
-   "result": "20261129-1505-nmixx-incheon-finale-lift-malfunction"
-  },
-  "100b564e81ba": {
-   "at": "2026-11-29T06:06:00Z",
-   "result": "20261129-1505-nmixx-incheon-finale-lift-malfunction"
-  },
-  "a60b335e35d9": {
-   "at": "2026-11-29T06:06:00Z",
-   "result": "20261129-1505-txt-angel-bite-music-core"
-  },
-  "37b758f414b7": {
-   "at": "2026-11-29T06:06:00Z",
-   "result": "20261129-1505-kimjaewon-line1-mv"
-  },
-  "faf943309f4e": {
-   "at": "2026-11-29T06:06:00Z",
-   "result": "skip:excluded"
-  },
-  "da0881180c92": {
-   "at": "2026-11-29T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
   "b56d1a1c48f5": {
    "at": "2026-11-29T11:07:20Z",
    "result": "20261129-2007-ive-renegade-pubg-united-opening"
@@ -3035,6 +3011,66 @@
   },
   "bcc692eca7d4": {
    "at": "2026-12-06T01:05:07Z",
+   "result": "skip:not-kpop"
+  },
+  "52512e52c479": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "20261206-1510-cortis-tiktok-top-artist-2026"
+  },
+  "a4ea0e153ddd": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "20261206-1510-katseye-variety-group-of-year"
+  },
+  "b2106eb4d1e0": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "20261206-1510-tiffany-seoul-concert-canceled"
+  },
+  "e42fdd690a97": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "20261206-1510-rescene-wonhee-cu-lunchbox-1m"
+  },
+  "f60eff455aa9": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:excluded"
+  },
+  "17f11b202363": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:excluded"
+  },
+  "53a10b791836": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:excluded"
+  },
+  "9f86aa4cd8c5": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "ea23dcae6866": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "eeb6e605c50e": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0dfdc717ce79": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0338e669e529": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2413f99396a5": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "7cb1bab32446": {
+   "at": "2026-12-06T06:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "060f5ef87288": {
+   "at": "2026-12-06T06:10:00Z",
    "result": "skip:not-kpop"
   }
  }
