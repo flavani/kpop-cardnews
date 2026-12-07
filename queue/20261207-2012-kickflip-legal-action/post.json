@@ -1,0 +1,53 @@
+{
+  "id": "20261207-2012-kickflip-legal-action",
+  "created_at": "2026-12-07T11:12:00Z",
+  "news_key": "kickflip-jyp-legal-action-malicious-posts-dec7-2026",
+  "group": "KickFlip",
+  "category": "OFFICIAL",
+  "headline": "KickFlip's agency JYP takes legal action over malicious posts",
+  "highlight": "KickFlip",
+  "sub": "JYP vows criminal complaints and civil suits, with no settlements",
+  "photo": "https://i.ytimg.com/vi/0aITySxhz9g/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/i5S7DBQnqP0/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Date",
+        "Dec 7 statement"
+      ],
+      [
+        "Targets",
+        "False rumors, slander, insults"
+      ],
+      [
+        "Action",
+        "Criminal & civil suits"
+      ],
+      [
+        "Policy",
+        "No settlements, no leniency"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from JYP Entertainment",
+  "caption": "JYP Entertainment is taking legal action against people spreading malicious content about KickFlip.\n\nIn a statement on Dec 7, the agency said it will keep pursuing criminal complaints and civil claims against false rumors, malicious slander, defamation and insults targeting the group — with \"no settlement or leniency.\" JYP added that collected evidence will be submitted to investigators and courts even if posts are deleted or accounts are changed.\n\n📌 Source: JYP Entertainment official statement (via Korean media)\n#KickFlip #킥플립 #JYPEntertainment #JYP #kpop #kpopnews",
+  "sources": [
+    "https://www.mydaily.co.kr/page/view/2026120718083084284",
+    "https://www.soompi.com/article/1894788wpp/kickflips-agency-announces-legal-action-against-malicious-posts"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "Kick Off The Wall (Feat. iann dior)",
+    "artist": "KickFlip"
+  },
+  "candidate_ids": [
+    "8229cb60ac2a"
+  ],
+  "status": "draft"
+}
