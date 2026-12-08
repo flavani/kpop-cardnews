@@ -51,6 +51,9 @@
     "f0940174bc11",
     "14359a134e52"
   ],
-  "status": "draft",
-  "created_at": "2026-12-08T11:05:42Z"
+  "status": "approved",
+  "created_at": "2026-12-08T11:05:42Z",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

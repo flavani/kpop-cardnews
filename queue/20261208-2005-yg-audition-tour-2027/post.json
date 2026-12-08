@@ -54,6 +54,9 @@
   "candidate_ids": [
     "90ccee4fbc98"
   ],
-  "status": "draft",
-  "created_at": "2026-12-08T11:05:42Z"
+  "status": "approved",
+  "created_at": "2026-12-08T11:05:42Z",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
