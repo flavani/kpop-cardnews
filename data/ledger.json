@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-08T06:06:21Z",
+ "last_run": "2026-12-08T11:05:42Z",
  "processed": {
   "327a0e98d05c": {
    "at": "2026-12-01T11:06:00Z",
@@ -3024,6 +3024,198 @@
   "38581ca95731": {
    "at": "2026-12-08T06:06:21Z",
    "result": "skip:excluded"
+  },
+  "54367999a46e": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "20261208-2005-mark-lee-leemujin-service"
+  },
+  "f0940174bc11": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "20261208-2005-mark-lee-leemujin-service"
+  },
+  "14359a134e52": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "20261208-2005-mark-lee-leemujin-service"
+  },
+  "b408e72dcc8e": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "20261208-2005-riize-sm-safety-legal-action"
+  },
+  "9988210150c0": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "20261208-2005-chuu-christmas-tree-mv"
+  },
+  "90ccee4fbc98": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "20261208-2005-yg-audition-tour-2027"
+  },
+  "be99ee95e219": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "334bb82aa223": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "2a02a04d211b": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "fa902d7324f1": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "08e1f3a56569": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "4327a4d74892": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "198e33c3751c": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "5df6bf666088": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "c5dfd7034535": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "15c31ff0d2e1": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "789c38f31b36": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "1258143a2c07": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "d323c1e28923": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "4853e5051889": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "43697827deff": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "04f5541b5d8e": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "e204cd5bfb79": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "3f390e8a123d": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "3fdd5e497296": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:not-kpop"
+  },
+  "320dd9a8d305": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:excluded"
+  },
+  "12ab583a4676": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:excluded"
+  },
+  "234d4bba819b": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:excluded"
+  },
+  "18eaf5cbe9ac": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:excluded"
+  },
+  "a68ada8cebb2": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:excluded"
+  },
+  "c8138b715306": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:excluded"
+  },
+  "6f0a9db0dc41": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "36befa5a6327": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "619708d6756a": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "051b46fb1b7e": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "507577dc1b7c": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "0c7f911184d9": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "51d0cb078731": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "c6c5e6a5b4f9": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "854b5eb1e70d": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "a2598a0c5a99": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "74a10ff3f3c5": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "1e4999f06c19": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "a8622e75c8d8": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "0095cbde9825": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "019bf546dbb9": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "2b058b917509": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
+  },
+  "5af8e47e2bd7": {
+   "at": "2026-12-08T11:05:42Z",
+   "result": "skip:duplicate"
   }
  }
 }

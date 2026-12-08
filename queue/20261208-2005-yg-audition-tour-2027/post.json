@@ -1,0 +1,59 @@
+{
+  "id": "20261208-2005-yg-audition-tour-2027",
+  "news_key": "yg-2027-audition-tour-nationwide-jan2027",
+  "group": "YG Entertainment",
+  "category": "NEWS",
+  "headline": "YG opens first nationwide audition tour in 2 years",
+  "highlight": "YG",
+  "sub": "Searching 5 cities for the next BIGBANG and BLACKPINK",
+  "photo": "https://photo.newsen.com/news_photo/2026/12/08/202612080959290410_1.jpg",
+  "photo_alternates": [
+    "https://photo.newsen.com/news_photo/2026/12/08/202612080959290410_2.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: YG Entertainment",
+  "info": {
+    "title": "2027 YG AUDITION TOUR",
+    "rows": [
+      [
+        "Dates",
+        "Jan 9–24, 2027"
+      ],
+      [
+        "Cities",
+        "Daegu, Busan, Daejeon, Gwangju, Seoul"
+      ],
+      [
+        "Born",
+        "2009–2016"
+      ],
+      [
+        "Fields",
+        "Vocal, rap, dance or visual"
+      ]
+    ]
+  },
+  "points": {
+    "title": "How to join",
+    "items": [
+      "Open to Korea residents of any gender or nationality",
+      "Pre-registration opened Dec 7, 6 PM KST",
+      "Register by noon Monday of each audition week",
+      "Apply on YG's audition site or via poster QR"
+    ]
+  },
+  "source": "Source: YG Entertainment via Korean media",
+  "caption": "YG Entertainment is holding its first nationwide audition tour in about two years.\n\nThe '2027 YG AUDITION TOUR' runs in five cities: Daegu (Jan 9), Busan (Jan 10), Daejeon (Jan 16), Gwangju (Jan 17) and Seoul (Jan 23–24). Anyone living in Korea born between 2009 and 2016 can apply, regardless of gender or nationality, in one of four fields: vocal, rap, dance or visual. Pre-registration opened Dec 7 at 6 PM KST and closes at noon on the Monday of each city's audition week.\n\n📌 Source: YG Entertainment, via Korean media\n#YGEntertainment #YG #YGAudition #kpopaudition #BIGBANG #BLACKPINK #kpop #kpopnews",
+  "sources": [
+    "https://www.newsen.com/news_view.php?uid=202612080959290410",
+    "https://www.tenasia.co.kr/article/2026120858414"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": null,
+  "candidate_ids": [
+    "90ccee4fbc98"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-08T11:05:42Z"
+}
