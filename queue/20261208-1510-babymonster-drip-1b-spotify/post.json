@@ -1,0 +1,54 @@
+{
+  "id": "20261208-1510-babymonster-drip-1b-spotify",
+  "created_at": "2026-12-08T06:06:21Z",
+  "news_key": "babymonster-drip-album-spotify-1-billion-streams-dec8",
+  "group": "BABYMONSTER",
+  "category": "CHART",
+  "headline": "BABYMONSTER's 'DRIP' album tops 1 billion Spotify streams",
+  "highlight": "BABYMONSTER",
+  "sub": "Title track 'DRIP' alone has passed 300 million streams",
+  "photo": "https://wimg.heraldcorp.com/news/cms/2026/12/08/news-p.v1.20261208.f9f4602ea15c434d9f3ff9d8d27400cd_P1.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/i/og169/21/2026/12/2026120811180340763_1.jpg",
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026120811180340763_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: YG Entertainment",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Album",
+        "1st full album 'DRIP'"
+      ],
+      [
+        "Spotify",
+        "1B+ total streams"
+      ],
+      [
+        "Title track",
+        "300M+ Spotify streams"
+      ],
+      [
+        "MV",
+        "400M+ YouTube views"
+      ]
+    ]
+  },
+  "source": "Source: YG Entertainment",
+  "caption": "BABYMONSTER's first full album 'DRIP' has passed 1 billion streams on Spotify!\n\nYG Entertainment shared the milestone on Dec 8. The title track 'DRIP' has over 300 million Spotify streams on its own, and its music video has topped 400 million views on YouTube. The group is currently on their 'CHOOM' world tour.\n\n📌 Source: YG Entertainment, via Korean media\n#BABYMONSTER #베이비몬스터 #DRIP #Spotify #kpopcharts #kpop #kpopnews",
+  "sources": [
+    "https://www.koreaherald.com/article/10962573",
+    "https://www.starnewskorea.com/en/music/2026/12/08/2026120811180340763"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "DRIP",
+    "artist": "BABYMONSTER"
+  },
+  "candidate_ids": [
+    "5ceb60a2786c"
+  ],
+  "status": "draft"
+}

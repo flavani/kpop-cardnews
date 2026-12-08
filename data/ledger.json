@@ -1,158 +1,6 @@
 {
- "last_run": "2026-12-08T01:15:46Z",
+ "last_run": "2026-12-08T06:06:21Z",
  "processed": {
-  "fe993713e4d4": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "20261201-1015-bts-billboard-yearend-duo-group"
-  },
-  "1b24aacc4f22": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "20261201-1015-exo-kase-waking-up-the-city-release"
-  },
-  "3f696c2860a3": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "20261201-1015-katseye-forbes-30-under-30"
-  },
-  "a098e1fb9703": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "20261201-1015-solar-lee-changsub-duet"
-  },
-  "371c97438432": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e80e3814a734": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "07b729bae165": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2047a36d9e93": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e63a290e8d77": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8cd88cf277e5": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1f331a22077b": {
-   "at": "2026-12-01T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "00f1efe7c025": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "20261201-1505-hoshi-medical-discharge"
-  },
-  "81f0c5334140": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "20261201-1505-hoshi-medical-discharge"
-  },
-  "a0b858c7f1d0": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "20261201-1505-hoshi-medical-discharge"
-  },
-  "175b0ece2ebc": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "20261201-1505-seungmin-forever"
-  },
-  "ad4fe371cfc5": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "20261201-1505-golden-apple-music-2026"
-  },
-  "dee31ee4643d": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "20261201-1505-ive-5th-anniversary"
-  },
-  "9020b5788da7": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3c9d8ed643ba": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:excluded"
-  },
-  "00a2368f42b3": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1b6487ecc08c": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f96c392dd3d5": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "da5d9df88180": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5cc77c955aaa": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "30435ebd7850": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7f8692b4ad0a": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "84ed72a5806c": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "57113a4848f7": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d3434b95e850": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "13b120d47753": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "53da98188410": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f518246a0685": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "01008784b876": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b781207ab702": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e1502c81058a": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2d4ef0502be3": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4d37d5a0724f": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "177873e38e3d": {
-   "at": "2026-12-01T06:06:00Z",
-   "result": "skip:excluded"
-  },
   "327a0e98d05c": {
    "at": "2026-12-01T11:06:00Z",
    "result": "20261201-2006-enhypen-japan-dome-tour"
@@ -3096,6 +2944,86 @@
   "df6f9b8566b6": {
    "at": "2026-12-08T01:05:15Z",
    "result": "skip:not-kpop"
+  },
+  "b3540c83f720": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
+  },
+  "50422c64aa3c": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
+  },
+  "9f40d6fd0430": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
+  },
+  "8a78b4031b64": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
+  },
+  "5ceb60a2786c": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-babymonster-drip-1b-spotify"
+  },
+  "702d28315264": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-exo-first-snow-melon-winter-listeners"
+  },
+  "b13dfd26fbf1": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "20261208-1510-d-awards-2027-moves-to-incheon"
+  },
+  "35a060584cb4": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "0006933c3c52": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "ae8a2a267d20": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "3d20fa87ce21": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "7196a5b8bd41": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "6f3e3671090f": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "7231327714ec": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "5dfb06a0c3aa": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "4d055c8fafda": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "75d468b1ead8": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "285b2d9e2df2": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:not-kpop"
+  },
+  "8bf9b7da137f": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:excluded"
+  },
+  "38581ca95731": {
+   "at": "2026-12-08T06:06:21Z",
+   "result": "skip:excluded"
   }
  }
 }

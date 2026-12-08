@@ -1,0 +1,65 @@
+{
+  "id": "20261208-1510-newjeans-haerin-hyein-2027-album",
+  "created_at": "2026-12-08T06:06:21Z",
+  "news_key": "newjeans-ador-2027-album-haerin-hyein-minji-acting-hanni-solo-dec8",
+  "group": "NewJeans",
+  "category": "COMEBACK",
+  "headline": "NewJeans to return in 2027 with Haerin and Hyein",
+  "highlight": "NewJeans",
+  "sub": "Minji eyes acting while Hanni prepares solo music",
+  "photo": "https://newsimg.koreatimes.co.kr/2026/12/08/0f6acb68-dc0f-431c-8ae6-df489afc1900.jpg",
+  "photo_alternates": [
+    "https://image.koreajoongangdaily.com/13012023.jpg?imageId=13012023&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: ADOR",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Album",
+        "New NewJeans album"
+      ],
+      [
+        "Timing",
+        "First half of 2027"
+      ],
+      [
+        "Members",
+        "Haerin & Hyein"
+      ],
+      [
+        "Announced",
+        "Dec 8, by ADOR"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Haerin & Hyein joined overseas songwriting camps",
+      "Minji is reviewing acting offers",
+      "Hanni is preparing self-written solo music",
+      "ADOR: all four stay open to NewJeans activity"
+    ]
+  },
+  "source": "Source: Official announcement from ADOR",
+  "caption": "NewJeans are coming back in the first half of 2027, with Haerin and Hyein on the new album.\n\nADOR shared an update on Dec 8: the two have been involved in the album from the early stages, including overseas songwriting camps. Minji is reviewing acting offers, and Hanni is preparing solo music that reflects her own thoughts and taste. ADOR added that the members remain open to working together as NewJeans again.\n\n📌 Source: Official announcement from ADOR, via Korean media\n#NewJeans #뉴진스 #Haerin #Hyein #Minji #Hanni #kpopcomeback #kpop #kpopnews",
+  "sources": [
+    "https://www.koreatimes.co.kr/entertainment/k-pop/20261208/newjeans-to-return-as-duo-with-haerin-hyein-as-minji-hanni-go-solo",
+    "https://www.koreajoongangdaily.com/entertainment/newjeans-sets-comeback-but-only-two-members-will-be-on-new-album/13011997"
+  ],
+  "sensitivity": "normal",
+  "hook": 10,
+  "song": {
+    "title": "Supernatural",
+    "artist": "NewJeans"
+  },
+  "candidate_ids": [
+    "b3540c83f720",
+    "50422c64aa3c",
+    "9f40d6fd0430",
+    "8a78b4031b64"
+  ],
+  "status": "draft"
+}
