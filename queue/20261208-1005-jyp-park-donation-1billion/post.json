@@ -1,0 +1,50 @@
+{
+  "id": "20261208-1005-jyp-park-donation-1billion",
+  "created_at": "2026-12-08T01:05:15Z",
+  "news_key": "jyp-park-jinyoung-donation-1billion-won-5-hospitals-dec2026",
+  "group": "J.Y. Park",
+  "category": "NEWS",
+  "headline": "J.Y. Park donates ₩1 billion to 5 children's hospitals",
+  "highlight": "J.Y. Park",
+  "sub": "The JYP founder's giving since 2022 now totals ₩5 billion",
+  "photo": "https://img.hankyung.com/photo/202612/01.46658070.1.jpg",
+  "photo_alternates": [
+    "https://img.seoul.co.kr/img/upload/2026/12/08/SSC_20261208090045_O2.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Amount",
+        "₩1 billion (₩200M per hospital)"
+      ],
+      [
+        "Hospitals",
+        "5 across Korea"
+      ],
+      [
+        "For",
+        "Treatment costs for children in need"
+      ],
+      [
+        "Total",
+        "₩5 billion since 2022"
+      ]
+    ]
+  },
+  "source": "Source: JYP Entertainment via Korean media",
+  "caption": "JYP Entertainment founder J.Y. Park has donated ₩1 billion (about $680K) of his own money to five hospitals across Korea.\n\nEach hospital, including Dankook University Hospital, Samsung Medical Center and Kangwon National University Hospital, receives ₩200 million to cover treatment for children and teens from vulnerable families. \"I'm grateful that I'm able to help children every year,\" Park said. His donations since 2022 now total ₩5 billion, and they have covered treatment for more than 900 young patients through October this year.\n\n📌 Source: JYP Entertainment via Korean media (Hankyung, Seoul Shinmun)\n#JYPark #박진영 #JYPEntertainment #JYP #donation #kpop #kpopnews",
+  "sources": [
+    "https://www.hankyung.com/article/202612073100H",
+    "https://www.seoul.co.kr/news/society/health-medical/2026/12/08/20261208500028"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": null,
+  "candidate_ids": [
+    "16bea46b02e0"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "20261208-1005-lee-mujin-pastel",
+  "created_at": "2026-12-08T01:05:15Z",
+  "news_key": "lee-mujin-pastel-digital-single-dec8-2026",
+  "group": "Lee Mujin",
+  "category": "RELEASE",
+  "headline": "Lee Mujin releases 'Pastel' today at 6 PM KST",
+  "highlight": "Lee Mujin",
+  "sub": "A pre-release single from his upcoming first full-length album",
+  "photo": "https://images.khan.co.kr/article/2026/12/02/news-p.v1.20261202.841e9b79f2544330ba5323ac07436458_P1.png",
+  "photo_alternates": [
+    "https://thumb.mt.co.kr/06/2026/12/2026120209357214191_1.jpg",
+    "https://images.khan.co.kr/article/2026/12/02/news-p.v1.20261202.13dcfbf72b164a4a9e891103ec589b2c_P1.png"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Question Mark",
+  "info": {
+    "title": "Release details",
+    "rows": [
+      [
+        "Release",
+        "Dec 8, 6 PM KST"
+      ],
+      [
+        "Single",
+        "'Pastel'"
+      ],
+      [
+        "Credits",
+        "Written by Lee Mujin"
+      ],
+      [
+        "Previous",
+        "'Night Stage', about a month ago"
+      ]
+    ]
+  },
+  "source": "Source: Korean media (Money Today, Sports Kyunghyang)",
+  "caption": "Lee Mujin releases his new digital single 'Pastel' today (Dec 8) at 6 PM KST.\n\nHe wrote the lyrics and composed the song himself, and it's a pre-release from his first full-length album. Fans first heard 'Pastel' live at his Goyang concerts on Nov 28–29, which both sold out. It comes about a month after his previous single, 'Night Stage.'\n\n📌 Source: Korean media (Money Today, Sports Kyunghyang)\n#LeeMujin #이무진 #Pastel #NewRelease #kmusic #kpop #kpopnews",
+  "sources": [
+    "https://supple.kr/news/cmx5efpqwi0u6qv7iv0i9ye70",
+    "https://sports.khan.co.kr/en/article/202612020809007"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Pastel",
+    "artist": "Lee Mujin"
+  },
+  "candidate_ids": [
+    "acfe3709b7e1"
+  ],
+  "status": "draft"
+}
