@@ -1,46 +1,6 @@
 {
- "last_run": "2026-12-08T15:04:21Z",
+ "last_run": "2026-12-08T20:05:00Z",
  "processed": {
-  "777c0db9d1af": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "20261202-0011-inkigayo-meomuru-statement"
-  },
-  "c6db732d7ca7": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "20261202-0011-inkigayo-meomuru-statement"
-  },
-  "0cbd92c1b17f": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "20261202-0011-superstar-k-return"
-  },
-  "6ef10b8f240e": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "20261202-0011-xlov-2027-tour-cities"
-  },
-  "e77d07ce4f88": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "20261202-0011-tnagr-ballin-predebut"
-  },
-  "0ec19b310e00": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "skip:excluded"
-  },
-  "c8f55694271a": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "skip:not-kpop"
-  },
-  "04c74e419a3f": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "skip:not-kpop"
-  },
-  "da24d808932b": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "skip:not-kpop"
-  },
-  "6f1ba96f89fb": {
-   "at": "2026-12-01T15:11:50Z",
-   "result": "skip:not-kpop"
-  },
   "ae4faa159153": {
    "at": "2026-12-01T20:06:00Z",
    "result": "20261202-0520-cortis-greengreen-bb200-20wks"
@@ -3087,6 +3047,46 @@
   },
   "cf1dd6ffbe42": {
    "at": "2026-12-08T15:04:21Z",
+   "result": "skip:excluded"
+  },
+  "136edc6912a7": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "20261209-0505-triples-aura-dream-drip"
+  },
+  "013a822f9009": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "20261209-0506-bigbang-wl2p-100m"
+  },
+  "6b88cd26727e": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "d854302abec8": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "442117531904": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "7da1563835c0": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bb8825ac3cd9": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bcb8b89bae5c": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "1323d08a1db9": {
+   "at": "2026-12-08T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4c7f22aeb749": {
+   "at": "2026-12-08T20:05:00Z",
    "result": "skip:excluded"
   }
  }
