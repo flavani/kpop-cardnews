@@ -1,162 +1,6 @@
 {
- "last_run": "2026-12-08T11:05:42Z",
+ "last_run": "2026-12-08T15:04:21Z",
  "processed": {
-  "327a0e98d05c": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "20261201-2006-enhypen-japan-dome-tour"
-  },
-  "1d6bb5de90ec": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "20261201-2006-sm-acquires-highup-stayc"
-  },
-  "897ec0c83c2c": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "20261201-2006-sm-acquires-highup-stayc"
-  },
-  "297691672bf3": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "20261201-2006-sm-acquires-highup-stayc"
-  },
-  "e0689f33ed66": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "20261201-2006-taeyeon-unspecial-itunes"
-  },
-  "124a1fded82f": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "20261201-2006-sana-music-bank-japan-mc"
-  },
-  "7d3c52561926": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "25b8b1c47d53": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "cc7a1ab85e56": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8b1edde1d13e": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d6e2c5a4d34d": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6f4614bb0b2e": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e0fa8f6a1ca7": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e732b8f91fed": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "74c37e7e39c2": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "45ffdbd1ab6a": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "70ced2cd97b0": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "48f3d74863c2": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "98e1b89800cf": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cc6d40334b79": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "82e44cfd75ca": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5b013072e3ce": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0e335c4716e3": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "606ecb53b6ec": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d9b61475f3f7": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c3904f01082c": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "897eed60fc4e": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "5bb1e37e27c0": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "d1810fac6aa2": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "73fb8e02afaa": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "ecb68fc4c97d": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "64824ce99283": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "14290bd05c61": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "40b8d63ae493": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "811b175d24d1": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f5481a41b602": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "183aab35492d": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "139c0126da32": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "fbdc449b80ef": {
-   "at": "2026-12-01T11:06:00Z",
-   "result": "skip:excluded"
-  },
   "777c0db9d1af": {
    "at": "2026-12-01T15:11:50Z",
    "result": "20261202-0011-inkigayo-meomuru-statement"
@@ -3216,6 +3060,34 @@
   "5af8e47e2bd7": {
    "at": "2026-12-08T11:05:42Z",
    "result": "skip:duplicate"
+  },
+  "b5901b09b685": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "20261209-0004-younha-orv-ost-mv"
+  },
+  "45ac030e8535": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "skip:not-kpop"
+  },
+  "e3d3cf702d21": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "skip:not-kpop"
+  },
+  "92f31b836026": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "skip:excluded"
+  },
+  "300141b715b6": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "skip:excluded"
+  },
+  "ff216b98a653": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "skip:excluded"
+  },
+  "cf1dd6ffbe42": {
+   "at": "2026-12-08T15:04:21Z",
+   "result": "skip:excluded"
   }
  }
 }
