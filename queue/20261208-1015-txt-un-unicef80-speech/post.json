@@ -60,5 +60,8 @@
   ],
   "focus": "50% 35%",
   "credit": "Photo: HYBE LABELS",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
