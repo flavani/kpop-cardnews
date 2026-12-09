@@ -2,55 +2,49 @@
   "연합뉴스 연예": {
     "ok": true,
     "items": 120,
-    "new": 43,
-    "checked": "2026-12-09T05:26:43Z"
+    "new": 39,
+    "checked": "2026-12-09T06:03:19Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
-    "new": 5,
-    "checked": "2026-12-09T05:26:43Z"
+    "new": 0,
+    "checked": "2026-12-09T06:03:19Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 2,
-    "checked": "2026-12-09T05:26:43Z"
+    "new": 1,
+    "checked": "2026-12-09T06:03:19Z"
   },
   "HYBE LABELS": {
-    "ok": true,
-    "items": 15,
-    "new": 15,
-    "checked": "2026-12-09T05:26:44Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
+    "checked": "2026-12-09T06:03:19Z"
   },
   "SMTOWN": {
-    "ok": true,
-    "items": 15,
-    "new": 15,
-    "checked": "2026-12-09T05:26:44Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEf_Bc-KVd7onSeifS3py9g",
+    "checked": "2026-12-09T06:03:19Z"
   },
   "JYP Entertainment": {
-    "ok": true,
-    "items": 15,
-    "new": 14,
-    "checked": "2026-12-09T05:26:44Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
+    "checked": "2026-12-09T06:03:19Z"
   },
   "1theK": {
-    "ok": true,
-    "items": 15,
-    "new": 11,
-    "checked": "2026-12-09T05:26:44Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCweOkPb1wVVH0Q0Tlj4a5Pw",
+    "checked": "2026-12-09T06:03:19Z"
   },
   "Mnet K-POP": {
-    "ok": true,
-    "items": 15,
-    "new": 4,
-    "checked": "2026-12-09T05:26:44Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbD8EppRX3ZwJSou-TVo90A",
+    "checked": "2026-12-09T06:03:19Z"
   },
   "KBS Kpop": {
-    "ok": true,
-    "items": 15,
-    "new": 11,
-    "checked": "2026-12-09T05:26:44Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeLPm9yH_a_QH8n6445G-Ow",
+    "checked": "2026-12-09T06:03:19Z"
   }
 }
