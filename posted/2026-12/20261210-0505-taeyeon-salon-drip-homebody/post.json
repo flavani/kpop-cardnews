@@ -29,8 +29,19 @@
   "candidate_ids": [
     "61cbb10f22d3"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1103689692628147",
+    "title": "Unspecial",
+    "display_artist": "TAEYEON"
+  },
+  "music_reason": "named song",
+  "media_id": "17897873754435045",
+  "permalink": "https://www.instagram.com/reel/DgvaPUWhVqy/",
+  "published_at": "2026-12-09T20:13:32Z"
 }
