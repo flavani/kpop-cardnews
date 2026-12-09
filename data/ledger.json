@@ -1,90 +1,6 @@
 {
- "last_run": "2026-12-09T15:05:29Z",
+ "last_run": "2026-12-09T20:05:00Z",
  "processed": {
-  "888995fff376": {
-   "at": "2026-12-02T15:22:00Z",
-   "result": "20261203-0021-bigbang-giiirip-showchampion"
-  },
-  "07b9175a8d80": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "20261203-0010-asea-2027-postponed"
-  },
-  "3bb875c7ae09": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "9b8c191ca345": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "c53393290a89": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "79e82deb4961": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8fdf642805b8": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0c6b641b0036": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "745915557689": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "2d4f4249cb28": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "f70c72f54b19": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "60719a69f721": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "0f169d4f90da": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "b0c89c3725b9": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "9aad83f98894": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "b02da53b0f03": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "8daf9d09f8b8": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "a267201c8d1c": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "e71ac3f85e9e": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "761a909da622": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "0ef37ea776e1": {
-   "at": "2026-12-02T15:11:00Z",
-   "result": "skip:excluded"
-  },
   "ac130106eddf": {
    "at": "2026-12-02T20:06:00Z",
    "result": "20261203-0506-bts-spotify-wrapped-2026"
@@ -3044,6 +2960,62 @@
   "b7289f0a783e": {
    "at": "2026-12-09T15:05:29Z",
    "result": "skip:excluded"
+  },
+  "b654dbf299c7": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "20261210-0505-triples-aura-dream-drip-teaser"
+  },
+  "61cbb10f22d3": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "20261210-0505-taeyeon-salon-drip-homebody"
+  },
+  "85b4ccbe19f6": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "9359e14c127a": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "fb411eaf385c": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "b3291f77674b": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "61a43c360934": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "edcbc9230dc6": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5d0acdf9ee32": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "4d5d5eadd715": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2769344353e8": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "3f3fb6e33248": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1f0c4cdf6784": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "e37c09591795": {
+   "at": "2026-12-09T20:05:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }
