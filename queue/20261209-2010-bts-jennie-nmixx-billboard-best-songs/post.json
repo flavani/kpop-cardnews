@@ -1,0 +1,51 @@
+{
+  "id": "20261209-2010-bts-jennie-nmixx-billboard-best-songs",
+  "created_at": "2026-12-09T11:06:07Z",
+  "news_key": "billboard-100-best-songs-2026-staff-bts-swim-jennie-dracula-nmixx-crescendo",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "BTS, JENNIE and NMIXX make Billboard's best songs of 2026",
+  "highlight": "BTS",
+  "sub": "Three K-pop tracks land on Billboard staff's year-end top 100",
+  "photo": "https://i.ytimg.com/vi/h-Y97xErGL8/maxresdefault.jpg",
+  "photo_alternates": [],
+  "focus": "50% 35%",
+  "credit": "Photo: HYBE LABELS",
+  "info": {
+    "title": "The K-pop picks",
+    "rows": [
+      [
+        "No. 40",
+        "BTS 'SWIM'"
+      ],
+      [
+        "No. 52",
+        "Tame Impala & JENNIE 'Dracula'"
+      ],
+      [
+        "No. 87",
+        "NMIXX 'Crescendo'"
+      ],
+      [
+        "No. 1",
+        "ADÉLA 'Nicole Kidman'"
+      ]
+    ]
+  },
+  "source": "Source: Billboard",
+  "caption": "BTS, JENNIE and NMIXX made Billboard's staff-picked list of The 100 Best Songs of 2026.\n\nBTS' comeback single 'SWIM' landed at No. 40, Tame Impala and BLACKPINK's JENNIE's hit 'Dracula' at No. 52, and NMIXX's 'Crescendo' at No. 87. The list was published Dec 8 (US time), with ADÉLA's 'Nicole Kidman' at No. 1.\n\n📌 Source: Billboard\n#BTS #JENNIE #NMIXX #SWIM #Dracula #Crescendo #Billboard #kpop #kpopnews",
+  "sources": [
+    "https://www.yahoo.com/entertainment/music/new-albums/articles/100-best-songs-2026-staff-171958635.html",
+    "https://www.soompi.com/article/1895371wpp/bts-jennie-and-nmixx-make-billboards-the-100-best-songs-of-2026-list"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "6133754d1967"
+  ],
+  "status": "draft"
+}

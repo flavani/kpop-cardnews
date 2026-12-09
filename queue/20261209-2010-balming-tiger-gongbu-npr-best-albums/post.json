@@ -1,0 +1,54 @@
+{
+  "id": "20261209-2010-balming-tiger-gongbu-npr-best-albums",
+  "created_at": "2026-12-09T11:06:07Z",
+  "news_key": "balming-tiger-gongbu-npr-music-26-best-albums-2026-only-asian",
+  "group": "Balming Tiger",
+  "category": "AWARD",
+  "headline": "Balming Tiger's 'Gongbu' makes NPR's best albums of 2026",
+  "highlight": "Balming Tiger",
+  "sub": "The only Asian album on NPR Music's list of 26",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261209151409_2430962_1200_960.jpg",
+  "photo_alternates": [
+    "https://www.cbci.co.kr/news/photo/202612/634692_436538_2540.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Balming Tiger",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Album",
+        "2nd full album 'Gongbu'"
+      ],
+      [
+        "Released",
+        "May 2026, 14 tracks"
+      ],
+      [
+        "List",
+        "NPR Music's 26 Best Albums of 2026"
+      ],
+      [
+        "Also",
+        "Billboard's No. 2 K-pop album of H1"
+      ]
+    ]
+  },
+  "source": "Source: NPR Music, via Korean media",
+  "caption": "Alternative K-pop crew Balming Tiger's 2nd full album 'Gongbu' made NPR Music's 26 Best Albums of 2026, the only Asian album on the list.\n\nSet in a fictional dream lab called 'Gongbu Korea' ('gongbu' means 'study'), the 14-track album was praised by NPR critic Noah Caldwell for its vivid, dynamic grooves. Billboard earlier ranked it No. 2 among the best K-pop albums of the first half of 2026.\n\n📌 Source: NPR Music, via Korean media\n#BalmingTiger #바밍타이거 #Gongbu #NPR #AlternativeKpop #kpop #kpopnews",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2658869",
+    "https://www.kpbs.org/news/2026/12/07/npr-musics-26-best-albums-of-2026",
+    "https://www.cbci.co.kr/news/articleView.html?idxno=634692"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Keep On",
+    "artist": "Balming Tiger"
+  },
+  "candidate_ids": [
+    "307ccf1b868b"
+  ],
+  "status": "draft"
+}
