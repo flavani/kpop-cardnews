@@ -8,7 +8,7 @@
   "highlight": "KATSEYE",
   "sub": "Her first show back is Lollapalooza India in Mumbai",
   "photo": "https://img.tenasia.co.kr/photo/202612/BF.46682555.1.jpg",
-  "focus": "50% 30%",
+  "focus": "12% 45%",
   "credit": "Photo: HYBE x Geffen Records",
   "info": {
     "title": "At a glance",
@@ -46,8 +46,5 @@
   "candidate_ids": [
     "1de791657741"
   ],
-  "status": "approved",
-  "rendered": 3,
-  "photo_used": true,
-  "approved": true
+  "status": "draft"
 }
