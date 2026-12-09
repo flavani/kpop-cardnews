@@ -1,0 +1,63 @@
+{
+  "id": "20261209-1005-bts-boxscore-yearend-record",
+  "created_at": "2026-12-09T01:05:00Z",
+  "news_key": "bts-arirang-tour-billboard-boxscore-2026-yearend-alltime-record-586m",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "BTS set all-time Billboard Boxscore year-end record",
+  "highlight": "BTS",
+  "sub": "'ARIRANG' tour grosses $586.3M, topping Beyoncé's 2023 mark",
+  "photo": "https://isp.edailystatic.com/data/isp/image/2026/12/01/isp20261201000190.1280x.0.jpg",
+  "photo_alternates": [
+    "https://isplus.com/data/isp/image/2026/12/01/isp20261201000190.800x.0.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46453439.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Gross",
+        "$586.3 million"
+      ],
+      [
+        "Shows",
+        "48 (Asia, Europe, N. America)"
+      ],
+      [
+        "Per show",
+        "Avg. $12.2M, 61,800 tickets"
+      ],
+      [
+        "Period",
+        "Oct 1, 2025 – Sep 30, 2026"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Why it matters",
+    "items": [
+      "Biggest year-end gross ever on Boxscore",
+      "Beats Beyoncé's $570.5M from 2023",
+      "Done in under five months of touring",
+      "BTS also top Billboard's year-end Top Tours"
+    ]
+  },
+  "source": "Source: Billboard",
+  "caption": "BTS just made Billboard Boxscore history with the biggest year-end gross ever reported.\n\nTheir 'ARIRANG' world tour earned $586.3 million across 48 shows in Asia, Europe and North America during the 2026 tracking period (Oct 1, 2025 – Sep 30, 2026), passing Beyoncé's previous record of $570.5 million from 2023. Even more impressive: BTS toured for less than five months of that window, averaging $12.2M and 61,800 tickets per show.\n\n📌 Source: Billboard\n#BTS #방탄소년단 #ARIRANG #ARIRANGTour #Billboard #Boxscore #ARMY #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history",
+    "https://www.newsminimalist.com/articles/btss-arirang-world-tour-sets-all-time-boxscore-record-with-dollar586-million-gross-f301fbd5"
+  ],
+  "sensitivity": "normal",
+  "hook": 10,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "8867df5d25ae"
+  ],
+  "status": "draft"
+}

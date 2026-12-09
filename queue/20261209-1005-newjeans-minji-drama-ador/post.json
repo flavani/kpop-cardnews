@@ -1,0 +1,50 @@
+{
+  "id": "20261209-1005-newjeans-minji-drama-ador",
+  "created_at": "2026-12-09T01:05:00Z",
+  "news_key": "newjeans-minji-seoul-yejeon-drama-casting-report-ador-nothing-confirmed",
+  "group": "NewJeans",
+  "category": "OFFICIAL",
+  "headline": "NewJeans' Minji: no drama confirmed yet, says ADOR",
+  "highlight": "NewJeans",
+  "sub": "Agency responds to reports she'll lead 'Seoul Yejeon'",
+  "photo": "https://cdn.frame-less.co.kr/news/photo/202612/6438_17243_4051.jpg",
+  "focus": "50% 30%",
+  "credit": "Photo: ADOR",
+  "info": {
+    "title": "What ADOR said",
+    "rows": [
+      [
+        "Report",
+        "Lead in 'Seoul Yejeon' (w.t.)"
+      ],
+      [
+        "Writer",
+        "Kim Ran-ju ('Reply 1994')"
+      ],
+      [
+        "ADOR",
+        "\"No project confirmed\""
+      ],
+      [
+        "Status",
+        "Reviewing multiple offers"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from ADOR, via Korean media",
+  "caption": "ADOR says nothing is set yet for NewJeans' Minji's acting debut.\n\nOn Dec 9, Korean media reported that Minji had been cast as the female lead of 'Seoul Yejeon' (working title), a youth drama set at a Seoul arts college in 1991 from 'Reply 1994' co-writer Kim Ran-ju. ADOR responded: \"She has received several offers, but we can't confirm which projects. No project has been confirmed at this time.\" The news follows ADOR's Dec 8 announcement that Minji will pursue acting.\n\n📌 Source: ADOR statement, via Korean media (Ilgan Sports, Ten Asia)\n#NewJeans #뉴진스 #Minji #ADOR #kdrama #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026120979744",
+    "https://isplus.com/article/view/isp202612090018",
+    "https://www.frame-less.co.kr/news/articleView.html?idxno=6438"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": null,
+  "candidate_ids": [
+    "e3d742fd1ec0",
+    "38417e0a855b",
+    "be6eff490405"
+  ],
+  "status": "draft"
+}

@@ -1,66 +1,6 @@
 {
- "last_run": "2026-12-08T20:05:00Z",
+ "last_run": "2026-12-09T01:05:00Z",
  "processed": {
-  "ae4faa159153": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "20261202-0520-cortis-greengreen-bb200-20wks"
-  },
-  "8b6a365c961f": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "20261202-0520-niziu-jolly-jolly-mv"
-  },
-  "12e57d6a28cd": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "20261202-0520-se7en-leedahae-daughter"
-  },
-  "723b7e2e1b89": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "20261202-0520-onehalf-ddaomddaom-debut"
-  },
-  "5094a68b5131": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "e789ac145e14": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "6c31569d6868": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "e6d4a3d4fcec": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "e627bf294b22": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "a4ee95778252": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "042cea44eaf6": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "69ed38ecb6cd": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "c2a60cd1ccf6": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "a40b2996e211": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ec98e88312ef": {
-   "at": "2026-12-01T20:06:00Z",
-   "result": "skip:excluded"
-  },
   "3ed5999efd4e": {
    "at": "2026-12-02T01:05:27Z",
    "result": "skip:duplicate"
@@ -3087,6 +3027,78 @@
   },
   "4c7f22aeb749": {
    "at": "2026-12-08T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "8867df5d25ae": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "20261209-1005-bts-boxscore-yearend-record"
+  },
+  "1de791657741": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "20261209-1005-katseye-sophia-return-lolla-india"
+  },
+  "e3d742fd1ec0": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "20261209-1005-newjeans-minji-drama-ador"
+  },
+  "38417e0a855b": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "20261209-1005-newjeans-minji-drama-ador"
+  },
+  "be6eff490405": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "20261209-1005-newjeans-minji-drama-ador"
+  },
+  "f9f88527fdf2": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "20261209-1005-sjde-the-15-15-part1"
+  },
+  "2dd85ffce409": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1fab8d448a29": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2ad0c8d15a12": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "9ecfd00b6ad2": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "8dca783cf7f5": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "000754a0333c": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d6cb46a9a8b1": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "60068cc12ad8": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a69949910032": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "81dfc2aaeedd": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:excluded"
+  },
+  "3981ed1fd5a2": {
+   "at": "2026-12-09T01:05:00Z",
+   "result": "skip:excluded"
+  },
+  "dfbd8484fce2": {
+   "at": "2026-12-09T01:05:00Z",
    "result": "skip:excluded"
   }
  }
