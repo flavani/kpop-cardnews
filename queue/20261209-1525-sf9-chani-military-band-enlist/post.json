@@ -1,0 +1,52 @@
+{
+  "id": "20261209-1525-sf9-chani-military-band-enlist",
+  "created_at": "2026-12-09T06:25:00Z",
+  "news_key": "sf9-chani-military-band-enlistment-jan11-2027",
+  "group": "SF9",
+  "category": "OFFICIAL",
+  "headline": "SF9's Chani to enlist in military band Jan 11",
+  "highlight": "SF9's Chani",
+  "sub": "No official send-off event; FNC asks fans not to visit",
+  "photo": "https://images.khan.co.kr/article/2026/12/09/news-p.v1.20260826.94d03cf82e2a463b979b7238d04c4457_P1.jpg",
+  "photo_alternates": [],
+  "focus": "50% 30%",
+  "credit": "Photo: FNC Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Date",
+        "Jan 11, 2027"
+      ],
+      [
+        "Service",
+        "Military band (final pass)"
+      ],
+      [
+        "Event",
+        "No official ceremony"
+      ],
+      [
+        "Request",
+        "Please don't visit the site"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from FNC Entertainment",
+  "caption": "SF9's Chani will begin his mandatory military service on January 11, 2027.\n\nFNC Entertainment announced on Dec 9 that Chani applied for a military band unit and passed the final selection. To avoid crowding, there will be no official event on enlistment day, and the agency asked fans not to visit the site, which will be filled with soldiers and their families. FNC asked fans to keep cheering him on until he returns healthy.\n\n📌 Source: FNC Entertainment official statement (via Korean media)\n#SF9 #Chani #찬희 #Fantasy #militaryservice #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612091124003/",
+    "https://www.newsen.com/news_view.php?uid=202612091110382410",
+    "https://www.soompi.com/article/1895557wpp/sf9s-chani-announces-military-enlistment-date"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "Without Wings",
+    "artist": "SF9"
+  },
+  "candidate_ids": [
+    "30fe78509c59"
+  ],
+  "status": "draft"
+}
