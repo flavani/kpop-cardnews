@@ -1,222 +1,6 @@
 {
- "last_run": "2026-12-10T15:06:00Z",
+ "last_run": "2026-12-10T20:05:00Z",
  "processed": {
-  "4e8cd6261dae": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "20261204-0012-exo-first-snow-orchestra"
-  },
-  "928bc4a628c7": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "20261204-0012-music-bank-inkigayo-yearend-break"
-  },
-  "03268da57716": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "20261204-0012-music-bank-inkigayo-yearend-break"
-  },
-  "f64649800bbc": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "20261204-0012-latency-stupid-mv"
-  },
-  "46d971901932": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:duplicate"
-  },
-  "e9f530df129c": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:duplicate"
-  },
-  "1c6056b949fd": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "dea59add734d": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "acd6aa532414": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "9c09f59ee976": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "ee20add07df6": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "a5734c1dcf7d": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "f652b62779c9": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "6e08e5b150d1": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "f6f1d01e8ea9": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "830f9d42537a": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "0b047447f6a7": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "6f396ab6709a": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "9a4b4373fb50": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "3f0853f80944": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "c245c9559d8e": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "a87d180c96bf": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "4d0dd37b0ac7": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "82d966b95321": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "0f364b989baf": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "d12eab4a3217": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "5272d96b5462": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "b1a4ee30e1f8": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "1e5586ac2f84": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "c8ac0510c979": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "cedd8b083943": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "aa480bbbdd45": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "b2f0bff84039": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "18e6c9737322": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "cc6f46608796": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "2c6b44f84c92": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:excluded"
-  },
-  "9de5a6158cc2": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6bacd859404a": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e46ba559c8c7": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "644c28c0df3d": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "49f0c6634c6b": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "52ce638c9804": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cdf996b8d123": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5fc044e72d22": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "9ed7f7355ceb": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e333336e76c6": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2e19751b7033": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8f5f980c8bcc": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "04b293fb0c2f": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b459fce21d23": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "63b671255960": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b4b73be445a5": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "79540136f478": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7ef7552b86db": {
-   "at": "2026-12-03T15:12:00Z",
-   "result": "skip:not-kpop"
-  },
   "51fb24a8b719": {
    "at": "2026-12-03T20:05:00Z",
    "result": "20261204-0505-kaumol-jisoo-scoups-suho"
@@ -3071,6 +2855,38 @@
   },
   "fd067836453b": {
    "at": "2026-12-10T15:06:00Z",
+   "result": "skip:excluded"
+  },
+  "3cd47684f76f": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "20261211-0505-ateez-san-radiostar"
+  },
+  "292e38ecc2d9": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e93e48b07a1e": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0d0caea7bd2e": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d5301c6130fe": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "18e0bee3f42f": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "bb3e1df670cd": {
+   "at": "2026-12-10T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "927e37873cd0": {
+   "at": "2026-12-10T20:05:00Z",
    "result": "skip:excluded"
   }
  }
