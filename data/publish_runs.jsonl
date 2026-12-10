@@ -400,3 +400,4 @@
 {"at": "2026-12-10T04:19:29Z", "run": "48445825362", "attempt": 2, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 6 min ago, need 55 min"}
 {"at": "2026-12-10T04:24:31Z", "run": "48445825362", "attempt": 3, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 11 min ago, need 55 min"}
 {"at": "2026-12-10T04:29:33Z", "run": "48445825362", "attempt": 4, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 16 min ago, need 55 min"}
+{"at": "2026-12-10T04:34:35Z", "run": "48445825362", "attempt": 5, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 21 min ago, need 55 min"}
