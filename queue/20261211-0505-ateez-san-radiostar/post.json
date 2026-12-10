@@ -7,16 +7,29 @@
   "headline": "ATEEZ's San: fashion show racism claims a 'misunderstanding'",
   "highlight": "ATEEZ's San",
   "sub": "On 'Radio Star,' he says he chose the much-talked-about outfit himself",
-  "photo": "https://image.starnewskorea.com/i/o-640/21/2026/11/2026111014164270226_7.jpg",
-  "photo_alternates": ["https://i.ytimg.com/vi/SGovymtCzvA/maxresdefault.jpg"],
+  "photo": "https://i.ytimg.com/vi/SGovymtCzvA/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/SGovymtCzvA/maxresdefault.jpg"
+  ],
   "focus": "50% 30%",
   "credit": "Photo: KQ Entertainment",
   "source": "Source: MBC 'Radio Star' via Korean media",
   "caption": "ATEEZ's San says the racism speculation around his outfit at a luxury fashion show was all a misunderstanding.\n\nAppearing on MBC's 'Radio Star' (aired Dec 9), San explained it was a haute couture show and the outfit was the most carefully crafted of the roughly 10 looks prepared for him. He admitted he worried it might look funny on stage, but said: \"I made the choice, and I wore it because I thought it looked cool.\" He added that Dolce and Gabbana themselves loved it.\n\n📌 Source: MBC 'Radio Star' via Korean media (Newsen, Insight)\n#ATEEZ #San #ChoiSan #에이티즈 #RadioStar #kpop #kpopnews",
-  "sources": ["https://newsen.com/news_view.php?uid=202612100006026110", "https://www.insight.co.kr/news/585578"],
+  "sources": [
+    "https://newsen.com/news_view.php?uid=202612100006026110",
+    "https://www.insight.co.kr/news/585578"
+  ],
   "sensitivity": "official_statement",
   "hook": 6,
-  "song": {"title": "UP", "artist": "ATEEZ"},
-  "candidate_ids": ["3cd47684f76f"],
-  "status": "draft"
+  "song": {
+    "title": "UP",
+    "artist": "ATEEZ"
+  },
+  "candidate_ids": [
+    "3cd47684f76f"
+  ],
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }
