@@ -1,106 +1,6 @@
 {
- "last_run": "2026-12-09T20:05:00Z",
+ "last_run": "2026-12-10T01:06:00Z",
  "processed": {
-  "ac130106eddf": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "20261203-0506-bts-spotify-wrapped-2026"
-  },
-  "44f4b51df0c1": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "20261203-0506-babymonster-choom-2027-latam-europe"
-  },
-  "d0884ce45293": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "20261203-0506-kim-jonghyeon-happiness-score-teaser"
-  },
-  "2ea6d9c69051": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c80da7227ab5": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7ae4af2cc804": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6e39ba5d7912": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "20180142d7a8": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "eff8c65cf7eb": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "df01c038a361": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "fbc9b1c576fb": {
-   "at": "2026-12-02T20:06:00Z",
-   "result": "skip:excluded"
-  },
-  "cf266826bb1a": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "20261203-1005-code-kunst-prankstar"
-  },
-  "d47c4c47db03": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "177a757f07bf": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "4513e292f39c": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "4e320ca0eaa7": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6c2661fb9d5c": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "87ad5c22832b": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "569c2ff9312e": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f5affb27972e": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a0d77cc8c6a7": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6cd4370b0110": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3b4c66f44634": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "03e6aa66cd43": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:excluded"
-  },
-  "889a5d90df37": {
-   "at": "2026-12-03T01:05:00Z",
-   "result": "skip:no-photo"
-  },
   "fe8a11c25f97": {
    "at": "2026-12-03T06:06:00Z",
    "result": "20261203-1506-zb1-into-the-v-tour"
@@ -3015,6 +2915,34 @@
   },
   "e37c09591795": {
    "at": "2026-12-09T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bd3c3e2af36a": {
+   "at": "2026-12-10T01:06:00Z",
+   "result": "20261210-1006-kangdaniel-new-take"
+  },
+  "919c54844713": {
+   "at": "2026-12-10T01:06:00Z",
+   "result": "20261210-1006-jinyoung-audi-ambassador"
+  },
+  "ffe20a12ec83": {
+   "at": "2026-12-10T01:06:00Z",
+   "result": "20261210-1006-kbs-countdown-2027-lineup"
+  },
+  "ebbe71a338cb": {
+   "at": "2026-12-10T01:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "6fdfd7a333c0": {
+   "at": "2026-12-10T01:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6c1e123e228d": {
+   "at": "2026-12-10T01:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "852f4b5144bb": {
+   "at": "2026-12-10T01:06:00Z",
    "result": "skip:not-kpop"
   }
  }

@@ -1,0 +1,51 @@
+{
+  "id": "20261210-1006-leeseungyoon-concert-0",
+  "created_at": "2026-12-10T01:06:00Z",
+  "news_key": "lee-seung-yoon-year-end-concert-0-kintex-dec11-13-2026",
+  "group": "Lee Seung Yoon",
+  "category": "CONCERT",
+  "headline": "Lee Seung Yoon kicks off year-end concert '0' Dec 11",
+  "highlight": "Lee Seung Yoon",
+  "sub": "Three nights at KINTEX to wrap up the year of his 4th album '0'",
+  "photo": "https://static.inews24.com/v1/30abc5f01f6278.jpg",
+  "photo_alternates": [
+    "https://korean-vibe.com/news/data/20261210/yna1065624916315497_313.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Mound Media",
+  "info": {
+    "title": "Concert details",
+    "rows": [
+      [
+        "Title",
+        "2026 Lee Seung Yoon Concert '0'"
+      ],
+      [
+        "Dates",
+        "Dec 11–13"
+      ],
+      [
+        "Times",
+        "7:30 / 6 / 5 PM KST"
+      ],
+      [
+        "Venue",
+        "KINTEX Hall 10, Goyang"
+      ]
+    ]
+  },
+  "source": "Source: Agency announcement via Korean media",
+  "caption": "Singer-songwriter Lee Seung Yoon closes out 2026 with his year-end solo concert '0', starting tomorrow.\n\nThe three shows run Dec 11 (7:30 PM), Dec 12 (6 PM) and Dec 13 (5 PM KST) at KINTEX Exhibition Center 2, Hall 10 in Goyang. The concert sums up his year since his 4th full album '0' in June — he even shared a band rehearsal clip ahead of opening night.\n\n📌 Source: Agency announcement (via Korean media)\n#LeeSeungYoon #이승윤 #Concert0 #kmusic #concert #kpop #kpopnews",
+  "sources": [
+    "https://korean-vibe.com/article/179540407317062",
+    "https://www.slist.kr/news/articleView.html?idxno=788655",
+    "https://sports.khan.co.kr/en/article/202610161346007"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": null,
+  "candidate_ids": [
+    "bd3c3e2af36a"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "20261210-1006-kangdaniel-new-take",
+  "created_at": "2026-12-10T01:06:00Z",
+  "news_key": "kang-daniel-new-take-band-live-album-birthday-dec10-2026",
+  "group": "KANG DANIEL",
+  "category": "RELEASE",
+  "headline": "KANG DANIEL drops surprise album 'NEW TAKE' on his birthday",
+  "highlight": "KANG DANIEL",
+  "sub": "Band live versions of 4 past songs, plus a new take on 'Blue'",
+  "photo": "https://cdn.frame-less.co.kr/news/photo/202612/6449_17293_5724.jpg",
+  "photo_alternates": [
+    "https://cdn.newsinside.kr/news/photo/202612/5068277_943974_4531.jpeg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: ARA",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 10, 6 PM KST"
+      ],
+      [
+        "Album",
+        "'NEW TAKE' (5 tracks)"
+      ],
+      [
+        "Bonus",
+        "'Blue (White Ver.)'"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Band live takes on 'Backseat Promises' & 'Stay'",
+      "Also 'Little Bit Lost' and 'Watercolor' (수채화)",
+      "'Blue (White Ver.)' adds piano, strings and bass",
+      "He co-wrote the lyrics on all five tracks"
+    ]
+  },
+  "source": "Source: ARA via Korean media",
+  "caption": "KANG DANIEL surprised fans with a brand-new album, 'NEW TAKE', released on his birthday, Dec 10, at 6 PM KST.\n\nThe album reworks four of his earlier songs — 'Backseat Promises', 'Little Bit Lost', '수채화' (Watercolor) and 'Stay' — as band live versions. A bonus track, 'Blue (White Ver.)', turns his October R&B single 'Blue' into a classical-pop arrangement with piano, strings and double bass. He co-wrote the lyrics for all five songs. Happy birthday, Niel! 🎂\n\n📌 Source: ARA (via Korean media)\n#KANGDANIEL #강다니엘 #NEWTAKE #HappyDanielDay #newrelease #kpop #kpopnews",
+  "sources": [
+    "https://www.frame-less.co.kr/news/articleView.html?idxno=6449",
+    "https://www.mksports.co.kr/news/entertain/12230586",
+    "https://www.newsinside.kr/news/articleView.html?idxno=5068277"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Blue",
+    "artist": "KANG DANIEL"
+  },
+  "candidate_ids": [
+    "bd3c3e2af36a"
+  ],
+  "status": "draft"
+}
