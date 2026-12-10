@@ -2,55 +2,55 @@
   "연합뉴스 연예": {
     "ok": true,
     "items": 120,
-    "new": 35,
-    "checked": "2026-12-10T15:03:03Z"
+    "new": 43,
+    "checked": "2026-12-10T15:06:54Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
-    "new": 2,
-    "checked": "2026-12-10T15:03:04Z"
+    "new": 0,
+    "checked": "2026-12-10T15:06:55Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 4,
-    "checked": "2026-12-10T15:03:04Z"
+    "new": 0,
+    "checked": "2026-12-10T15:06:55Z"
   },
   "HYBE LABELS": {
     "ok": true,
     "items": 15,
     "new": 13,
-    "checked": "2026-12-10T15:03:04Z"
+    "checked": "2026-12-10T15:06:55Z"
   },
   "SMTOWN": {
     "ok": true,
     "items": 15,
     "new": 15,
-    "checked": "2026-12-10T15:03:05Z"
+    "checked": "2026-12-10T15:06:55Z"
   },
   "JYP Entertainment": {
     "ok": true,
     "items": 15,
     "new": 14,
-    "checked": "2026-12-10T15:03:05Z"
+    "checked": "2026-12-10T15:06:55Z"
   },
   "1theK": {
     "ok": true,
     "items": 15,
     "new": 5,
-    "checked": "2026-12-10T15:03:05Z"
+    "checked": "2026-12-10T15:06:55Z"
   },
   "Mnet K-POP": {
     "ok": true,
     "items": 15,
     "new": 0,
-    "checked": "2026-12-10T15:03:05Z"
+    "checked": "2026-12-10T15:06:55Z"
   },
   "KBS Kpop": {
     "ok": true,
     "items": 15,
-    "new": 4,
-    "checked": "2026-12-10T15:03:05Z"
+    "new": 0,
+    "checked": "2026-12-10T15:06:55Z"
   }
 }
