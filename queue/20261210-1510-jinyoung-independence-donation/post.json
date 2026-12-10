@@ -49,6 +49,9 @@
     "79c0d4d1a6fb",
     "6cbf44b97cc7"
   ],
-  "status": "draft",
-  "created_at": "2026-12-10T06:10:00Z"
+  "status": "approved",
+  "created_at": "2026-12-10T06:10:00Z",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
