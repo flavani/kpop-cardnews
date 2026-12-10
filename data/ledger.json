@@ -1,26 +1,6 @@
 {
- "last_run": "2026-12-10T11:05:00Z",
+ "last_run": "2026-12-10T15:06:00Z",
  "processed": {
-  "cfe329c2a78a": {
-   "at": "2026-12-03T11:07:00Z",
-   "result": "20261203-2006-bts-arirang-tour-1-trillion-won"
-  },
-  "f0de0c0d4ea6": {
-   "at": "2026-12-03T11:07:00Z",
-   "result": "20261203-2006-dahyun-leeknow-pocha-rhapsody"
-  },
-  "9414976ad4a4": {
-   "at": "2026-12-03T11:07:00Z",
-   "result": "20261203-2006-tws-hanjin-sits-out-aaa"
-  },
-  "0499faed11e4": {
-   "at": "2026-12-03T11:07:00Z",
-   "result": "20261203-2006-rescene-minami-mbc-ent-awards-mc"
-  },
-  "b8b4964393f0": {
-   "at": "2026-12-03T11:07:00Z",
-   "result": "skip:duplicate"
-  },
   "4e8cd6261dae": {
    "at": "2026-12-03T15:12:00Z",
    "result": "20261204-0012-exo-first-snow-orchestra"
@@ -3043,6 +3023,54 @@
   },
   "f46f2b8dc746": {
    "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "3c4912203cff": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "20261211-0006-straykids-replay-pt2-tracklist"
+  },
+  "152fb17d69c8": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "20261211-0006-shindong-apology-tesla"
+  },
+  "3352fd491adc": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "20261211-0006-solbin-forbidden-woman"
+  },
+  "7789a48ffdab": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:excluded"
+  },
+  "50cd95474f75": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:excluded"
+  },
+  "140229bee266": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:excluded"
+  },
+  "3c7c56dca44a": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a50219fa681e": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1b1b7648843c": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f328849bef32": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1fa9b9708bf4": {
+   "at": "2026-12-10T15:06:00Z",
+   "result": "skip:excluded"
+  },
+  "fd067836453b": {
+   "at": "2026-12-10T15:06:00Z",
    "result": "skip:excluded"
   }
  }
