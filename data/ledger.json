@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-10T06:10:00Z",
+ "last_run": "2026-12-10T11:05:00Z",
  "processed": {
   "cfe329c2a78a": {
    "at": "2026-12-03T11:07:00Z",
@@ -2940,6 +2940,110 @@
   "0bd6e60a52f7": {
    "at": "2026-12-10T06:10:00Z",
    "result": "skip:not-kpop"
+  },
+  "cacf47f4d7d9": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "20261210-2005-mingyu-helelleh"
+  },
+  "6b409ac8b670": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "20261210-2005-mingyu-helelleh"
+  },
+  "ac997df02773": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "20261210-2005-mingyu-helelleh"
+  },
+  "e7e6e3f5582c": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "20261210-2005-joy-intak-chalna-stalker"
+  },
+  "dad9e26f920f": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "20261210-2005-suzy-fred-ambassador"
+  },
+  "fc4340792428": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "20261210-2005-yoonsanha-cruise-drama"
+  },
+  "ea1b51ad7b33": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "204dc826d43c": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f687e5ee1c6f": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "285b6aa5115c": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "37c21f71be52": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "dc4943c47512": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f17ea5203fd9": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "63a4a9faec45": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "91af3812f631": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "fa97c1c9519d": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "34f5a2f95708": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e3eb571b4d38": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "9883eef90cdd": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "b42bbf6415e5": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "00f75ceb852a": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "f3aabded231a": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "aef9e6ca74f9": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "d1d286369b94": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "71abd493df51": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "f46f2b8dc746": {
+   "at": "2026-12-10T11:05:00Z",
+   "result": "skip:excluded"
   }
  }
 }
