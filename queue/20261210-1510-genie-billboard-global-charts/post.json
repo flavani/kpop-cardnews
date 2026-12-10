@@ -1,0 +1,50 @@
+{
+  "id": "20261210-1510-genie-billboard-global-charts",
+  "news_key": "genie-music-luminate-streaming-data-billboard-global-200-excl-us-korea-dec10",
+  "group": "Genie",
+  "category": "CHART",
+  "headline": "Genie streams now count toward Billboard global charts",
+  "highlight": "Genie",
+  "sub": "KT Genie Music partners with Billboard's data provider Luminate",
+  "photo": "https://wimg.sedaily.com/news/cms/2026/12/10/news-p.v1.20261210.dd5d98e4e38a475e8136f33cb9daa10b_P2.png",
+  "photo_alternates": [
+    "https://wimg.sedaily.com/news/cms/2026/12/10/news-p.v1.20261210.dd5d98e4e38a475e8136f33cb9daa10b_Z1.png"
+  ],
+  "focus": "50% 50%",
+  "credit": "Photo: KT Genie Music",
+  "info": {
+    "title": "Charts affected",
+    "rows": [
+      [
+        "Chart 1",
+        "Billboard Global 200"
+      ],
+      [
+        "Chart 2",
+        "Global Excl. US"
+      ],
+      [
+        "Chart 3",
+        "Billboard Korea Global K-Songs"
+      ],
+      [
+        "Data",
+        "Genie daily streams"
+      ]
+    ]
+  },
+  "source": "Source: KT Genie Music via Korean media",
+  "caption": "Streams on Korean music platform Genie will now be counted toward Billboard's global charts.\n\nKT Genie Music announced Dec 10 that it has partnered with Luminate, the data company behind Billboard's charts, to supply Genie's daily streaming data. It will feed the Billboard Global 200, Global Excl. US and Billboard Korea Global K-Songs charts, so songs that are big at home in Korea get counted too.\n\n📌 Source: KT Genie Music (via Korean media)\n#Genie #지니뮤직 #Billboard #BillboardGlobal200 #Luminate #kchart #kpop #kpopnews",
+  "sources": [
+    "https://m.sedaily.com/article/20125182",
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004231"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": null,
+  "candidate_ids": [
+    "4e46fed296dd"
+  ],
+  "status": "draft",
+  "created_at": "2026-12-10T06:10:00Z"
+}
