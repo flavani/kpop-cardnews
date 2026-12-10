@@ -407,3 +407,4 @@
 {"at": "2026-12-10T04:54:43Z", "run": "48445825362", "attempt": 9, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 41 min ago, need 55 min"}
 {"at": "2026-12-10T04:59:45Z", "run": "48445825362", "attempt": 10, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 46 min ago, need 55 min"}
 {"at": "2026-12-10T05:04:47Z", "run": "48445825362", "attempt": 11, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 51 min ago, need 55 min"}
+{"at": "2026-12-10T05:09:52Z", "run": "48445825362", "attempt": 12, "posted": 0, "outcome": "empty", "msg": "connected as @kpop.quokka; no approved post waiting"}
