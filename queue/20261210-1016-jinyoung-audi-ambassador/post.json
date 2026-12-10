@@ -44,10 +44,13 @@
   "candidate_ids": [
     "919c54844713"
   ],
-  "status": "draft",
+  "status": "approved",
   "photo": "https://cdn.motormag.co.kr/news/photo/202612/22503_55897_1935.jpg",
   "photo_alternates": [
     "https://img.segye.com/content/image/2026/12/10/20261210505159.jpg",
     "https://cdn.slist.kr/news/photo/202612/788647_1203319_3547.jpeg"
-  ]
+  ],
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
