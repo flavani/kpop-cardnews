@@ -1,0 +1,53 @@
+{
+  "id": "20261210-1016-jinyoung-audi-ambassador",
+  "created_at": "2026-12-10T01:16:00Z",
+  "news_key": "got7-jinyoung-audi-korea-brand-ambassador-dec10-2026",
+  "group": "GOT7",
+  "category": "AD",
+  "headline": "GOT7's Jinyoung named Audi Korea's brand ambassador",
+  "highlight": "Jinyoung",
+  "sub": "The new face of Audi in Korea, fresh off drama '100 Days of Deception'",
+  "focus": "50% 35%",
+  "credit": "Photo: Audi Korea",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Brand",
+        "Audi Korea"
+      ],
+      [
+        "Role",
+        "Brand ambassador"
+      ],
+      [
+        "Announced",
+        "Dec 10"
+      ],
+      [
+        "Plans",
+        "Brand events & campaigns"
+      ]
+    ]
+  },
+  "source": "Source: Audi Korea announcement via Korean media",
+  "caption": "GOT7's Jinyoung is the new brand ambassador for Audi Korea, the company announced on Dec 10.\n\nHe'll take part in Audi's major brand events and customer experience programs, as well as campaigns. Audi Korea CEO Steve Klotz said Jinyoung's \"attitude of constantly challenging himself and moving forward\" matches the values Audi pursues. The news comes right after his tvN drama '100 Days of Deception'.\n\n📌 Source: Audi Korea (via Korean media)\n#GOT7 #Jinyoung #ParkJinyoung #박진영 #Audi #brandambassador #kpop #kpopnews",
+  "sources": [
+    "https://www.segye.com/newsView/20261210505095",
+    "https://www.slist.kr/news/articleView.html?idxno=788647",
+    "https://view.asiae.co.kr/article/2026121009075035407",
+    "https://www.motormag.co.kr/news/articleView.html?idxno=22503"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": null,
+  "candidate_ids": [
+    "919c54844713"
+  ],
+  "status": "draft",
+  "photo": "https://cdn.motormag.co.kr/news/photo/202612/22503_55897_1935.jpg",
+  "photo_alternates": [
+    "https://img.segye.com/content/image/2026/12/10/20261210505159.jpg",
+    "https://cdn.slist.kr/news/photo/202612/788647_1203319_3547.jpeg"
+  ]
+}
