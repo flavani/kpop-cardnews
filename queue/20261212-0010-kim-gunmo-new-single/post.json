@@ -1,0 +1,53 @@
+{
+  "id": "20261212-0010-kim-gunmo-new-single",
+  "created_at": "2026-12-11T15:10:00Z",
+  "news_key": "kim-gunmo-solfamiredosilasol-self-written-single-dec15",
+  "group": "Kim Gun-mo",
+  "category": "RELEASE",
+  "headline": "Kim Gun-mo drops first self-written song in 10 years Dec 15",
+  "highlight": "Kim Gun-mo",
+  "sub": "New single 'Sol Fa Mi Re Do Si La Sol' reflects on his life and music",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16298649_2114284_3411.jpg",
+  "photo_alternates": [
+    "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1024791_2052854_2225.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Geonum Planning",
+  "info": {
+    "title": "Release details",
+    "rows": [
+      [
+        "Release",
+        "Dec 15, 6 PM KST"
+      ],
+      [
+        "Single",
+        "'Sol Fa Mi Re Do Si La Sol'"
+      ],
+      [
+        "Credits",
+        "Written and composed by Kim Gun-mo"
+      ],
+      [
+        "Last",
+        "Remake single in July"
+      ]
+    ]
+  },
+  "source": "Source: Geonum Planning, via Korean media",
+  "caption": "Kim Gun-mo is releasing his first self-written song in about 10 years. 🎸\n\nThe new single 'Sol Fa Mi Re Do Si La Sol' (솔파미레도시라솔) arrives Dec 15 at 6 PM KST. He wrote and composed it himself, his first since the 2016 album '50'. Built around two notes with the same name but different pitch, the song looks back on his years and his unchanged love of music.\n\n📌 Source: Geonum Planning, via Korean media\n#KimGunmo #김건모 #NewSingle #KoreanBallad #kpop #kpopnews",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16298649",
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024791"
+  ],
+  "sensitivity": "normal",
+  "hook": 3,
+  "song": {
+    "title": "어디쯤 가고 있을까",
+    "artist": "Kim Gun-mo"
+  },
+  "candidate_ids": [
+    "4327cfb75eac"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "20261212-0010-hyolyn-limousine-service",
+  "created_at": "2026-12-11T15:10:00Z",
+  "news_key": "hyolyn-leemujin-service-ep247-christmas-dec15",
+  "group": "HYOLYN",
+  "category": "TV",
+  "headline": "HYOLYN brings Christmas live to 'LeeMujin Service' Dec 15",
+  "highlight": "HYOLYN",
+  "sub": "She covers Mariah Carey's 'All I Want for Christmas Is You'",
+  "photo": "https://i.ytimg.com/vi/9SgnRQwdaoo/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/mJZBtNXyzVQ/maxresdefault.jpg",
+    "https://images.khan.co.kr/article/2026/11/17/news-p.v1.20261117.29d62a861cd6491a98d0b7cfd0a8579c_P1.jpeg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: KBS Kpop",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "LeeMujin Service EP.247"
+      ],
+      [
+        "Release",
+        "Dec 15, 6 PM KST"
+      ],
+      [
+        "Channel",
+        "KBS Kpop (YouTube)"
+      ],
+      [
+        "Covers",
+        "'All I Want for Christmas Is You', 'Letter'"
+      ]
+    ]
+  },
+  "source": "Source: KBS Kpop official YouTube",
+  "caption": "HYOLYN is Lee Mujin's next guest on 'LeeMujin Service'! 🎄\n\nThe episode (EP.247) drops Dec 15 at 6 PM KST on KBS Kpop's YouTube channel. Preview clips show HYOLYN covering Mariah Carey's 'All I Want for Christmas Is You' and singing 'Letter' (편지) live.\n\n📌 Source: KBS Kpop official YouTube\n#HYOLYN #효린 #LeeMujin #LeeMujinService #MySanta #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/shorts/9SgnRQwdaoo",
+    "https://www.youtube.com/shorts/mJZBtNXyzVQ"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "My Santa",
+    "artist": "HYOLYN"
+  },
+  "candidate_ids": [
+    "a91f15d4f161",
+    "3f7dff407560"
+  ],
+  "status": "draft"
+}
