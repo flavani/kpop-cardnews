@@ -1,0 +1,59 @@
+{
+  "id": "20261211-1005-gdragon-galaxy-contract-valid",
+  "created_at": "2026-12-11T01:05:00Z",
+  "news_key": "gdragon-galaxy-corporation-second-denial-contract-valid-legal-action-dec11",
+  "group": "G-DRAGON",
+  "category": "OFFICIAL",
+  "headline": "G-DRAGON's agency: contract still valid, no move planned",
+  "highlight": "G-DRAGON",
+  "sub": "Galaxy Corporation vows firm action against false claims",
+  "photo": "https://i.ytimg.com/vi/I8I51kSq448/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/o9DhvbqYzns/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Galaxy Corporation",
+  "info": {
+    "title": "The statement",
+    "rows": [
+      [
+        "Date",
+        "Dec 11"
+      ],
+      [
+        "Contract",
+        "Still in effect"
+      ],
+      [
+        "Rumor",
+        "Talks with other agencies: untrue"
+      ],
+      [
+        "Next",
+        "New music, global projects"
+      ],
+      [
+        "Response",
+        "Firm action on false claims"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from Galaxy Corporation",
+  "caption": "G-DRAGON is staying with Galaxy Corporation, his agency said again on Dec 11.\n\nResponding to fresh reports that his contract was ending or that he was in talks with another agency, Galaxy Corporation called the claims groundless and said his exclusive contract remains in effect. The agency added that the two sides are preparing new music and global projects together, and that it will respond firmly to false information that harms the artist. It's the agency's second denial in about a week.\n\n📌 Source: Official statement from Galaxy Corporation (via Korean media)\n#GDRAGON #GD #지드래곤 #BIGBANG #GalaxyCorporation #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/star/2026/12/11/2026121108444116217",
+    "https://www.news1.kr/entertain/celebrity-topic/6383436",
+    "https://www.soompi.com/article/1896200wpp/g-dragons-agency-threatens-legal-action-against-false-rumors-about-his-contract"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "TOO BAD (feat. Anderson .Paak)",
+    "artist": "G-DRAGON"
+  },
+  "candidate_ids": [
+    "3704621e0f2b",
+    "194242aad544"
+  ],
+  "status": "draft"
+}
