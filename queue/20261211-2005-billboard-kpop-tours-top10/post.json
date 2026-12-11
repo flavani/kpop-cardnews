@@ -1,0 +1,68 @@
+{
+  "id": "20261211-2005-billboard-kpop-tours-top10",
+  "created_at": "2026-12-11T11:05:00Z",
+  "news_key": "billboard-2026-top10-kpop-tours-twice-seventeen-bigbang-kpop-share-11-9pct",
+  "group": "BTS",
+  "category": "TOUR",
+  "headline": "BTS, TWICE top Billboard's 2026 K-pop tour earnings",
+  "highlight": "BTS, TWICE",
+  "sub": "K-pop took a record 11.9% of the year's top 100 tour gross",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46712241.1.jpg",
+  "photo_alternates": [
+    "https://image.news1.kr/system/photos/2026/12/11/8259360/high.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Top 5 by gross",
+    "rows": [
+      [
+        "1. BTS",
+        "$586.3M, 48 shows"
+      ],
+      [
+        "2. TWICE",
+        "$183.9M, 66 shows"
+      ],
+      [
+        "3. SEVENTEEN",
+        "$92.4M, 27 shows"
+      ],
+      [
+        "4. BIGBANG",
+        "$61.4M, 8 shows"
+      ],
+      [
+        "5. TXT",
+        "$53M, 20 shows"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Rest of the top 10",
+    "items": [
+      "6. ENHYPEN $41.3M · 7. Stray Kids $34.5M",
+      "8. G-DRAGON $33.8M · 9. LE SSERAFIM $28.7M",
+      "10. IVE $26M",
+      "Tracking: Oct 1, 2025 – Sep 30, 2026"
+    ]
+  },
+  "source": "Source: Billboard Boxscore, via Korean media",
+  "caption": "Billboard has ranked the 10 highest-grossing K-pop tours of 2026, and BTS and TWICE lead the way.\n\nBTS' 'ARIRANG' world tour earned $586.3M from 48 shows, followed by TWICE ($183.9M), SEVENTEEN ($92.4M), BIGBANG ($61.4M) and TXT ($53M). ENHYPEN, Stray Kids, G-DRAGON, LE SSERAFIM and IVE round out the list. K-pop made up a record 11.9% of the gross from Billboard's top 100 tours this year, up from 7.7% last year.\n\n📌 Source: Billboard Boxscore (Oct 1, 2025 – Sep 30, 2026), via Korean media\n#BTS #TWICE #SEVENTEEN #BIGBANG #TXT #ENHYPEN #StrayKids #kpoptour #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026",
+    "https://www.tenasia.co.kr/article/2026121144514",
+    "https://www.dipe.co.kr/2352116",
+    "https://www.news1.kr/entertain/music/6383918"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "fcaccdb77506"
+  ],
+  "status": "draft"
+}

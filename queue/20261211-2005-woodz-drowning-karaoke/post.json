@@ -1,0 +1,32 @@
+{
+  "id": "20261211-2005-woodz-drowning-karaoke",
+  "created_at": "2026-12-11T11:05:00Z",
+  "news_key": "woodz-drowning-tj-karaoke-annual-no1-2-years-2026-tj-awards",
+  "group": "WOODZ",
+  "category": "CHART",
+  "headline": "WOODZ's 'Drowning' is Korea's top karaoke song again",
+  "highlight": "WOODZ",
+  "sub": "No. 1 on TJ Media's annual karaoke chart for a 2nd straight year",
+  "photo": "https://images.khan.co.kr/article/2026/12/11/news-p.v1.20261211.b52504a549fe42d8800e61e91cd6b849_P1.png",
+  "photo_alternates": [
+    "https://isp.edailystatic.com/data/isp/image/2025/05/19/isp20250519000165.800x.0.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: EDAM Entertainment",
+  "source": "Source: TJ Media '2026 TJ Awards', via Korean media",
+  "caption": "WOODZ's 'Drowning' is the song Koreans sang most at karaoke this year, for the second year in a row.\n\nTJ Media's '2026 TJ Awards' chart, based on karaoke data from Dec 1, 2025 to Nov 30, 2026, put 'Drowning' at No. 1 again. It also topped the chart for most perfect scores.\n\n📌 Source: TJ Media, via Korean media\n#WOODZ #우즈 #Drowning #karaoke #noraebang #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612111852003/",
+    "https://www.joynews24.com/view/2036312"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Drowning",
+    "artist": "WOODZ"
+  },
+  "candidate_ids": [
+    "2f01210e94f7"
+  ],
+  "status": "draft"
+}
