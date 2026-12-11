@@ -1,0 +1,32 @@
+{
+  "id": "20261212-0510-nouera-toast-comeback",
+  "created_at": "2026-12-11T20:10:00Z",
+  "news_key": "nouera-toast-mini-album-comeback-jan6-announce",
+  "group": "NouerA",
+  "category": "COMEBACK",
+  "headline": "NouerA return Jan 6 with mini album 'TOAST'",
+  "highlight": "NouerA",
+  "sub": "First teaser is out, five months after '.exe'",
+  "photo": "https://i.ytimg.com/vi/F_e08vBSQbg/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://isp.edailystatic.com/data/isp/image/2026/07/27/isp20260727000273.1280x.0.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: NouerA official teaser",
+  "info": {"title": "Comeback details", "rows": [
+    ["Album", "Mini album 'TOAST'"],
+    ["Release", "Jan 6, 6 PM KST"],
+    ["Teaser", "First teaser out Dec 12"]
+  ]},
+  "source": "Source: Official teaser, via Soompi",
+  "caption": "NouerA are coming back on Jan 6 with a new mini album, 'TOAST'.\n\nThe group dropped the first teaser for the album on Dec 12, confirming the release for Jan 6 at 6 PM KST. It's their first release since the 4th mini album '.exe' this summer. More teasers should follow, so stay tuned!\n\n📌 Source: Official teaser, via Soompi\n#NouerA #누에라 #TOAST #kpopcomeback #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser",
+    "https://shiningawards.com/nouera-announces-january-6-comeback-with-mini-album-toast-at-6-p-m-kst/"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {"title": ".exe", "artist": "NouerA"},
+  "candidate_ids": ["78afe0afc661"],
+  "status": "draft"
+}
