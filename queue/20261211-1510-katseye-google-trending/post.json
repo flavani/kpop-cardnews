@@ -1,0 +1,32 @@
+{
+  "id": "20261211-1510-katseye-google-trending",
+  "news_key": "katseye-google-year-in-search-2026-us-trending-musicians-no10-two-years",
+  "group": "KATSEYE",
+  "category": "CHART",
+  "headline": "KATSEYE make Google's top trending musicians list again",
+  "highlight": "KATSEYE",
+  "sub": "No. 10 in the US for 2026, after No. 2 last year",
+  "photo": "https://cdn.jnilbo.com/news/photo/202612/90000092366_630567_513.png",
+  "photo_alternates": [
+    "https://img.tenasia.co.kr/photo/202612/BF.46525417.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: HYBE x Geffen Records",
+  "source": "Source: Google Year in Search 2026 via Korean media",
+  "caption": "KATSEYE are on Google's US 'Trending Musicians' list for the second year in a row!\n\nIn Google's 2026 Year in Search, the HYBE x Geffen girl group ranked No. 10 among US trending musicians, a list led by Bad Bunny and Michael Jackson. KATSEYE were No. 2 on the same list last year, and are the only group in this year's top 10.\n\n📌 Source: Google Year in Search 2026, via Korean media\n#KATSEYE #캣츠아이 #EYEKONS #GoogleYearInSearch #HYBE #kpop #kpopnews",
+  "sources": [
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000092366",
+    "https://ratingsgamemusic.com/2026/12/09/bad-bunny-google-2026-us-trending-musicians/"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Animal",
+    "artist": "KATSEYE"
+  },
+  "candidate_ids": [
+    "e25cd583348f"
+  ],
+  "created_at": "2026-12-11T06:10:00Z",
+  "status": "draft"
+}
