@@ -73,5 +73,8 @@
     "2ec01572ac2b",
     "6fc2104c14ae"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
