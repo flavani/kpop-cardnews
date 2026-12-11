@@ -55,8 +55,19 @@
     "3704621e0f2b",
     "194242aad544"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "622819303274042",
+    "title": "Good Time",
+    "display_artist": "Alex Blue"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17880528390585562",
+  "permalink": "https://www.instagram.com/reel/DgygsASM5rW/",
+  "published_at": "2026-12-11T01:07:39Z"
 }
