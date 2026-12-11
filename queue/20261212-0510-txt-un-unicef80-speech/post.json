@@ -14,18 +14,36 @@
   ],
   "focus": "50% 40%",
   "credit": "Photo: BIGHIT MUSIC",
-  "info": {"title": "At a glance", "rows": [
-    ["Event", "UNICEF80: Choose a Future for Children"],
-    ["Venue", "UN General Assembly Hall, NYC"],
-    ["Date", "Dec 11, 10 AM local time"],
-    ["Speech", "About 5 minutes, in English"]
-  ]},
-  "points": {"title": "What they said", "items": [
-    "Soobin opened, warning that shared progress is under threat",
-    "Yeonjun: asking for help is courage, not weakness",
-    "They asked world leaders to listen to children and youth",
-    "TXT are UNICEF's global partner for youth mental health"
-  ]},
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Event",
+        "UNICEF80: Choose a Future for Children"
+      ],
+      [
+        "Venue",
+        "UN General Assembly Hall, NYC"
+      ],
+      [
+        "Date",
+        "Dec 11, 10 AM local time"
+      ],
+      [
+        "Speech",
+        "About 5 minutes, in English"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What they said",
+    "items": [
+      "Soobin opened, warning that shared progress is under threat",
+      "Yeonjun: asking for help is courage, not weakness",
+      "They asked world leaders to listen to children and youth",
+      "TXT are UNICEF's global partner for youth mental health"
+    ]
+  },
   "source": "Source: Yonhap News, via Korean media",
   "caption": "TOMORROW X TOGETHER stood at the podium of the UN General Assembly Hall in New York and asked world leaders to listen to children and young people.\n\nInvited as UNICEF's global partner for youth mental health, TXT gave a roughly five-minute speech in English at the event marking UNICEF's 80th anniversary on Dec 11 (local time). Soobin opened the speech, and Yeonjun reminded everyone that asking for help is not weakness but an act of courage. The group has been running the 'Together for Tomorrow' campaign with UNICEF since 2025.\n\n📌 Source: Yonhap News (via Korean media), UNICEF Korea\n#TXT #TOMORROW_X_TOGETHER #투모로우바이투게더 #UNICEF #UNICEF80 #TogetherForTomorrow #kpop #kpopnews",
   "sources": [
@@ -36,7 +54,15 @@
   ],
   "sensitivity": "normal",
   "hook": 8,
-  "song": {"title": "Angel Bite", "artist": "TOMORROW X TOGETHER"},
-  "candidate_ids": ["e2514e754806"],
-  "status": "draft"
+  "song": {
+    "title": "Angel Bite",
+    "artist": "TOMORROW X TOGETHER"
+  },
+  "candidate_ids": [
+    "e2514e754806"
+  ],
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }

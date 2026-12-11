@@ -13,11 +13,23 @@
   ],
   "focus": "50% 35%",
   "credit": "Photo: NouerA official teaser",
-  "info": {"title": "Comeback details", "rows": [
-    ["Album", "Mini album 'TOAST'"],
-    ["Release", "Jan 6, 6 PM KST"],
-    ["Teaser", "First teaser out Dec 12"]
-  ]},
+  "info": {
+    "title": "Comeback details",
+    "rows": [
+      [
+        "Album",
+        "Mini album 'TOAST'"
+      ],
+      [
+        "Release",
+        "Jan 6, 6 PM KST"
+      ],
+      [
+        "Teaser",
+        "First teaser out Dec 12"
+      ]
+    ]
+  },
   "source": "Source: Official teaser, via Soompi",
   "caption": "NouerA are coming back on Jan 6 with a new mini album, 'TOAST'.\n\nThe group dropped the first teaser for the album on Dec 12, confirming the release for Jan 6 at 6 PM KST. It's their first release since the 4th mini album '.exe' this summer. More teasers should follow, so stay tuned!\n\n📌 Source: Official teaser, via Soompi\n#NouerA #누에라 #TOAST #kpopcomeback #kpop #kpopnews",
   "sources": [
@@ -26,7 +38,15 @@
   ],
   "sensitivity": "normal",
   "hook": 4,
-  "song": {"title": ".exe", "artist": "NouerA"},
-  "candidate_ids": ["78afe0afc661"],
-  "status": "draft"
+  "song": {
+    "title": ".exe",
+    "artist": "NouerA"
+  },
+  "candidate_ids": [
+    "78afe0afc661"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
