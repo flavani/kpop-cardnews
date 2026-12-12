@@ -1,0 +1,59 @@
+{
+  "id": "20261213-0004-jea-concert-cancel",
+  "created_at": "2026-12-12T15:04:41Z",
+  "news_key": "jea-lisianthus-solo-concert-cancel",
+  "group": "Brown Eyed Girls",
+  "category": "CONCERT",
+  "headline": "JeA calls off Dec 19 solo concert after tooth extraction",
+  "highlight": "JeA",
+  "sub": "Brown Eyed Girls member plans to perform again in spring",
+  "photo": "https://images.khan.co.kr/article/2026/11/18/news-p.v1.20261118.d31ee52c72ba4ed9b67161fb395035fc_P1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/11/18/news-p.v1.20261118.f37fb5cbb54c41daba4f4be78efcd7f2_P1.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46708323.1.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: JeA official SNS",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "Solo concert 'Lisianthus'"
+      ],
+      [
+        "Date",
+        "Dec 19 (cancelled)"
+      ],
+      [
+        "Reason",
+        "Tooth extraction affected speech"
+      ],
+      [
+        "Tickets",
+        "Full refund, auto-cancelled"
+      ],
+      [
+        "Next",
+        "New show planned for spring"
+      ]
+    ]
+  },
+  "source": "Source: Organizer's notice & JeA's official SNS",
+  "caption": "Brown Eyed Girls' JeA has called off her Dec 19 solo concert 'Lisianthus' in Seoul, just over a week before the show.\n\nThe organizer announced the change on Dec 10, and JeA explained on social media that she had a tooth extracted after sudden pain during ongoing dental treatment, which has affected her pronunciation. \"I didn't want to show a half-hearted performance to the people who waited for me,\" she wrote, adding that she's planning to perform again in spring. Tickets are being refunded in full.\n\n📌 Source: Official notice from the organizer & JeA's social media, via Korean media (Sports Kyunghyang, TenAsia, JoyNews24)\n#JeA #BrownEyedGirls #브라운아이드걸스 #Lisianthus #kpopconcert #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612111057003/",
+    "https://www.tenasia.co.kr/article/2026121134534",
+    "https://www.joynews24.com/view/2036542"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 4,
+  "song": {
+    "title": "Promises",
+    "artist": "JeA"
+  },
+  "candidate_ids": [
+    "8e5c6152cfb7"
+  ],
+  "status": "draft"
+}

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-12T11:06:51Z",
+ "last_run": "2026-12-12T15:04:41Z",
  "processed": {
   "cd6c5056e7a9": {
    "at": "2026-12-05T15:05:35Z",
@@ -2428,6 +2428,18 @@
   "c3b8f64eebfc": {
    "at": "2026-12-12T11:06:51Z",
    "result": "skip:excluded"
+  },
+  "8e5c6152cfb7": {
+   "at": "2026-12-12T15:04:41Z",
+   "result": "20261213-0004-jea-concert-cancel"
+  },
+  "5bf54e9c0e07": {
+   "at": "2026-12-12T15:04:41Z",
+   "result": "skip:excluded"
+  },
+  "81830b661e62": {
+   "at": "2026-12-12T15:04:41Z",
+   "result": "skip:not-kpop"
   }
  }
 }
