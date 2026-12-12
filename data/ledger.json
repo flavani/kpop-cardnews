@@ -1,266 +1,6 @@
 {
- "last_run": "2026-12-12T06:04:14Z",
+ "last_run": "2026-12-12T11:06:51Z",
  "processed": {
-  "f7e7ae525fc8": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "20261205-1510-straykids-skz-replay-pt2"
-  },
-  "0b3b0e864623": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:excluded"
-  },
-  "6cbcdfe5ae53": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "038df4cec30a": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "83f8086b9726": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "1e466c521652": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "7f069699e8e5": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "08a124db6816": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "c4c04f62d789": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "b4bbde11bf6c": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "27e18891243c": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:not-kpop"
-  },
-  "05943f400bbe": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "46d3fdea1074": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "4c45f4ee3d5e": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "3334bf0e7381": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "f73097f5e740": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "c36e8ed030fd": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "b8353db802f2": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "5cfee0fdc34d": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "fb22d370fab9": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "4a4e2476c583": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "b41f42d828f9": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "92053361d4bd": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "0de8cc5e0531": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "7e2ee94a8e0a": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "33dcb1c7f7bd": {
-   "at": "2026-12-05T06:05:06Z",
-   "result": "skip:duplicate"
-  },
-  "f2990eae71a5": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "20261205-2005-kbs-song-festival-2nd-lineup"
-  },
-  "c93c853c6328": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "20261205-2005-hyolyn-the-seasons-duet"
-  },
-  "ad1a356608e6": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "20261205-2005-hyolyn-the-seasons-duet"
-  },
-  "ec160f2b159d": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "20261205-2005-hyolyn-the-seasons-duet"
-  },
-  "b438b17ba94a": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "20261205-2005-hyolyn-the-seasons-duet"
-  },
-  "d2e612e58f66": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "1ce1bda067b1": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "f56e4d602017": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "6e0854486b5c": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "82cb833c2f78": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "4558bc6ce4ae": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "993d45220192": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "29ea86ca6306": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "3f0d9cc829d4": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "a6bac4de5449": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "fd7823c7e27e": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "9509a74d2812": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "c5cce5dccef4": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "41fd21dd8c46": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "afbaf965fe5e": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "2288bc85a75d": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "17951e6ef5be": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f45055c1d0da": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "97abc9f5e11a": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f2789b5a19a9": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "9387a8c64f57": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "581171ad97df": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "79c33687d7ec": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "e1b7ea17cb6b": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "fafa4fac4223": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "c6d99b4b85b2": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "1c25e2ef586e": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "e1da6d0ab9bc": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "152896355363": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b17141f3ef34": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1f85fc49859b": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c55595103d81": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bbfed3e19662": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "73ca32f4ec49": {
-   "at": "2026-12-05T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
   "cd6c5056e7a9": {
    "at": "2026-12-05T15:05:35Z",
    "result": "20261206-0005-aaa-2026-day1-daesang"
@@ -2603,6 +2343,90 @@
   },
   "1c67cd6992f7": {
    "at": "2026-12-12T06:04:14Z",
+   "result": "skip:excluded"
+  },
+  "c1eeb29a2745": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "20261212-2006-bts-pollstar-yearend-no1"
+  },
+  "1c64151a0494": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "20261212-2006-txt-jingle-ball-nyc"
+  },
+  "b358ff4015bb": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "20261212-2006-boygroup-brand-rep-dec"
+  },
+  "c7a8e84429bd": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "20261212-2006-yabbi-my-dog-mv"
+  },
+  "be7bb212fc55": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "3c524b13ca75": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "8f4524d12b7d": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "0c381db74c0f": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "f393459d42c8": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "174cbfe4cd96": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "c3925bed0cec": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "9154d8e53540": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "d33589a7cc03": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "3a10cdea3bd3": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "2a0767f01c48": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "ae7ff620b93f": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "b8c611645ef6": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "d59897a2b4e9": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:duplicate"
+  },
+  "437738a37239": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:not-kpop"
+  },
+  "0d1f87f93a55": {
+   "at": "2026-12-12T11:06:51Z",
+   "result": "skip:unverified"
+  },
+  "c3b8f64eebfc": {
+   "at": "2026-12-12T11:06:51Z",
    "result": "skip:excluded"
   }
  }

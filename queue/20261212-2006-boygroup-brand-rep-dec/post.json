@@ -1,0 +1,53 @@
+{
+  "id": "20261212-2006-boygroup-brand-rep-dec",
+  "created_at": "2026-12-12T11:06:51Z",
+  "news_key": "boy-group-brand-reputation-dec-2026-bts-ateez-bigbang",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "BTS top December boy group brand rankings",
+  "highlight": "BTS",
+  "sub": "ATEEZ climb to No. 2, BIGBANG take No. 3",
+  "photo": "https://isp.edailystatic.com/data/isp/image/2026/12/09/isp20261209000128.1280x.0.jpg",
+  "photo_alternates": [
+    "https://cdn.specialtimes.co.kr/news/photo/202612/496565_478968_1944.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Top 3",
+    "rows": [
+      [
+        "1st",
+        "BTS (7,472,190)"
+      ],
+      [
+        "2nd",
+        "ATEEZ (5,959,349, +41%)"
+      ],
+      [
+        "3rd",
+        "BIGBANG (3,703,576, +49%)"
+      ],
+      [
+        "Period",
+        "Nov 12 – Dec 12 big data"
+      ]
+    ]
+  },
+  "source": "Source: Korea Business Research Institute",
+  "caption": "BTS lead the December boy group brand reputation rankings.\n\nThe Korea Business Research Institute analyzed big data from Nov 12 to Dec 12. BTS came first with an index of 7,472,190, ATEEZ rose 41% to take No. 2, and BIGBANG jumped 49% to No. 3. SEVENTEEN followed.\n\n📌 Source: Korea Business Research Institute, via Korean media\n#BTS #ATEEZ #BIGBANG #BrandReputation #kpopranking #kpop #kpopnews",
+  "sources": [
+    "https://www.gpkorea.com/news/articleView.html?idxno=149570",
+    "https://www.soompi.com/article/1896527wpp/december-boy-group-brand-reputation-rankings-announced-9"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "b358ff4015bb"
+  ],
+  "status": "draft"
+}

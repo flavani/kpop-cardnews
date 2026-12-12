@@ -1,0 +1,63 @@
+{
+  "id": "20261212-2006-txt-jingle-ball-nyc",
+  "created_at": "2026-12-12T11:06:51Z",
+  "news_key": "txt-iheartradio-jingle-ball-2026-new-york-msg-debut-dec11",
+  "group": "TOMORROW X TOGETHER",
+  "category": "CONCERT",
+  "headline": "TXT make Jingle Ball debut at Madison Square Garden",
+  "highlight": "TXT",
+  "sub": "Six songs in New York, including a Yeonjun solo set",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16299561_2115522_104.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16299561_2115523_1010.jpg",
+    "https://korean-vibe.com/news/data/20261212/yna1065624916318188_989_h2.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Todd Owyoung for iHeartRadio",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Event",
+        "2026 iHeartRadio Jingle Ball"
+      ],
+      [
+        "Date",
+        "Dec 11 (local time)"
+      ],
+      [
+        "Venue",
+        "Madison Square Garden, NYC"
+      ],
+      [
+        "Next",
+        "Boston Dec 13, D.C. Dec 14"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Setlist",
+    "items": [
+      "Opened with 'Back For More (TXT Ver.)'",
+      "'Higher Love', 'Angel Bite' and 'Magic'",
+      "Yeonjun solo: 'Talk to You', 'Ice Cream'",
+      "Shared the bill with Charlie Puth, Alex Warren"
+    ]
+  },
+  "source": "Source: Korean media reports",
+  "caption": "TXT made their iHeartRadio Jingle Ball debut at New York's Madison Square Garden on Dec 11 (local time).\n\nThe group performed six songs, opening with 'Back For More (TXT Ver.)' before 'Higher Love', 'Angel Bite' and 'Magic'. Yeonjun also took the stage solo with 'Talk to You' and 'Ice Cream'. Next up: Boston on Dec 13 and Washington, D.C. on Dec 14.\n\n📌 Source: via Korean media (Topstar News, Yonhap)\n#TXT #TOMORROW_X_TOGETHER #투모로우바이투게더 #YEONJUN #AngelBite #JingleBall #MOA #kpop #kpopnews",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16299561",
+    "https://korean-vibe.com/article/179568606736428"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Angel Bite",
+    "artist": "TOMORROW X TOGETHER"
+  },
+  "candidate_ids": [
+    "1c64151a0494"
+  ],
+  "status": "draft"
+}

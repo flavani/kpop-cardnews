@@ -1,0 +1,31 @@
+{
+  "id": "20261212-2006-yabbi-my-dog-mv",
+  "created_at": "2026-12-12T11:06:51Z",
+  "news_key": "yabbi-my-dog-mv-release-dec12-2026",
+  "group": "YABBI",
+  "category": "MV",
+  "headline": "YABBI releases new song 'My Dog' with MV",
+  "highlight": "YABBI",
+  "sub": "The music video is out now on 1theK",
+  "photo": "https://i.ytimg.com/vi/aN1Ly1-TSYk/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/aN1Ly1-TSYk/hqdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: 1theK",
+  "source": "Source: 1theK official YouTube",
+  "caption": "Singer YABBI is back with a new song, 'My Dog'.\n\nThe music video dropped on Dec 12 via 1theK's official YouTube channel.\n\n📌 Source: 1theK official YouTube\n#YABBI #야삐 #MyDog #newmusic #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=aN1Ly1-TSYk"
+  ],
+  "sensitivity": "normal",
+  "hook": 2,
+  "song": {
+    "title": "My Dog",
+    "artist": "YABBI"
+  },
+  "candidate_ids": [
+    "c7a8e84429bd"
+  ],
+  "status": "draft"
+}
