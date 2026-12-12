@@ -1,66 +1,6 @@
 {
- "last_run": "2026-12-12T15:04:41Z",
+ "last_run": "2026-12-12T20:05:48Z",
  "processed": {
-  "cd6c5056e7a9": {
-   "at": "2026-12-05T15:05:35Z",
-   "result": "20261206-0005-aaa-2026-day1-daesang"
-  },
-  "cabfdaabfb34": {
-   "at": "2026-12-05T15:05:35Z",
-   "result": "20261206-0005-aaa-2026-day1-daesang"
-  },
-  "2e73b44fefb5": {
-   "at": "2026-12-05T15:05:35Z",
-   "result": "skip:excluded"
-  },
-  "087cc1e3ef93": {
-   "at": "2026-12-05T15:05:35Z",
-   "result": "skip:excluded"
-  },
-  "64467bc94828": {
-   "at": "2026-12-05T15:05:35Z",
-   "result": "skip:excluded"
-  },
-  "bd9580546fdf": {
-   "at": "2026-12-05T15:05:35Z",
-   "result": "skip:not-kpop"
-  },
-  "0944e01895be": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "20261206-0505-jisoo-blissoo-legal-action"
-  },
-  "11ffd38bafbe": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "131be54c9ec1": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "70d1894e964e": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a9679bee8a71": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f4899a3d42e9": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d1fa56473d8d": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cb61e010a9eb": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "694235cdb207": {
-   "at": "2026-12-05T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
   "30d0045e8bc3": {
    "at": "2026-12-06T01:05:07Z",
    "result": "20261206-1005-illit-musiccore-5th-win"
@@ -2439,6 +2379,22 @@
   },
   "81830b661e62": {
    "at": "2026-12-12T15:04:41Z",
+   "result": "skip:not-kpop"
+  },
+  "5eef2b0ba66e": {
+   "at": "2026-12-12T20:05:48Z",
+   "result": "20261213-0510-iu-unknown-person"
+  },
+  "6b41289d65b8": {
+   "at": "2026-12-12T20:05:48Z",
+   "result": "20261213-0510-jackson-chengdu-cancel"
+  },
+  "4bbee9441ea4": {
+   "at": "2026-12-12T20:05:48Z",
+   "result": "skip:not-kpop"
+  },
+  "bc3d8a1dbb22": {
+   "at": "2026-12-12T20:05:48Z",
    "result": "skip:not-kpop"
   }
  }

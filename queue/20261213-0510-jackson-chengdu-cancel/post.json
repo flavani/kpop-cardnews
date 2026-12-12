@@ -1,0 +1,58 @@
+{
+  "id": "20261213-0510-jackson-chengdu-cancel",
+  "created_at": "2026-12-12T20:05:48Z",
+  "news_key": "jackson-wang-magicman2-chengdu-concert-cancel-health-dec12",
+  "group": "GOT7",
+  "category": "CONCERT",
+  "headline": "Jackson Wang cancels Chengdu show on health grounds",
+  "highlight": "Jackson Wang",
+  "sub": "Doctors kept him in hospital for observation after rehearsal",
+  "photo": "https://images.assettype.com/tribune/2025-08-17/w2rt1ni4/MNLMM2KVEndcardv2.jpg?w=1200&auto=format&q=70&rect=174%2C0%2C5024%2C2826&h=675&fit=crop",
+  "photo_alternates": [
+    "https://www.allkpop.com/upload/2025/12/content/051030/1764948630-img-2431.jpeg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: iMe",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "MAGICMAN 2 World Tour, Chengdu"
+      ],
+      [
+        "Date",
+        "Dec 12 (cancelled)"
+      ],
+      [
+        "Reason",
+        "Sudden health issues"
+      ],
+      [
+        "Tickets",
+        "Full refund, 7-15 business days"
+      ],
+      [
+        "Extra",
+        "Organizer to cover flights, hotels"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from TEAM WANG records",
+  "caption": "GOT7's Jackson Wang has called off his Dec 12 MAGICMAN 2 World Tour show in Chengdu, China, just before it was due to start.\n\nHis label TEAM WANG records said he fell ill suddenly after finishing rehearsal and a VIP photo session, and stayed in hospital for observation on his doctor's advice. Ticket holders get a full automatic refund within 7-15 business days, and organizer iMe says it will also cover fans' flight and hotel costs. The team apologized to fans who traveled to the show.\n\n📌 Source: Official statement from TEAM WANG records, via Chinese and Thai media\n#JacksonWang #GOT7 #갓세븐 #MAGICMAN2 #TEAMWANG #kpop #kpopnews",
+  "sources": [
+    "https://www.singtaousa.com/2026/12/12/entertainment/jackson-wang-chengdu-show-canceled/",
+    "https://thaitabloid.com/archives/336426",
+    "https://www.koreaboo.com/news/popular-idol-hospitalized-after-suddenly-canceling-concert-minutes-before/"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "High Alone",
+    "artist": "Jackson Wang"
+  },
+  "candidate_ids": [
+    "6b41289d65b8"
+  ],
+  "status": "draft"
+}

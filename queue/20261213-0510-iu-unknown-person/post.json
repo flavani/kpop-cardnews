@@ -1,0 +1,55 @@
+{
+  "id": "20261213-0510-iu-unknown-person",
+  "created_at": "2026-12-12T20:05:48Z",
+  "news_key": "iu-unknown-person-comeback-date-jan4-2027-announce",
+  "group": "IU",
+  "category": "COMEBACK",
+  "headline": "IU sets Jan 4 comeback with 'Unknown Person'",
+  "highlight": "IU",
+  "sub": "Teaser drops days after she wiped her 33M-follower Instagram",
+  "photo": "https://img.mydaily.co.kr/photos/2026/12/12/2026121221572800894_l.png",
+  "photo_alternates": [
+    "https://cdn.jnilbo.com/news/photo/202612/90000092262_630402_413.png",
+    "https://cdn.topstarnews.net/news/photo/202611/16283150_2096058_3549.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: EDAM Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Jan 4, 2027, 6 PM KST"
+      ],
+      [
+        "Title",
+        "'Unknown Person'"
+      ],
+      [
+        "Teaser",
+        "Studio clip on IU's official SNS"
+      ],
+      [
+        "Next",
+        "2027 world tour from Jan 16"
+      ]
+    ]
+  },
+  "source": "Source: IU's official SNS (EDAM Entertainment), via Korean media",
+  "caption": "IU is coming back on Jan 4 with 'Unknown Person.'\n\nAfter clearing every post from her 33M-follower Instagram and leaving only the words 'Unknown Person' in her bio, IU revealed the answer on Dec 12: a short studio clip on her agency-run official account reading \"Unknown Person / 2027.01.04 6PM (KST).\" She has said she's preparing a new full-length album for 2027, and her world tour kicks off in Bangkok on Jan 16.\n\n📌 Source: IU's official SNS (EDAM Entertainment), via Korean media (My Daily)\n#IU #아이유 #UnknownPerson #IUcomeback #dlwlrma #kpop #kpopnews #kpopcomeback",
+  "sources": [
+    "https://www.mydaily.co.kr/page/view/2026121221511569465",
+    "https://www.soompi.com/article/1896548wpp/watch-iu-previews-new-music-with-live-broadcast-announces-unknown-person-comeback-date",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000092262"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "From This Star",
+    "artist": "IU"
+  },
+  "candidate_ids": [
+    "5eef2b0ba66e"
+  ],
+  "status": "draft"
+}
