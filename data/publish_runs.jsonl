@@ -485,3 +485,4 @@
 {"at": "2026-12-12T14:14:36Z", "run": "48966798499", "attempt": 4, "posted": 4, "outcome": "posted", "msg": "published 20261212-2006-yabbi-my-dog-mv: https://www.instagram.com/reel/Dg2fi48ue25/"}
 {"at": "2026-12-12T15:07:17Z", "run": "48989212206", "attempt": 1, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 53 min ago, need 55 min"}
 {"at": "2026-12-12T15:13:43Z", "run": "48989212206", "attempt": 2, "posted": 1, "outcome": "posted", "msg": "published 20261213-0004-jea-concert-cancel: https://www.instagram.com/reel/Dg2mTpIqC2F/"}
+{"at": "2026-12-12T16:13:46Z", "run": "48989212206", "attempt": 3, "posted": 1, "outcome": "empty", "msg": "connected as @kpop.quokka; no approved post waiting"}
