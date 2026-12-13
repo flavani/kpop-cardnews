@@ -1,0 +1,22 @@
+{
+  "id": "20261213-1004-rose-apt-28b",
+  "created_at": "2026-12-13T01:04:44Z",
+  "news_key": "rose-bruno-mars-apt-mv-2-8-billion-views",
+  "group": "ROSÉ",
+  "category": "CHART",
+  "headline": "ROSÉ's 'APT.' MV tops 2.8 billion YouTube views",
+  "highlight": "ROSÉ",
+  "sub": "The Bruno Mars duet hits the mark just over two years after release",
+  "photo": "https://i.ytimg.com/vi/ekr2nIex040/maxresdefault.jpg",
+  "photo_alternates": ["https://i.ytimg.com/vi/ekr2nIex040/hqdefault.jpg"],
+  "focus": "50% 35%",
+  "credit": "Photo: ROSÉ official YouTube",
+  "source": "Source: YouTube view data, via Soompi",
+  "caption": "ROSÉ and Bruno Mars' 'APT.' music video has now passed 2.8 billion views on YouTube.\n\nReleased on Oct 18, 2024, the MV crossed the milestone just over two years later and is still pulling in well over a million views a day. It remains one of the most-watched K-pop music videos ever.\n\n📌 Source: YouTube view data, via Soompi\n#ROSÉ #로제 #BLACKPINK #BrunoMars #APT #kpopnews #kpop",
+  "sources": ["https://kworb.net/youtube/video/ekr2nIex040.html", "https://en.wikipedia.org/wiki/APT._(song)", "https://www.soompi.com/article/1896629wpp/roses-apt-becomes-fastest-mv-by-female-artist-ever-to-hit-2-8-billion-views"],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {"title": "APT.", "artist": "ROSÉ & Bruno Mars"},
+  "candidate_ids": ["a12310581625"],
+  "status": "draft"
+}
