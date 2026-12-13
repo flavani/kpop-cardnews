@@ -8,16 +8,49 @@
   "highlight": "Stray Kids",
   "sub": "17 straight weeks on the chart, now their 2nd-longest run",
   "photo": "https://img.tenasia.co.kr/photo/202605/BF.44351101.1.jpg",
-  "photo_alternates": ["https://i.ytimg.com/vi/b3GYcA7j5mg/maxresdefault.jpg"],
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/b3GYcA7j5mg/maxresdefault.jpg"
+  ],
   "focus": "50% 40%",
   "credit": "Photo: JYP Entertainment",
-  "info": {"title": "This week's charts", "rows": [["Billboard 200", "No. 50 (up 40)"], ["Weeks", "17 in a row"], ["World Albums", "No. 3"], ["Album Sales", "No. 7"]]},
+  "info": {
+    "title": "This week's charts",
+    "rows": [
+      [
+        "Billboard 200",
+        "No. 50 (up 40)"
+      ],
+      [
+        "Weeks",
+        "17 in a row"
+      ],
+      [
+        "World Albums",
+        "No. 3"
+      ],
+      [
+        "Album Sales",
+        "No. 7"
+      ]
+    ]
+  },
   "source": "Source: Billboard charts, via Soompi and Korean media",
   "caption": "Stray Kids' 10th mini album 'THIS & THAT' is climbing again, jumping 40 spots to No. 50 on the Billboard 200 for the week ending Dec 12! 📈\n\nThe album, which debuted at No. 1 in August, has now charted for 17 consecutive weeks, passing '★★★★★ (5-STAR)' to become their second-longest-charting album after 'KARMA'. It also held at No. 3 on World Albums and rose to No. 7 on Top Album Sales.\n\n📌 Source: Billboard, via Soompi and Korean media\n#StrayKids #스트레이키즈 #THISandTHAT #Billboard200 #STAY #kpop #kpopnews",
-  "sources": ["https://www.soompi.com/article/1896701wpp/stray-kids-this-that-re-enters-top-50-of-billboard-200-becomes-their-2nd-longest-charting-album", "https://m.news.nate.com/view/20261213n02642"],
+  "sources": [
+    "https://www.soompi.com/article/1896701wpp/stray-kids-this-that-re-enters-top-50-of-billboard-200-becomes-their-2nd-longest-charting-album",
+    "https://m.news.nate.com/view/20261213n02642"
+  ],
   "sensitivity": "normal",
   "hook": 8,
-  "song": {"title": "THIS & THAT", "artist": "Stray Kids"},
-  "candidate_ids": ["431464d45dff"],
-  "status": "draft"
+  "song": {
+    "title": "THIS & THAT",
+    "artist": "Stray Kids"
+  },
+  "candidate_ids": [
+    "431464d45dff"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
