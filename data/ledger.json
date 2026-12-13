@@ -1,90 +1,6 @@
 {
- "last_run": "2026-12-13T01:04:44Z",
+ "last_run": "2026-12-13T06:35:00Z",
  "processed": {
-  "30d0045e8bc3": {
-   "at": "2026-12-06T01:05:07Z",
-   "result": "20261206-1005-illit-musiccore-5th-win"
-  },
-  "89c03d0abaaa": {
-   "at": "2026-12-06T01:05:07Z",
-   "result": "skip:excluded"
-  },
-  "111b01a51597": {
-   "at": "2026-12-06T01:05:07Z",
-   "result": "skip:excluded"
-  },
-  "b1dc0a18b897": {
-   "at": "2026-12-06T01:05:07Z",
-   "result": "skip:excluded"
-  },
-  "298405748e09": {
-   "at": "2026-12-06T01:05:07Z",
-   "result": "skip:excluded"
-  },
-  "bcc692eca7d4": {
-   "at": "2026-12-06T01:05:07Z",
-   "result": "skip:not-kpop"
-  },
-  "52512e52c479": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "20261206-1510-cortis-tiktok-top-artist-2026"
-  },
-  "a4ea0e153ddd": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "20261206-1510-katseye-variety-group-of-year"
-  },
-  "b2106eb4d1e0": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "20261206-1510-tiffany-seoul-concert-canceled"
-  },
-  "e42fdd690a97": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "20261206-1510-rescene-wonhee-cu-lunchbox-1m"
-  },
-  "f60eff455aa9": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "17f11b202363": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "53a10b791836": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "9f86aa4cd8c5": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ea23dcae6866": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "eeb6e605c50e": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0dfdc717ce79": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0338e669e529": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2413f99396a5": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7cb1bab32446": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "060f5ef87288": {
-   "at": "2026-12-06T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
   "f8312ea30dc6": {
    "at": "2026-12-06T11:05:00Z",
    "result": "20261206-2005-justb-japan-concert-canceled"
@@ -2428,6 +2344,42 @@
   "17577864cc6f": {
    "at": "2026-12-13T01:04:44Z",
    "result": "skip:excluded"
+  },
+  "b57fe9f7afa9": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "20261213-1535-illit-musiccore-8th-win"
+  },
+  "561b2ea8881a": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "20261213-1535-illit-break-even-bb200-5wks"
+  },
+  "dc34b6a2e04c": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "20261213-1535-enhypen-sin-bliss-bb200-reentry"
+  },
+  "76401f6a72bb": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "20261213-1535-girlgroup-brand-rep-dec"
+  },
+  "9418a76192af": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "skip:not-kpop"
+  },
+  "c3a03ebebbd4": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "skip:excluded"
+  },
+  "b432bdf7910d": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1cabfcc8597c": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "skip:not-kpop"
+  },
+  "30e4a3416917": {
+   "at": "2026-12-13T06:35:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }

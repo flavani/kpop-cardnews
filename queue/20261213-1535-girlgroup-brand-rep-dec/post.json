@@ -1,0 +1,57 @@
+{
+  "id": "20261213-1535-girlgroup-brand-rep-dec",
+  "created_at": "2026-12-13T06:35:00Z",
+  "news_key": "girl-group-brand-reputation-dec-2026-rescene-ive-blackpink",
+  "group": "RESCENE",
+  "category": "NEWS",
+  "headline": "RESCENE top December girl group brand rankings",
+  "highlight": "RESCENE",
+  "sub": "Ahead of IVE and BLACKPINK in big data rankings",
+  "photo": "https://images.khan.co.kr/article/2026/10/28/news-p.v1.20261028.a83adbd582a94de9aab8f08be444abb0_P1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/10/28/news-p.v1.20261028.80eda8f015e746be97eea66f20da26a3_P1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: The Muse Entertainment",
+  "info": {
+    "title": "Top 5",
+    "rows": [
+      [
+        "1st",
+        "RESCENE"
+      ],
+      [
+        "2nd",
+        "IVE"
+      ],
+      [
+        "3rd",
+        "BLACKPINK"
+      ],
+      [
+        "4th",
+        "ILLIT"
+      ],
+      [
+        "5th",
+        "aespa"
+      ]
+    ]
+  },
+  "source": "Source: Korean Business Research Institute",
+  "caption": "RESCENE take the No. 1 spot in December's girl group brand reputation rankings.\n\nThe Korean Business Research Institute ranks groups using big data on consumer participation, media coverage, interaction and community activity, collected Nov 13 to Dec 13. RESCENE led with an index of 8,854,510, followed by IVE, BLACKPINK, ILLIT and aespa. Red Velvet, TWICE, Hearts2Hearts, KiiiKiii and tripleS round out the top 10.\n\n📌 Source: Korean Business Research Institute via Korean media\n#RESCENE #리센느 #IVE #BLACKPINK #ILLIT #aespa #brandreputation #kpop #kpopnews",
+  "sources": [
+    "https://www.slist.kr/news/articleView.html?idxno=789368",
+    "https://www.gpkorea.com/news/articleView.html?idxno=149582"
+  ],
+  "hook": 4,
+  "song": {
+    "title": "With",
+    "artist": "RESCENE"
+  },
+  "candidate_ids": [
+    "76401f6a72bb"
+  ],
+  "sensitivity": "normal",
+  "status": "draft"
+}
