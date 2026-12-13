@@ -49,8 +49,19 @@
     "561b2ea8881a"
   ],
   "sensitivity": "normal",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1532889486896230",
+    "title": "Busy",
+    "display_artist": "Kiri T"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18107686793551198",
+  "permalink": "https://www.instagram.com/reel/Dg4bUzooVzP/",
+  "published_at": "2026-12-13T08:16:15Z"
 }
