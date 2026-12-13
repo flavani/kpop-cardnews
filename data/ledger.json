@@ -1,42 +1,6 @@
 {
- "last_run": "2026-12-13T15:05:00Z",
+ "last_run": "2026-12-13T20:05:00Z",
  "processed": {
-  "65156ca8bf98": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "20261207-0005-aaa-2026-day2-daesang"
-  },
-  "a856c63bab09": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "20261207-0005-aaa-2026-day2-daesang"
-  },
-  "8fbd138bed22": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "20261207-0005-straykids-this-that-bb200-reentry"
-  },
-  "81f6a9863d50": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "skip:duplicate"
-  },
-  "c5a5b743fa70": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "skip:excluded"
-  },
-  "56c848080e94": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "skip:excluded"
-  },
-  "8f475026d5b0": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "skip:not-kpop"
-  },
-  "c1cfe5017e81": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "skip:not-kpop"
-  },
-  "d9969119f913": {
-   "at": "2026-12-06T15:05:31Z",
-   "result": "skip:not-kpop"
-  },
   "99f9051da51f": {
    "at": "2026-12-06T20:05:40Z",
    "result": "20261207-0505-illit-inkigayo-6th-win"
@@ -2328,6 +2292,50 @@
   "645de70ed98b": {
    "at": "2026-12-13T15:05:00Z",
    "result": "skip:excluded"
+  },
+  "2e8cabc9dd57": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "20261214-0505-kimsungkyu-lv5-asia-tour"
+  },
+  "00c31241bf7c": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "5db413521d0a": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a388e149fa35": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4066a0ed1c47": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e2c6e11fc3f9": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "f7af2cac16d9": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "3d35d7860550": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "ab2a349dd7b4": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "98c1bde85082": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "af09a5946ebb": {
+   "at": "2026-12-13T20:05:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }

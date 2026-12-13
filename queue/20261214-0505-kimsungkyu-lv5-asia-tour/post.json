@@ -1,0 +1,64 @@
+{
+  "id": "20261214-0505-kimsungkyu-lv5-asia-tour",
+  "created_at": "2026-12-13T20:05:00Z",
+  "news_key": "kimsungkyu-lv5-legacy-of-vows-15th-anniversary-asia-tour-cities-announced",
+  "group": "Kim Sungkyu",
+  "category": "TOUR",
+  "headline": "INFINITE's Kim Sungkyu takes 'LV5' tour to 8 cities",
+  "highlight": "Kim Sungkyu",
+  "sub": "15th-anniversary solo tour opens in Seoul on Jan 29",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16292941_2108200_5051.jpg",
+  "photo_alternates": [
+    "https://cdn.newscj.com/news/photo/202612/3454607_3584204_4911.jpg",
+    "https://cdn.topstarnews.net/news/photo/202612/16292941_2108201_5057.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Billions",
+  "info": {
+    "title": "Tour dates",
+    "rows": [
+      [
+        "Seoul",
+        "Jan 29–31 · Olympic Hall"
+      ],
+      [
+        "Feb",
+        "Kuala Lumpur 13 · Tokyo 20 · Hong Kong 27–28"
+      ],
+      [
+        "Mar",
+        "Kaohsiung 6 · Osaka 21–22"
+      ],
+      [
+        "Apr",
+        "Taipei 10–11 · Macau 17"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Celebrates 15 years since his solo debut",
+      "13 shows across 8 cities in Asia",
+      "Follows 'LV4 : LEAP TO VECTOR' earlier in 2026",
+      "'Legacy of Vows' nods to promises kept in music"
+    ]
+  },
+  "source": "Source: Billions via Korean media, official tour announcement",
+  "caption": "INFINITE's Kim Sungkyu is taking his 15th-anniversary concert 'LV5 : LEGACY OF VOWS' on the road across Asia.\n\nThe tour opens with three nights at Seoul's Olympic Hall on Jan 29–31, then heads to Kuala Lumpur, Tokyo, Hong Kong, Kaohsiung, Osaka, Taipei and Macau through Apr 17. The concert marks 15 years since his solo debut, and the subtitle reflects the promises he has kept through his music.\n\n📌 Source: Billions, via Korean media; tour dates from the official announcement\n#KimSungkyu #김성규 #INFINITE #LV5 #LegacyOfVows #kpoptour #kpop #kpopnews",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16292941",
+    "https://www.newscj.com/news/articleView.html?idxno=3454607",
+    "https://www.soompi.com/article/1896821wpp/infinites-kim-sungkyu-announces-dates-and-cities-for-lv5-legacy-of-vows-tour"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "When I think about you",
+    "artist": "Kim Sung Kyu"
+  },
+  "candidate_ids": [
+    "2e8cabc9dd57"
+  ],
+  "status": "draft"
+}
