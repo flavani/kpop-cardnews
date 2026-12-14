@@ -59,6 +59,6 @@
   "rendered": 4,
   "photo_used": true,
   "approved": true,
-  "attempts": 1,
-  "last_error": "{\"message\": \"An unknown error has occurred.\", \"code\": 1, \"type\": \"OAuthException\", \"fbtrace_id\": \"AVQ7jT_VOQ75-n4lJ3noRUL\"}"
+  "attempts": 2,
+  "last_error": "video upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
 }
