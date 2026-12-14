@@ -1,0 +1,31 @@
+{
+  "id": "20261214-1015-hanchaemin-nightday-teaser",
+  "created_at": "2026-12-14T01:15:00Z",
+  "news_key": "hanchaemin-nightday-teaser-release-dec16",
+  "group": "HanChaeMin",
+  "category": "TEASER",
+  "headline": "HanChaeMin teases new song 'Nightday', out Dec 16",
+  "highlight": "HanChaeMin",
+  "sub": "Teaser drops on 1theK ahead of the release",
+  "photo": "https://i.ytimg.com/vi/KMaVoVrHubw/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/KMaVoVrHubw/sddefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: 1theK",
+  "source": "Source: 1theK official YouTube",
+  "caption": "HanChaeMin has dropped a teaser for her new song 'Nightday'!\n\nThe teaser was released on 1theK's official YouTube channel, with the song set to arrive on Dec 16. Watch the teaser on 1theK and stay tuned for the full release.\n\n📌 Source: 1theK official YouTube\n#HanChaeMin #한채민 #Nightday #kpopteaser #newmusic #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=KMaVoVrHubw"
+  ],
+  "sensitivity": "normal",
+  "hook": 2,
+  "song": {
+    "title": "Nightday",
+    "artist": "HanChaeMin"
+  },
+  "candidate_ids": [
+    "dfad67406fd8"
+  ],
+  "status": "draft"
+}

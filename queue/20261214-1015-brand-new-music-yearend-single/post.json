@@ -1,0 +1,53 @@
+{
+  "id": "20261214-1015-brand-new-music-yearend-single",
+  "created_at": "2026-12-14T01:15:00Z",
+  "news_key": "brand-new-music-brandnew-year-2026-label-single-dec14",
+  "group": "Brand New Music",
+  "category": "RELEASE",
+  "headline": "Brand New Music drops 15th annual year-end label single",
+  "highlight": "Brand New Music",
+  "sub": "AB6IX's Jeon Woong, Lee Eun-sang, Bumkey, Hanhae and Eluphant",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16300147_2116228_434.jpg",
+  "photo_alternates": [
+    "https://cphoto.asiae.co.kr/listimglink/1/2026121409242044591_1797207859.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Brand New Music",
+  "info": {
+    "title": "Release details",
+    "rows": [
+      [
+        "Release",
+        "Dec 14, 6 PM KST"
+      ],
+      [
+        "Album",
+        "'BRANDNEW YEAR 2026'"
+      ],
+      [
+        "Title",
+        "'작년 이맘때' (This Time Last Year)"
+      ],
+      [
+        "Genre",
+        "R&B / hip-hop"
+      ]
+    ]
+  },
+  "source": "Source: Brand New Music, via Korean media",
+  "caption": "Brand New Music is back with its annual year-end label single, now in its 15th year!\n\n'BRANDNEW YEAR 2026 : A BRANDNEW YESTERDAY' drops Dec 14 at 6 PM KST, led by the R&B/hip-hop track '작년 이맘때' (roughly 'This Time Last Year'). Bumkey, AB6IX's Jeon Woong and Lee Eun-sang take the vocals, while Hanhae and Eluphant handle the rap, looking back on how much has changed in a year.\n\n📌 Source: Brand New Music, via Korean media (Asia Economy, Topstar News)\n#BrandNewMusic #브랜뉴뮤직 #JeonWoong #LeeEunsang #AB6IX #Bumkey #kpop #kpopnews",
+  "sources": [
+    "https://view.asiae.co.kr/article/2026121409264317504",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16300147"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "작년 이맘때",
+    "artist": "Brand New Music"
+  },
+  "candidate_ids": [
+    "c3b4a18559c9"
+  ],
+  "status": "draft"
+}
