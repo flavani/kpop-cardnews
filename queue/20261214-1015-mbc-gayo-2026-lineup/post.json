@@ -58,5 +58,7 @@
   "status": "approved",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "attempts": 1,
+  "last_error": "{\"message\": \"An unknown error has occurred.\", \"code\": 1, \"type\": \"OAuthException\", \"fbtrace_id\": \"AVQ7jT_VOQ75-n4lJ3noRUL\"}"
 }

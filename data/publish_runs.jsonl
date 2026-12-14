@@ -506,3 +506,4 @@
 {"at": "2026-12-14T01:08:19Z", "run": "49189362506", "attempt": 1, "posted": 1, "outcome": "posted", "msg": "published 20261214-1015-brand-new-music-yearend-single: https://www.instagram.com/reel/Dg6PJoeuI2n/"}
 {"at": "2026-12-14T02:09:30Z", "run": "49189362506", "attempt": 2, "posted": 2, "outcome": "posted", "msg": "published 20261214-1015-bts-japan-national-stadium-7: https://www.instagram.com/reel/Dg6WLUDzCqX/"}
 {"at": "2026-12-14T03:10:40Z", "run": "49189362506", "attempt": 3, "posted": 3, "outcome": "posted", "msg": "published 20261214-1015-hanchaemin-nightday-teaser: https://www.instagram.com/reel/Dg6dKTvgiUp/"}
+{"at": "2026-12-14T04:13:41Z", "run": "49189362506", "attempt": 4, "posted": 3, "outcome": "error", "msg": "[error] publish 20261214-1015-mbc-gayo-2026-lineup failed (attempt 1): {\"message\": \"An unknown error has occurred.\", \"code\": 1, \"type\": \"OAuthException\", \"fbtrace_id\": \"AVQ7jT_VOQ75-n4lJ3noRUL\"}"}
