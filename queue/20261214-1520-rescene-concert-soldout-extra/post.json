@@ -1,0 +1,58 @@
+{
+  "id": "20261214-1520-rescene-concert-soldout-extra",
+  "created_at": "2026-12-14T06:06:33Z",
+  "news_key": "rescene-notes-blooming-seoul-concert-sold-out-5min-daejeon-gwangju-busan-added",
+  "group": "RESCENE",
+  "category": "CONCERT",
+  "headline": "RESCENE sell out first solo concert in 5 minutes",
+  "highlight": "RESCENE",
+  "sub": "Extra shows added in Daejeon, Gwangju and Busan",
+  "photo": "https://images.khan.co.kr/article/2026/12/14/news-p.v1.20261214.d0af4997c7874a5281380c4a10e80e28_P1.jpg",
+  "photo_alternates": [
+    "https://wimg.heraldcorp.com/news/cms/2026/11/11/news-p.v1.20261111.d207af6e14224c33a557167ae21cff62_P1.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Coupang Play",
+  "info": {
+    "title": "Concert details",
+    "rows": [
+      [
+        "Title",
+        "'NOTES : BLOOMING'"
+      ],
+      [
+        "Seoul",
+        "Feb 19-21, 2027"
+      ],
+      [
+        "Venue",
+        "Olympic Hall, Seoul"
+      ],
+      [
+        "Added",
+        "Daejeon, Gwangju, Busan"
+      ],
+      [
+        "Dates",
+        "To be announced"
+      ]
+    ]
+  },
+  "source": "Source: The Muse Entertainment & Coupang Play, via Korean media",
+  "caption": "RESCENE's first solo concert sold out in just five minutes, and more cities are on the way.\n\nAll three Seoul shows of '2027 RESCENE CONCERT IN SEOUL NOTES : BLOOMING' (Feb 19-21 at Olympic Hall) sold out within five minutes of general sales opening on Dec 11. The Muse Entertainment and Coupang Play announced on Dec 14 that the concert will also travel to Daejeon, Gwangju and Busan, with dates to be revealed later.\n\n📌 Source: The Muse Entertainment & Coupang Play, via Korean media\n#RESCENE #리센느 #NOTESBLOOMING #soldout #kpopconcert #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612140920003/",
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025115",
+    "https://www.starnewskorea.com/star/2026/12/14/2026121409132151390"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "With",
+    "artist": "RESCENE"
+  },
+  "candidate_ids": [
+    "394ee8226a75"
+  ],
+  "status": "draft"
+}

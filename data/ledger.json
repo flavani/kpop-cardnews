@@ -1,94 +1,6 @@
 {
- "last_run": "2026-12-14T01:15:00Z",
+ "last_run": "2026-12-14T06:06:33Z",
  "processed": {
-  "f11db16fba8f": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "20261207-1505-mbc-gayo-mc-minho-karina-dohoon"
-  },
-  "ebe5e71216c8": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "20261207-1505-yeri-flowers-are-bait"
-  },
-  "cdb440c0b6a5": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "20261207-1505-girls-planet-universal-league-apply"
-  },
-  "eef38226edae": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "20261207-1505-lacuna-anemoia"
-  },
-  "273357ca771e": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "ac13d155f5e1": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "6546105fcbe8": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7e5ef8325d43": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:excluded"
-  },
-  "70a4eebc487f": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5f702508dbee": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "00dd2a9b6748": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7e47ac5e58e2": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "98a5bcb0e852": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "95313c7b82a3": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "919aed9807c6": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1c4ae13c798f": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "fcec0b088654": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a1ebd0c7e07c": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0c757b3bff26": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4c59f7e93a6a": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "50cc75601b1b": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8c4417ef33de": {
-   "at": "2026-12-07T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
   "8229cb60ac2a": {
    "at": "2026-12-07T11:12:00Z",
    "result": "20261207-2012-kickflip-legal-action"
@@ -2288,6 +2200,90 @@
   "d3fc66e90b25": {
    "at": "2026-12-14T01:15:00Z",
    "result": "skip:duplicate"
+  },
+  "6d2cdfa0d7db": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "20261214-1520-cortis-variety-breakout"
+  },
+  "66cecb50bda9": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "20261214-1520-wayv-shanghai-3rd-year"
+  },
+  "394ee8226a75": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "20261214-1520-rescene-concert-soldout-extra"
+  },
+  "eb3d4f0b9b41": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "20261214-1520-voidtag-predebut-single"
+  },
+  "55c9cc965760": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "9d2b96f243c4": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "3b171cd82f7d": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "e10af86f0117": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "3e3b80c29351": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "1c0213f2402c": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "90845f0e107e": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "a4ea4c6b845f": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "e5a5a641aab4": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "fda8a39dc009": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "a286c8feaa28": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "1e727e65dc0d": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "ebf0905d8aa0": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "f2d2843f86a6": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "c7c912e0193a": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "aa7225fcbe2c": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
+  },
+  "42bf7447409b": {
+   "at": "2026-12-14T06:06:33Z",
+   "result": "skip:not-kpop"
   }
  }
 }

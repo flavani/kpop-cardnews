@@ -1,0 +1,68 @@
+{
+  "id": "20261214-1520-wayv-shanghai-3rd-year",
+  "created_at": "2026-12-14T06:06:33Z",
+  "news_key": "wayv-born-this-way-tour-shanghai-mercedes-benz-arena-dec12-3rd-year",
+  "group": "WayV",
+  "category": "CONCERT",
+  "headline": "WayV play Shanghai's Mercedes-Benz Arena for 3rd straight year",
+  "highlight": "WayV",
+  "sub": "'BORN THIS Way' tour now heads to Japan and their first US run",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16300307_2116441_1222.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16300307_2116442_1228.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46737173.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "Tour dates",
+    "rows": [
+      [
+        "Shanghai",
+        "Dec 12, Mercedes-Benz Arena"
+      ],
+      [
+        "Wuxi",
+        "Dec 19"
+      ],
+      [
+        "Yokohama",
+        "Jan 30-31, 2027"
+      ],
+      [
+        "US",
+        "Feb 4 LA, Feb 6 San Jose"
+      ],
+      [
+        "US",
+        "Feb 9 Grand Prairie, Feb 11 NY"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Their 3rd tour, 'BORN THIS Way'",
+      "Same arena in 2024, 2025 and 2026",
+      "Seoul plus 7 Chinese cities so far",
+      "Feb 2027 marks their first Americas tour"
+    ]
+  },
+  "source": "Source: SM Entertainment, via Korean media",
+  "caption": "WayV have headlined Shanghai's Mercedes-Benz Arena for the third year in a row.\n\nThe group played the venue on Dec 12 as part of their third tour, 'BORN THIS Way', which has now visited Seoul and seven cities in China. Next up: Wuxi on Dec 19, Yokohama on Jan 30-31, then their first-ever US tour in February, with stops in Los Angeles, San Jose, Grand Prairie and New York.\n\n📌 Source: SM Entertainment, via Korean media (TenAsia, Slist, Top Star News)\n#WayV #威神V #웨이션브이 #BORNTHISWay #NCT #kpopconcert #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026121475964",
+    "https://www.slist.kr/news/articleView.html?idxno=789604",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16300307"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Vision Wings",
+    "artist": "WayV"
+  },
+  "candidate_ids": [
+    "66cecb50bda9"
+  ],
+  "status": "draft"
+}
