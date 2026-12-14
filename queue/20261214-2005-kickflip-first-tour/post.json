@@ -1,0 +1,70 @@
+{
+  "id": "20261214-2005-kickflip-first-tour",
+  "created_at": "2026-12-14T11:05:40Z",
+  "news_key": "kickflip-1st-tour-kick-off-the-wall-2027-seoul-kbs-arena-6-cities-announce",
+  "group": "KickFlip",
+  "category": "TOUR",
+  "headline": "KickFlip announce first tour 'KICK OFF THE WALL'",
+  "highlight": "KickFlip",
+  "sub": "8 shows in 6 cities, opening in Seoul on Jan 29",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16300586_2116798_714.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16300586_2116799_720.jpg",
+    "https://images.khan.co.kr/article/2026/12/14/news-p.v1.20261214.cdd780fc27ac4f398746bd6bc4fe81b6_P1.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "Tour dates",
+    "rows": [
+      [
+        "Seoul",
+        "Jan 29-31, KBS Arena"
+      ],
+      [
+        "Hong Kong",
+        "Mar 13"
+      ],
+      [
+        "Taipei",
+        "Apr 3"
+      ],
+      [
+        "Jakarta",
+        "Apr 17"
+      ],
+      [
+        "Bangkok",
+        "May 15 / Singapore Jun 12"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Their first-ever tour since debuting in 2025",
+      "3 nights at Seoul's KBS Arena to open",
+      "Southeast Asia stops run through June",
+      "More details to come on official SNS"
+    ]
+  },
+  "source": "Source: JYP Entertainment, via Korean media",
+  "caption": "KickFlip are heading out on their first-ever tour, 'KICK OFF THE WALL.'\n\nThe JYP boy group revealed the tour poster on Dec 14. They open with three nights at KBS Arena in Seoul on Jan 29-31, then visit Hong Kong (Mar 13), Taipei (Apr 3), Jakarta (Apr 17), Bangkok (May 15) and Singapore (Jun 12) for 8 shows in 6 cities. More details will be shared on the group's official SNS.\n\n📌 Source: JYP Entertainment, via Korean media (Sports Kyunghyang, JoyNews24, Top Star News)\n#KickFlip #킥플립 #KICKOFFTHEWALL #JYP #kpoptour #kpopconcert #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612141609003/",
+    "https://www.joynews24.com/view/2037118",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16300586",
+    "https://www.slist.kr/news/articleView.html?idxno=789716"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Kick Off The Wall (Feat. iann dior)",
+    "artist": "KickFlip"
+  },
+  "candidate_ids": [
+    "546368fc4b50",
+    "c3b702bc061d"
+  ],
+  "status": "draft"
+}

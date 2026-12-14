@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T06:06:33Z",
+ "last_run": "2026-12-14T11:05:40Z",
  "processed": {
   "8229cb60ac2a": {
    "at": "2026-12-07T11:12:00Z",
@@ -2284,6 +2284,142 @@
   "42bf7447409b": {
    "at": "2026-12-14T06:06:33Z",
    "result": "skip:not-kpop"
+  },
+  "546368fc4b50": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "20261214-2005-kickflip-first-tour"
+  },
+  "c3b702bc061d": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "20261214-2005-kickflip-first-tour"
+  },
+  "b9f1f6283e3d": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "20261214-2005-jimin-set-me-free-500m"
+  },
+  "f4dd9aa4aee7": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "8ef354a75ba4": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "060bff0191b5": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "5636e2a65cfa": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "53df767cb90e": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "71386e46fb49": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "760fddc312a2": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "b44184eed90c": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "35951cc2189e": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "36616617c22f": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "022f00dc6fa0": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "e27a64d6538d": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "a9c5603f1e35": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "df1b6a21fd2f": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "cfee3d4b5c49": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "8cc2b30787c4": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:not-kpop"
+  },
+  "93d7dcb81c8d": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "418c9f56332f": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "08c604ea75b1": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "54bce7aedf56": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "ed093818f0c9": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:duplicate"
+  },
+  "bc69cffb3521": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "a52ec8af9294": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "0446cc728b3f": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "6605cbac1928": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "46e7d23609df": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "f5aa5f4c5aa3": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "8b0d1f05b9fe": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "2ee159cd8b9d": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "f75420a12287": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
+  },
+  "ac6e1ecf5ec3": {
+   "at": "2026-12-14T11:05:40Z",
+   "result": "skip:excluded"
   }
  }
 }
