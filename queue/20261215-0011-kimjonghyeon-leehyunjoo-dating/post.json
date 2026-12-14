@@ -1,0 +1,35 @@
+{
+  "id": "20261215-0011-kimjonghyeon-leehyunjoo-dating",
+  "created_at": "2026-12-14T15:11:00Z",
+  "news_key": "kim-jonghyeon-lee-hyunjoo-dating-confirmed-evermore-statement-dec14",
+  "group": "Kim Jonghyeon",
+  "category": "OFFICIAL",
+  "headline": "Kim Jonghyeon's agency confirms he's dating Lee Hyun Joo",
+  "highlight": "Kim Jonghyeon",
+  "sub": "Agency says other claims beyond the relationship are untrue",
+  "photo": "https://images.khan.co.kr/article/2026/12/06/news-p.v1.20261206.bdfad3050e5f400594527dc360d621a9_P1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/14/news-p.v1.20261214.7932e36f24b24bba8d9885cee770f9f8_P1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Evermore Entertainment",
+  "source": "Source: Official statement from Evermore Entertainment",
+  "caption": "Former NU'EST member Kim Jonghyeon is in a relationship with former APRIL member and actress Lee Hyun Joo, his agency confirmed.\n\nIn a statement on Dec 14, Evermore Entertainment said Kim is \"in a good relationship\" with her, but added that other claims raised beyond the relationship \"differ from the facts.\" The agency asked the public to refrain from spreading unverified speculation and said it will consider legal action if false rumors and malicious posts continue.\n\n📌 Source: Evermore Entertainment official statement (via Korean media)\n#KimJonghyeon #JR #NUEST #LeeHyunJoo #뉴이스트 #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612142051003/",
+    "https://www.starnewskorea.com/star/2026/12/14/2026121420053787461",
+    "https://www.news1.kr/entertain/celebrity-topic/6386608"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "Happiness Score",
+    "artist": "Kim Jonghyeon"
+  },
+  "candidate_ids": [
+    "edd412b8669f",
+    "e1b44289559b",
+    "efee0e8e517b"
+  ],
+  "status": "draft"
+}

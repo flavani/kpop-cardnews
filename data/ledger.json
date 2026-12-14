@@ -1,254 +1,6 @@
 {
- "last_run": "2026-12-14T11:05:40Z",
+ "last_run": "2026-12-14T15:11:00Z",
  "processed": {
-  "8229cb60ac2a": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "20261207-2012-kickflip-legal-action"
-  },
-  "9a312cb240c3": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "20261207-2012-cye-kenshin-visa-break"
-  },
-  "ee95e45f0755": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "20261207-2012-loco-swiun-saenggak-ep"
-  },
-  "024f129d123f": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:no-photo"
-  },
-  "9ee9956dbd70": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:no-photo"
-  },
-  "49fd47556af6": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:no-photo"
-  },
-  "feff487783fc": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:duplicate"
-  },
-  "a458f6217c14": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "1c07b4d62db4": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "d8ac0d048fa9": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "cf760ec82266": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "40a78646888a": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "23248298db6f": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "4501836d5a04": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "24df483d16d2": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "55da216625a3": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "ccb4e5979ccc": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "6ef78066e1bb": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "ad412089e237": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "142c5e981a9a": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "2d1ba1948a50": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "171e215f3502": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "4f3ec62648df": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "d9104df1fdd3": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "1d2fcba82a78": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "1de0a58aa09e": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "952ad4114690": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "9b51c4ff9b26": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "32698124430b": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "1f29bb110036": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "3927d4f750f4": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "2d212d601012": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "e71034ed3e78": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "7b9366a2b9dd": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:excluded"
-  },
-  "ace302c35c9e": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1ae429a051ac": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d7a2d7852170": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "675c9184f13c": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "66384c0afcb9": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "9e517771d728": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e55a580f1d38": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c5ec13adae92": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "47dcbb5961e9": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "20eb6c6ffe48": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2bcaedc685fc": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "fb8f57e200b0": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e000a2ab5420": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6a00b67d10a8": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "74091e99cc8b": {
-   "at": "2026-12-07T11:12:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b5bed86d3fa3": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "20261208-0005-a2o-lite-neon-12th-win"
-  },
-  "391a2605a69c": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8299aeb6e318": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "729f6663c4de": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ce55410cabab": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7b9fdc79ff06": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a40ec402a5e8": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8ca10ed024e8": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3824d9e0e438": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "e3a2208bb795": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "810a71618633": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "49bbe092beb6": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "70a36fb0b7ed": {
-   "at": "2026-12-07T15:05:00Z",
-   "result": "skip:excluded"
-  },
   "6ca6dc12b960": {
    "at": "2026-12-07T20:03:51Z",
    "result": "skip:not-kpop"
@@ -2420,6 +2172,114 @@
   "ac6e1ecf5ec3": {
    "at": "2026-12-14T11:05:40Z",
    "result": "skip:excluded"
+  },
+  "edd412b8669f": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
+  },
+  "e1b44289559b": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
+  },
+  "efee0e8e517b": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
+  },
+  "b291f5c7d1d3": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-lightsum-showkpop-first-win"
+  },
+  "007abada9c19": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-lightsum-showkpop-first-win"
+  },
+  "35b67cb5e3c1": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-jyp-edm-day-2026"
+  },
+  "58e3ab7241d3": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "20261215-0011-leejuck-sydney-concert"
+  },
+  "782bd7efef55": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "3a81b2030732": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "d8d0a9158c42": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "430c5be5feb9": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "572beeebba0d": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "efe3afb550fd": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "5074e3f482e5": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "52b52ea1421a": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "6bc1938b2059": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "a8b985146f99": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "96af7570e621": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "a91178397c2d": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "1afb4cdb1355": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "d8a212b2790d": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "c9568be17b0e": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "0671e8463de4": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "d0c0c5da7b15": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "2af92481400e": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:excluded"
+  },
+  "2b59820c147b": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:not-kpop"
+  },
+  "22f18cb0d973": {
+   "at": "2026-12-14T15:11:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }

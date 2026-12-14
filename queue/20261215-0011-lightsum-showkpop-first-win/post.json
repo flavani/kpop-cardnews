@@ -1,0 +1,35 @@
+{
+  "id": "20261215-0011-lightsum-showkpop-first-win",
+  "created_at": "2026-12-14T15:11:00Z",
+  "news_key": "lightsum-show-kpop-the-gift-first-music-show-win-dec14",
+  "group": "LIGHTSUM",
+  "category": "MUSIC SHOW",
+  "headline": "LIGHTSUM take first-ever music show win on 'SHOW K-POP'",
+  "highlight": "LIGHTSUM",
+  "sub": "Fan-voted 'the GIFT' award comes five years after their 2021 debut",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46694439.1.jpg",
+  "photo_alternates": [
+    "https://img.tenasia.co.kr/photo/202612/BF.46609295.1.jpg",
+    "https://img.tenasia.co.kr/photo/202612/01.46701104.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: CUBE Entertainment",
+  "source": "Source: Arirang TV 'SHOW K-POP'",
+  "caption": "LIGHTSUM finally have their first music show trophy!\n\nOn the Dec 14 special episode of Arirang TV's 'SHOW K-POP', the group won 'the GIFT', a special award decided entirely by fan pre-voting and live voting. It's their first music show win since debuting in June 2021. The group performed 'Merry Kiss (KR ver.)' on the show.\n\n📌 Source: Arirang TV 'SHOW K-POP' (via Korean media)\n#LIGHTSUM #라잇썸 #MerryKiss #SHOWKPOP #firstwin #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1897202wpp/watch-lightsum-takes-1st-ever-music-show-win-on-show-k-pop-performances-by-ahof-tunexx-and-more",
+    "https://www.koreaboo.com/news/fourth-gen-first-win-after-5-years-emotional/",
+    "https://www.tenasia.co.kr/article/2026121023754"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Merry Kiss (KR ver.)",
+    "artist": "LIGHTSUM"
+  },
+  "candidate_ids": [
+    "b291f5c7d1d3",
+    "007abada9c19"
+  ],
+  "status": "draft"
+}

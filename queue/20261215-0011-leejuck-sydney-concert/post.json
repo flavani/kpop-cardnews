@@ -1,0 +1,50 @@
+{
+  "id": "20261215-0011-leejuck-sydney-concert",
+  "created_at": "2026-12-14T15:11:00Z",
+  "news_key": "lee-juck-sydney-live-concert-city-recital-hall-mar27-2027",
+  "group": "Lee Juck",
+  "category": "CONCERT",
+  "headline": "Lee Juck sets first solo concert in Sydney for March",
+  "highlight": "Lee Juck",
+  "sub": "First Sydney solo show some 30 years after his 1995 debut",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46738868.1.jpg",
+  "photo_alternates": [
+    "https://i3n.news1.kr/system/photos/2026/12/14/8261477/high.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Music Farm",
+  "info": {
+    "title": "Concert details",
+    "rows": [
+      [
+        "Title",
+        "Lee Juck Sydney Live Concert"
+      ],
+      [
+        "Date",
+        "Mar 27, 2027 (local time)"
+      ],
+      [
+        "Venue",
+        "City Recital Hall, Sydney"
+      ],
+      [
+        "Agency",
+        "Music Farm"
+      ]
+    ]
+  },
+  "source": "Source: Music Farm announcement (via Korean media)",
+  "caption": "Singer-songwriter Lee Juck is heading to Australia for his first-ever solo concert in Sydney.\n\nHis agency Music Farm announced on Dec 14 that 'Lee Juck Sydney Live Concert' will take place on March 27, 2027 (local time) at City Recital Hall in central Sydney. It comes some 30 years after he debuted with Panic in 1995, following his concert in Los Angeles this September.\n\n📌 Source: Music Farm announcement (via Korean media)\n#LeeJuck #이적 #Sydney #CityRecitalHall #koreanmusic #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026121482314",
+    "https://www.news1.kr/entertain/music/6385350"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": null,
+  "candidate_ids": [
+    "58e3ab7241d3"
+  ],
+  "status": "draft"
+}
