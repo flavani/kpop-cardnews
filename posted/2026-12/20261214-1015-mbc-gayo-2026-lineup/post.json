@@ -55,10 +55,21 @@
   "candidate_ids": [
     "03fcfbd553d8"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
   "approved": true,
   "attempts": 2,
-  "last_error": "video upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  "last_error": "video upload failed 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "622819303274042",
+    "title": "Good Time",
+    "display_artist": "Alex Blue"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18097525274703570",
+  "permalink": "https://www.instagram.com/reel/Dg64_RoKa2G/",
+  "published_at": "2026-12-14T07:13:50Z"
 }
