@@ -1,0 +1,54 @@
+{
+  "id": "20261215-2005-lisa-lloud-legal-action",
+  "news_key": "lisa-lloud-legal-action-malicious-posts-family-dec15",
+  "group": "LISA",
+  "category": "OFFICIAL",
+  "headline": "LISA's agency vows legal action over malicious posts",
+  "highlight": "LISA",
+  "sub": "LLOUD says attacks also target her family",
+  "photo": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200/21/2026/12/2026120414270238262_1.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=640/21/2026/12/2026120414270238262_1.jpg",
+    "https://i.ytimg.com/vi/DJ4v8fUcTvA/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Sony Music Entertainment Korea",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Agency",
+        "LLOUD"
+      ],
+      [
+        "Issue",
+        "Insults, sexual remarks, false claims"
+      ],
+      [
+        "Targets",
+        "LISA and her family"
+      ],
+      [
+        "Action",
+        "Legal steps already underway"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from LLOUD",
+  "caption": "BLACKPINK's LISA's agency LLOUD says it will take legal action against people making and spreading malicious posts about her and her family.\n\nIn a statement on Dec 15, LLOUD said personal attacks, sexually insulting remarks and false claims targeting LISA and her family keep circulating. The agency said it has already acted through its legal representatives and will hold those responsible accountable \"to the fullest extent permitted by law.\" It also asked that the posts stop immediately.\n\n📌 Source: Official statement from LLOUD, via Korean media (Ilgan Sports)\n#LISA #리사 #BLACKPINK #LLOUD #kpop #kpopnews",
+  "sources": [
+    "https://isplus.com/article/view/isp202612150143",
+    "https://www.soompi.com/article/1897541wpp/blackpinks-lisas-agency-warns-of-legal-action-over-malicious-posts-targeting-her-and-family"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 9,
+  "song": {
+    "title": "Christmas Came Early",
+    "artist": "LISA"
+  },
+  "candidate_ids": [
+    "0596e43697a4"
+  ],
+  "created_at": "2026-12-15T11:05:00Z",
+  "status": "draft"
+}
