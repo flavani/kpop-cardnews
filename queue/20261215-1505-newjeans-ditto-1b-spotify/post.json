@@ -1,0 +1,53 @@
+{
+  "id": "20261215-1505-newjeans-ditto-1b-spotify",
+  "created_at": "2026-12-15T06:05:00Z",
+  "news_key": "newjeans-ditto-spotify-1-billion-streams-dec13",
+  "group": "NewJeans",
+  "category": "CHART",
+  "headline": "NewJeans' 'Ditto' tops 1 billion streams on Spotify",
+  "highlight": "NewJeans",
+  "sub": "Their second song to join Spotify's Billions Club after 'OMG'",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46748163.1.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026121509031564708_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: ADOR",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Streams",
+        "1,000,368,217 (as of Dec 13)"
+      ],
+      [
+        "Song",
+        "'Ditto', released Dec 19, 2022"
+      ],
+      [
+        "Club",
+        "2nd Billions Club entry"
+      ],
+      [
+        "Total",
+        "8.4B+ Spotify streams"
+      ]
+    ]
+  },
+  "source": "Source: ADOR via Korean media",
+  "caption": "NewJeans' 'Ditto' has passed 1 billion streams on Spotify! 🎧\n\nAccording to Spotify, the winter favorite reached 1,000,368,217 streams as of Dec 13, making it NewJeans' second song in the Billions Club after 'OMG'. Released on Dec 19, 2022, 'Ditto' was also the group's first Billboard Hot 100 entry and Melon's No. 1 song of 2023. NewJeans' combined Spotify streams now top 8.4 billion.\n\n📌 Source: ADOR via Korean media (Star News, TenAsia)\n#NewJeans #뉴진스 #Ditto #Spotify #BillionsClub #Bunnies #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/music/2026/12/15/2026121509031564708",
+    "https://www.tenasia.co.kr/article/2026121502764"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "Ditto",
+    "artist": "NewJeans"
+  },
+  "candidate_ids": [
+    "97c0769e62f6"
+  ],
+  "status": "draft"
+}

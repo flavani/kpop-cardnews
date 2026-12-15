@@ -1,26 +1,6 @@
 {
- "last_run": "2026-12-15T01:05:12Z",
+ "last_run": "2026-12-15T06:05:00Z",
  "processed": {
-  "bb0ed4d89538": {
-   "at": "2026-12-08T01:15:46Z",
-   "result": "20261208-1015-txt-un-unicef80-speech"
-  },
-  "16bea46b02e0": {
-   "at": "2026-12-08T01:05:15Z",
-   "result": "20261208-1005-jyp-park-donation-1billion"
-  },
-  "acfe3709b7e1": {
-   "at": "2026-12-08T01:05:15Z",
-   "result": "20261208-1005-lee-mujin-pastel"
-  },
-  "6795a63798a6": {
-   "at": "2026-12-08T01:05:15Z",
-   "result": "skip:not-kpop"
-  },
-  "df6f9b8566b6": {
-   "at": "2026-12-08T01:05:15Z",
-   "result": "skip:not-kpop"
-  },
   "b3540c83f720": {
    "at": "2026-12-08T06:06:21Z",
    "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
@@ -2308,6 +2288,74 @@
   "b08335908ca0": {
    "at": "2026-12-15T01:05:12Z",
    "result": "20261215-1005-leejunho-lightstick"
+  },
+  "97c0769e62f6": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "20261215-1505-newjeans-ditto-1b-spotify"
+  },
+  "e5b32a9c0540": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "20261215-1506-atrp-new-girl-group-jan"
+  },
+  "4b23a9e0587c": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "a982196cebdd": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "ca80d17c6b8e": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "cc9d06264126": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bdb090179dbf": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0cf794aae974": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "296c2102d8eb": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "3dcaff72f434": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5ae69c8cfce2": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "7aea9638fb03": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "585c056ecfc0": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "91042bf1f98f": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "90d654845314": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e7cca03d6882": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:excluded"
+  },
+  "cfd456452246": {
+   "at": "2026-12-15T06:05:00Z",
+   "result": "skip:excluded"
   }
  }
 }
