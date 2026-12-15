@@ -1,86 +1,6 @@
 {
- "last_run": "2026-12-15T06:05:00Z",
+ "last_run": "2026-12-15T11:05:00Z",
  "processed": {
-  "b3540c83f720": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
-  },
-  "50422c64aa3c": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
-  },
-  "9f40d6fd0430": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
-  },
-  "8a78b4031b64": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-newjeans-haerin-hyein-2027-album"
-  },
-  "5ceb60a2786c": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-babymonster-drip-1b-spotify"
-  },
-  "702d28315264": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-exo-first-snow-melon-winter-listeners"
-  },
-  "b13dfd26fbf1": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "20261208-1510-d-awards-2027-moves-to-incheon"
-  },
-  "35a060584cb4": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "0006933c3c52": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "ae8a2a267d20": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "3d20fa87ce21": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "7196a5b8bd41": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "6f3e3671090f": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "7231327714ec": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "5dfb06a0c3aa": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "4d055c8fafda": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "75d468b1ead8": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "285b2d9e2df2": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:not-kpop"
-  },
-  "8bf9b7da137f": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:excluded"
-  },
-  "38581ca95731": {
-   "at": "2026-12-08T06:06:21Z",
-   "result": "skip:excluded"
-  },
   "54367999a46e": {
    "at": "2026-12-08T11:05:42Z",
    "result": "20261208-2005-mark-lee-leemujin-service"
@@ -2356,6 +2276,134 @@
   "cfd456452246": {
    "at": "2026-12-15T06:05:00Z",
    "result": "skip:excluded"
+  },
+  "bfb8dcf6bfae": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "e7b453493a7b": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "7774c5561654": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "f6f9278fa818": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "54a1e137ed50": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "d1dd0bf0b881": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "090c07c5dbd5": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "c118eb9f6530": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "148ca23b5867": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "25d827f33b31": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "a75e0c6e6d75": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "6b314835c73a": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "395bcc5b27dc": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "2068b7d9c03f": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "2dcc6b4eaf55": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "332faf2494bc": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "7eb2f97cc93c": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "978d5febd75a": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "fe5bccdb778f": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "7a5577a655e9": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "94d8f497d65a": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a0ef77a95787": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a00cca70a9eb": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "18d1aac93d89": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "3ce48e4dfc32": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0a93c85d5355": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "7783f98aca44": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1aec9b8ae45b": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0596e43697a4": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "20261215-2005-lisa-lloud-legal-action"
+  },
+  "3ec2774fccfa": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "20261215-2005-hrs-get-it-beauty-2027"
+  },
+  "ffa240872e45": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "20261215-2005-ryujin-teen-cop-stills"
+  },
+  "1ea225a8731c": {
+   "at": "2026-12-15T11:05:00Z",
+   "result": "20261215-2005-solji-aiya"
   }
  }
 }
