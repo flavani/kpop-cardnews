@@ -1,46 +1,6 @@
 {
- "last_run": "2026-12-15T15:05:43Z",
+ "last_run": "2026-12-15T20:10:00Z",
  "processed": {
-  "136edc6912a7": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "20261209-0505-triples-aura-dream-drip"
-  },
-  "013a822f9009": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "20261209-0506-bigbang-wl2p-100m"
-  },
-  "6b88cd26727e": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d854302abec8": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "442117531904": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7da1563835c0": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bb8825ac3cd9": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bcb8b89bae5c": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "1323d08a1db9": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4c7f22aeb749": {
-   "at": "2026-12-08T20:05:00Z",
-   "result": "skip:excluded"
-  },
   "8867df5d25ae": {
    "at": "2026-12-09T01:05:00Z",
    "result": "20261209-1005-bts-boxscore-yearend-record"
@@ -2208,6 +2168,74 @@
   "53d0d33b27a6": {
    "at": "2026-12-15T15:05:43Z",
    "result": "skip:not-kpop"
+  },
+  "3200fcce8550": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "20261216-0505-enhypen-hot100-debut"
+  },
+  "688d1122ec57": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "20261216-0505-scoups-card-boardgame-show"
+  },
+  "4a1bb43d6766": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "20261216-0505-slowly-beautiful-farewell-mv"
+  },
+  "a1e278ce43c1": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "0ea0ea482c18": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4fa5abb5405d": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f274451e78b5": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5bd1e360d620": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "93cf82d9bdba": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "3025141706b5": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "7a4187e10fa1": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "2183b331a139": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "c2eaf5747173": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "f0b16139397d": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "9c3b9bed5c28": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "80bad2653914": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
+  },
+  "f12dbdb8c312": {
+   "at": "2026-12-15T20:10:00Z",
+   "result": "skip:excluded"
   }
  }
 }
