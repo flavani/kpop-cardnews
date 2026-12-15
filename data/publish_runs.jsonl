@@ -536,3 +536,4 @@
 {"at": "2026-12-15T02:08:28Z", "run": "49435072386", "attempt": 2, "posted": 1, "outcome": "empty", "msg": "connected as @kpop.quokka; no approved post waiting"}
 {"at": "2026-12-15T06:06:42Z", "run": "49476305955", "attempt": 1, "posted": 0, "outcome": "empty", "msg": "connected as @kpop.quokka; no approved post waiting"}
 {"at": "2026-12-15T06:09:10Z", "run": "49476305955", "attempt": 2, "posted": 1, "outcome": "posted", "msg": "published 20261215-1505-newjeans-ditto-1b-spotify: https://www.instagram.com/reel/Dg9WX_WJfcg/"}
+{"at": "2026-12-15T07:11:05Z", "run": "49476305955", "attempt": 3, "posted": 2, "outcome": "posted", "msg": "published 20261215-1506-atrp-new-girl-group-jan: https://www.instagram.com/reel/Dg9ddvgBLve/"}
