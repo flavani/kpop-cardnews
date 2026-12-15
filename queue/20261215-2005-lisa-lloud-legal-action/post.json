@@ -50,5 +50,8 @@
     "0596e43697a4"
   ],
   "created_at": "2026-12-15T11:05:00Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
