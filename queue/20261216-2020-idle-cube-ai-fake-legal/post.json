@@ -1,0 +1,52 @@
+{
+  "id": "20261216-2020-idle-cube-ai-fake-legal",
+  "created_at": "2026-12-16T11:20:00Z",
+  "news_key": "i-dle-cube-legal-action-ai-generated-fake-images-dec16-2026",
+  "group": "i-dle",
+  "category": "OFFICIAL",
+  "headline": "i-dle's agency vows legal action over AI-made fake images",
+  "highlight": "i-dle",
+  "sub": "CUBE calls for the content to be taken down immediately",
+  "photo": "https://i.ytimg.com/vi/FFjDEkZg-54/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/bUMLC9lCgHo/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: CUBE Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Agency",
+        "CUBE Entertainment"
+      ],
+      [
+        "Issue",
+        "AI images passed off as real"
+      ],
+      [
+        "Action",
+        "Civil and criminal legal steps"
+      ],
+      [
+        "Ask",
+        "Stop sharing, delete posts"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from CUBE Entertainment",
+  "caption": "i-dle's agency CUBE Entertainment says it will take legal action against people making and spreading AI-generated fake content of the members.\n\nIn a statement on Dec 16, CUBE said it found AI-made images presented as if they were real photos of i-dle, and that the content damages the members' reputation and personality rights. The agency said it is collecting evidence with legal counsel to pursue civil and criminal action, and asked that the content be stopped and deleted immediately.\n\n📌 Source: Official statement from CUBE Entertainment\n#idle #아이들 #CUBEEntertainment #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1897930wpp/i-dles-agency-warns-of-legal-action-against-ai-generated-fake-content-of-members"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "Gimme Dat Love",
+    "artist": "i-dle"
+  },
+  "candidate_ids": [
+    "93c566b95c27"
+  ],
+  "status": "draft"
+}

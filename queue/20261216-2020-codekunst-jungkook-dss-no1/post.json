@@ -1,0 +1,58 @@
+{
+  "id": "20261216-2020-codekunst-jungkook-dss-no1",
+  "created_at": "2026-12-16T11:20:00Z",
+  "news_key": "code-kunst-love-is-blind-jungkook-billboard-digital-song-sales-no1-dec19-chart",
+  "group": "CODE KUNST",
+  "category": "CHART",
+  "headline": "CODE KUNST, Jung Kook's 'Love is Blind' hits No. 1 on Billboard",
+  "highlight": "CODE KUNST",
+  "sub": "No. 1 on Digital Song Sales, No. 3 on Bubbling Under Hot 100",
+  "photo": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200/21/2026/12/2026121611374690326_1.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=640/21/2026/12/2026121611374690326_1.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46763030.1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Duover Entertainment, HYBE",
+  "info": {
+    "title": "Chart run",
+    "rows": [
+      [
+        "Sales",
+        "No. 1, Digital Song Sales"
+      ],
+      [
+        "Global",
+        "No. 34 Global 200, No. 18 Excl. US"
+      ],
+      [
+        "iTunes",
+        "No. 1 in 93 countries/regions"
+      ],
+      [
+        "UK",
+        "No. 5, Singles Downloads"
+      ],
+      [
+        "Chart",
+        "Billboard, dated Dec 19"
+      ]
+    ]
+  },
+  "source": "Source: Billboard, via Korean media (Star News, TenAsia)",
+  "caption": "CODE KUNST's 'Love is Blind (Feat. Jung Kook of BTS)' is No. 1 on Billboard's Digital Song Sales chart.\n\nThe title track of CODE KUNST's 6th full album 'Prankstar' topped the sales chart dated Dec 19 and landed at No. 3 on the Bubbling Under Hot 100. It also charted at No. 34 on the Billboard Global 200 and No. 18 on the Global Excl. US, hit No. 1 on iTunes in 93 countries and regions, and reached No. 5 on the UK Official Singles Downloads chart.\n\n📌 Source: Billboard, via Korean media (Star News, TenAsia)\n#CODEKUNST #JungKook #BTS #정국 #LoveIsBlind #Prankstar #Billboard #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/music/2026/12/16/2026121611374690326",
+    "https://www.tenasia.co.kr/article/2026121634414"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "Love is Blind (Feat. Jung Kook of BTS)",
+    "artist": "CODE KUNST"
+  },
+  "candidate_ids": [
+    "7aea43f0e842"
+  ],
+  "status": "draft"
+}
