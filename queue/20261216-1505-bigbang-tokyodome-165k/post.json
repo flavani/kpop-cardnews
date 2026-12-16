@@ -17,10 +17,22 @@
   "info": {
     "title": "At a glance",
     "rows": [
-      ["Tour", "XX : COSMOS (20th anniversary)"],
-      ["Dates", "Dec 13–15, Tokyo Dome"],
-      ["Crowd", "About 165,000 over 3 nights"],
-      ["Next", "Dec 26–27, PayPay Dome Fukuoka"]
+      [
+        "Tour",
+        "XX : COSMOS (20th anniversary)"
+      ],
+      [
+        "Dates",
+        "Dec 13–15, Tokyo Dome"
+      ],
+      [
+        "Crowd",
+        "About 165,000 over 3 nights"
+      ],
+      [
+        "Next",
+        "Dec 26–27, PayPay Dome Fukuoka"
+      ]
     ]
   },
   "points": {
@@ -40,7 +52,15 @@
   ],
   "sensitivity": "normal",
   "hook": 8,
-  "song": {"title": "GiiiRIP", "artist": "BIGBANG"},
-  "candidate_ids": ["d7978b721e1e"],
-  "status": "draft"
+  "song": {
+    "title": "GiiiRIP",
+    "artist": "BIGBANG"
+  },
+  "candidate_ids": [
+    "d7978b721e1e"
+  ],
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
