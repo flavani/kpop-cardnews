@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-15T20:10:00Z",
+ "last_run": "2026-12-16T01:05:00Z",
  "processed": {
   "8867df5d25ae": {
    "at": "2026-12-09T01:05:00Z",
@@ -2236,6 +2236,62 @@
   "f12dbdb8c312": {
    "at": "2026-12-15T20:10:00Z",
    "result": "skip:excluded"
+  },
+  "0f52a9e30c25": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "20261216-1005-katseye-animal-pop-airplay-top3"
+  },
+  "0d6f8c3217e4": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "20261216-1005-jeonsomi-seodaemun-ambassador"
+  },
+  "5b329fb7c1cd": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "20261216-1005-mcthemax-ripples-piece1"
+  },
+  "b48b7c05413d": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "20261216-1005-nflying-kimjaehyun-impostor-warning"
+  },
+  "44b1c3fb84a7": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "4e466c58e5da": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:excluded"
+  },
+  "fca99bbad854": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6a565c260056": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "21222d5f53d9": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "437c160b1537": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "1f7774a111ee": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e00b53a69546": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "76d42a5ba417": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e649336b96ac": {
+   "at": "2026-12-16T01:05:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }

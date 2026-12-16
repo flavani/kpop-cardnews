@@ -1,0 +1,54 @@
+{
+  "id": "20261216-1005-nflying-kimjaehyun-impostor-warning",
+  "created_at": "2026-12-16T01:05:00Z",
+  "news_key": "nflying-kim-jaehyun-impersonation-fnc-legal-warning-dec15-2026",
+  "group": "N.Flying",
+  "category": "OFFICIAL",
+  "headline": "N.Flying's agency warns of Kim Jae Hyun impostor",
+  "highlight": "N.Flying",
+  "sub": "FNC vows \"all possible legal action\" and asks fans to stay alert",
+  "photo": "https://img.tf.co.kr/article/home/2026/10/08/202669111791425521.jpg",
+  "photo_alternates": [
+    "https://img.tf.co.kr/article/home/2026/10/08/20266511791425670.jpg",
+    "https://img.tf.co.kr/article/home/2026/10/08/202672901791425629.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: FNC Entertainment",
+  "info": {
+    "title": "FNC's statement",
+    "rows": [
+      [
+        "Date",
+        "Dec 15, 2026"
+      ],
+      [
+        "Issue",
+        "Someone posing as Kim Jae Hyun"
+      ],
+      [
+        "Response",
+        "All possible legal action"
+      ],
+      [
+        "Ask",
+        "Report cases with evidence"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from FNC Entertainment",
+  "caption": "N.Flying's agency is warning fans about someone impersonating drummer Kim Jae Hyun 🚨\n\nIn a Dec 15 statement, FNC Entertainment said it has again confirmed cases of a person pretending to be Kim Jae Hyun and that it will not tolerate anyone using its artists' names to harm others. The agency plans to take all possible legal measures and asked anyone who encounters or is affected by such impersonation to send details and evidence. Fans are urged to be careful of fake accounts.\n\n📌 Source: Official statement from FNC Entertainment\n#NFlying #엔플라잉 #KimJaeHyun #FNC #kpop #kpopnews",
+  "sources": [
+    "https://www.joynews24.com/view/2037796",
+    "https://www.soompi.com/article/1897609wpp/n-flyings-agency-warns-against-impostors-impersonating-kim-jae-hyun"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 4,
+  "song": {
+    "title": "Still",
+    "artist": "N.Flying"
+  },
+  "candidate_ids": [
+    "b48b7c05413d"
+  ],
+  "status": "draft"
+}
