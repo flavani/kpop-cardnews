@@ -54,8 +54,19 @@
   "candidate_ids": [
     "7aea43f0e842"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1822447905659759",
+    "title": "Prankstar (feat. DPR IAN)",
+    "display_artist": "코드 쿤스트 (CODE KUNST), DPR IAN"
+  },
+  "music_reason": "artist's song",
+  "media_id": "18160250905521227",
+  "permalink": "https://www.instagram.com/reel/DhAdmIigSkV/",
+  "published_at": "2026-12-16T11:09:57Z"
 }
