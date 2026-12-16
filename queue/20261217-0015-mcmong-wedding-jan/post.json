@@ -1,0 +1,55 @@
+{
+  "id": "20261217-0015-mcmong-wedding-jan",
+  "created_at": "2026-12-16T15:06:07Z",
+  "news_key": "mc-mong-marriage-announce-jan-2027-private-wedding-non-celebrity-dec16",
+  "group": "MC Mong",
+  "category": "NEWS",
+  "headline": "MC Mong to marry non-celebrity girlfriend in January",
+  "highlight": "MC Mong",
+  "sub": "He shared the news himself on Instagram with wedding photos",
+  "photo": "https://static.inews24.com/v1/ec1421c83e8532.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026121619272278402_1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: MC Mong Instagram",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "When",
+        "January 2027"
+      ],
+      [
+        "Where",
+        "A hotel in Seoul"
+      ],
+      [
+        "Guests",
+        "Family and close friends"
+      ],
+      [
+        "Partner",
+        "Non-celebrity"
+      ]
+    ]
+  },
+  "source": "Source: MC Mong's Instagram, via Korean media",
+  "caption": "MC Mong is getting married in January.\n\nOn Dec 16 he wrote on Instagram, \"Mong is getting married,\" calling his fiancée the person who comforted him most through a hard time. The private ceremony will be held at a hotel in Seoul with family and close friends.\n\n📌 Source: MC Mong's Instagram, via Korean media (Joy News 24, Star News)\n#MCMong #MC몽 #wedding #khiphop #kpop #kpopnews",
+  "sources": [
+    "https://www.joynews24.com/view/2038279",
+    "https://www.starnewskorea.com/star/2026/12/16/2026121619272278402"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "Circus",
+    "artist": "MC Mong"
+  },
+  "candidate_ids": [
+    "8e866d0e25a3",
+    "1aa2aa6f065c",
+    "ad44ee07c058"
+  ],
+  "status": "draft"
+}

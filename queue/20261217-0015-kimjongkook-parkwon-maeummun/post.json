@@ -1,0 +1,53 @@
+{
+  "id": "20261217-0015-kimjongkook-parkwon-maeummun",
+  "created_at": "2026-12-16T15:06:07Z",
+  "news_key": "kim-jong-kook-park-won-maeummun-kjk-original-series-2-dec16",
+  "group": "Kim Jong Kook",
+  "category": "RELEASE",
+  "headline": "Kim Jong Kook releases 'Maeummun' with Park Won",
+  "highlight": "Kim Jong Kook",
+  "sub": "Second song in his KJK Original Series after Roy Kim",
+  "photo": "https://images.khan.co.kr/article/2026/12/16/news-p.v1.20261216.dbe67642b058401482ee0c4fa6a77549_P1.jpg",
+  "photo_alternates": [
+    "https://cdn.slist.kr/news/photo/202612/790288_1205521_4057.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Galaxy Corporation",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 16, 12 PM KST"
+      ],
+      [
+        "Title",
+        "'Maeummun'"
+      ],
+      [
+        "With",
+        "Singer-songwriter Park Won"
+      ],
+      [
+        "Series",
+        "KJK Original Series, Vol. 2"
+      ]
+    ]
+  },
+  "source": "Source: Galaxy Corporation, via Korean media",
+  "caption": "Kim Jong Kook has released 'Maeummun,' made together with singer-songwriter Park Won.\n\nIt's the second release in the KJK Original Series, where Kim reinterprets other artists' musical colors in his voice, following August's track with Roy Kim. Park says the title is \"a word that doesn't exist in the world.\"\n\n📌 Source: Galaxy Corporation, via Korean media (Sports Kyunghyang)\n#KimJongKook #김종국 #ParkWon #Maeummun #newrelease #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612161820003/",
+    "https://www.slist.kr/news/articleView.html?idxno=790288"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Maeummun",
+    "artist": "Kim Jong Kook"
+  },
+  "candidate_ids": [
+    "8752666506af"
+  ],
+  "status": "draft"
+}
