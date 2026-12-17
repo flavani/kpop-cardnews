@@ -3,54 +3,49 @@
     "ok": true,
     "items": 120,
     "new": 36,
-    "checked": "2026-12-17T01:21:54Z"
+    "checked": "2026-12-17T06:03:29Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
-    "new": 1,
-    "checked": "2026-12-17T01:21:55Z"
+    "new": 8,
+    "checked": "2026-12-17T06:03:30Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 0,
-    "checked": "2026-12-17T01:21:55Z"
+    "new": 2,
+    "checked": "2026-12-17T06:03:30Z"
   },
   "HYBE LABELS": {
-    "ok": true,
-    "items": 15,
-    "new": 15,
-    "checked": "2026-12-17T01:21:55Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
+    "checked": "2026-12-17T06:03:30Z"
   },
   "SMTOWN": {
-    "ok": true,
-    "items": 15,
-    "new": 15,
-    "checked": "2026-12-17T01:21:56Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCEf_Bc-KVd7onSeifS3py9g",
+    "checked": "2026-12-17T06:03:30Z"
   },
   "JYP Entertainment": {
-    "ok": true,
-    "items": 15,
-    "new": 9,
-    "checked": "2026-12-17T01:21:56Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
+    "checked": "2026-12-17T06:03:30Z"
   },
   "1theK": {
-    "ok": true,
-    "items": 15,
-    "new": 11,
-    "checked": "2026-12-17T01:21:56Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCweOkPb1wVVH0Q0Tlj4a5Pw",
+    "checked": "2026-12-17T06:03:30Z"
   },
   "Mnet K-POP": {
     "ok": true,
     "items": 15,
     "new": 0,
-    "checked": "2026-12-17T01:21:56Z"
+    "checked": "2026-12-17T06:03:31Z"
   },
   "KBS Kpop": {
-    "ok": true,
-    "items": 15,
-    "new": 0,
-    "checked": "2026-12-17T01:21:56Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeLPm9yH_a_QH8n6445G-Ow",
+    "checked": "2026-12-17T06:03:31Z"
   }
 }
