@@ -1,0 +1,23 @@
+{
+  "id": "20261218-0505-coii-bluff",
+  "created_at": "2026-12-17T20:04:55Z",
+  "news_key": "coii-new-single-bluff-deep-rnb-dec17",
+  "group": "COII",
+  "category": "RELEASE",
+  "headline": "COII drops new single 'Bluff', a turn to deep R&B",
+  "highlight": "COII",
+  "sub": "Heavy bass and synths replace her acoustic, minimal sound",
+  "photo": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025608_2054890_6113.jpg",
+  "photo_alternates": ["https://cdn.topstarnews.net/news/photo/202612/16302787_2119414_1334.jpg"],
+  "focus": "50% 35%",
+  "credit": "Photo: Broken Hearts Social Club",
+  "info": {"title": "At a glance", "rows": [["Release", "Dec 17, 6 PM KST"], ["Single", "'Bluff'"], ["Genre", "Deep R&B"], ["Label", "Broken Hearts Social Club"]]},
+  "source": "Source: Broken Hearts Social Club via Korean media",
+  "caption": "Rookie singer COII is back with a new single, 'Bluff', out now.\n\nReleased Dec 17 at 6 PM KST, 'Bluff' is a deep R&B track built on a heavy, low bass line and distinctive synths, with a twist in the chorus. Her label says it moves past the acoustic, minimal style of her earlier songs. COII debuted in February with 'typing', which landed on the cover of Spotify's K-R&B Now playlist, and followed up with '1979 Blue' in October.\n\n📌 Source: Broken Hearts Social Club, via Korean media (SPOTV News, Top Star News)\n#COII #코이 #Bluff #KRnB #newmusic #kpop #kpopnews",
+  "sources": ["https://www.spotvnews.co.kr/news/articleView.html?idxno=1025608", "https://www.topstarnews.net/news/articleView.html?idxno=16302787", "http://www.hansbiz.co.kr/news/articleView.html?idxno=895293"],
+  "sensitivity": "normal",
+  "hook": 3,
+  "song": {"title": "Bluff", "artist": "COII"},
+  "candidate_ids": ["0c26e42a3c85"],
+  "status": "draft"
+}
