@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T11:06:23Z",
+ "last_run": "2026-12-17T15:05:48Z",
  "processed": {
   "3c4912203cff": {
    "at": "2026-12-10T15:06:00Z",
@@ -2180,6 +2180,42 @@
   "f3b4d56983d2": {
    "at": "2026-12-17T11:06:23Z",
    "result": "skip:duplicate"
+  },
+  "6ee1ca5ad245": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "20261218-0005-kimsungkyu-break-the-silence"
+  },
+  "4bb504f84cab": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "20261218-0005-mark-lee-seasons-1999-band"
+  },
+  "2ef167d06e39": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "20261218-0005-kpop-idol-encyclopedia"
+  },
+  "5b304be0819c": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "skip:excluded"
+  },
+  "5ad58d0bcd8f": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "skip:excluded"
+  },
+  "91dc8f306161": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "skip:not-kpop"
+  },
+  "8e4fb50f30f7": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "skip:not-kpop"
+  },
+  "29754487ba2a": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "skip:not-kpop"
+  },
+  "1a1f562564ef": {
+   "at": "2026-12-17T15:05:48Z",
+   "result": "skip:not-kpop"
   }
  }
 }
