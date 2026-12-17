@@ -1,0 +1,58 @@
+{
+  "id": "20261217-1506-miyeon-first-fancon",
+  "created_at": "2026-12-17T06:06:40Z",
+  "news_key": "i-dle-miyeon-first-fan-concert-this-is-my-scene-jan31-2027-yes24-live-hall",
+  "group": "i-dle",
+  "category": "FANMEETING",
+  "headline": "i-dle's MIYEON to hold first solo fan concert on her birthday",
+  "highlight": "MIYEON",
+  "sub": "'this is MY scene' takes place Jan 31 at YES24 Live Hall",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261217083819_2434842_1200_1696.jpg",
+  "photo_alternates": [
+    "https://img.etoday.co.kr/pto_db/2026/12/600/20261217083819_2434842_1200_1696.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Cube Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Event",
+        "2027 MIYEON FAN-CON"
+      ],
+      [
+        "Title",
+        "'this is MY scene'"
+      ],
+      [
+        "Date",
+        "Jan 31, 6 PM KST"
+      ],
+      [
+        "Venue",
+        "YES24 Live Hall, Seoul"
+      ],
+      [
+        "Tickets",
+        "To be announced"
+      ]
+    ]
+  },
+  "source": "Source: Cube Entertainment via Korean media",
+  "caption": "i-dle's MIYEON will spend her birthday with fans at her first-ever solo fan concert! 🎂\n\n'2027 MIYEON FAN-CON <this is MY scene>' takes place on Jan 31 — her birthday — at 6 PM KST at YES24 Live Hall in Seoul. Ticketing details will be shared later on i-dle's official social media.\n\n📌 Source: Cube Entertainment, via Korean media (Etoday, JoyNews24)\n#MIYEON #미연 #idle #아이들 #thisisMYscene #fanconcert #kpop #kpopnews",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2661976",
+    "https://www.joynews24.com/view/2038394",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3785152"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Say My Name",
+    "artist": "MIYEON"
+  },
+  "candidate_ids": [
+    "9a2d38bdd71f"
+  ],
+  "status": "draft"
+}

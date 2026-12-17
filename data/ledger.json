@@ -1,34 +1,6 @@
 {
- "last_run": "2026-12-17T01:05:16Z",
+ "last_run": "2026-12-17T06:06:40Z",
  "processed": {
-  "bd3c3e2af36a": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "20261210-1006-kangdaniel-new-take"
-  },
-  "919c54844713": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "20261210-1016-jinyoung-audi-ambassador"
-  },
-  "ffe20a12ec83": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "20261210-1006-kbs-countdown-2027-lineup"
-  },
-  "ebbe71a338cb": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "6fdfd7a333c0": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6c1e123e228d": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "852f4b5144bb": {
-   "at": "2026-12-10T01:06:00Z",
-   "result": "skip:not-kpop"
-  },
   "a523a5a7aa44": {
    "at": "2026-12-10T06:10:00Z",
    "result": "20261210-1510-straykids-suiatsu-riaj-million"
@@ -2156,6 +2128,78 @@
   "ed5bd58c4719": {
    "at": "2026-12-17T01:05:16Z",
    "result": "skip:excluded"
+  },
+  "711ba9a3b361": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "20261217-1506-straykids-skz-replay-pt2"
+  },
+  "c2ad0336d679": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "20261217-1506-taeyong-tytrack2-tour"
+  },
+  "9a2d38bdd71f": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "20261217-1506-miyeon-first-fancon"
+  },
+  "3428efd4e3cf": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "20261217-1506-baejinyoung-26"
+  },
+  "5894767775b6": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "be7169ab529d": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "5b0b947c997c": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "40ec9a2f6141": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "813f81b60956": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "5a8bc606fe52": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "09e3ef0d5bdc": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "7ecaa8b99f80": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "2a99af64f75d": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "8113e7518937": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "a79c2b3822ec": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "8c9b5e646cf3": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "04dccab5b6a9": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
+  },
+  "2313f0d6d26a": {
+   "at": "2026-12-17T06:06:40Z",
+   "result": "skip:not-kpop"
   }
  }
 }
