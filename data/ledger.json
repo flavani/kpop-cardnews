@@ -1,62 +1,6 @@
 {
- "last_run": "2026-12-16T20:05:00Z",
+ "last_run": "2026-12-17T01:05:16Z",
  "processed": {
-  "b654dbf299c7": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "20261210-0505-triples-aura-dream-drip-teaser"
-  },
-  "61cbb10f22d3": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "20261210-0505-taeyeon-salon-drip-homebody"
-  },
-  "85b4ccbe19f6": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "9359e14c127a": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "fb411eaf385c": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b3291f77674b": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "61a43c360934": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "edcbc9230dc6": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5d0acdf9ee32": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "4d5d5eadd715": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2769344353e8": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3f3fb6e33248": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1f0c4cdf6784": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "e37c09591795": {
-   "at": "2026-12-09T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
   "bd3c3e2af36a": {
    "at": "2026-12-10T01:06:00Z",
    "result": "20261210-1006-kangdaniel-new-take"
@@ -2171,6 +2115,46 @@
   },
   "cd70e13bbd9f": {
    "at": "2026-12-16T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "76dc34267675": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "f56f942122b0": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "294c45edfa3d": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "6798b676cec0": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "3ff99d2f08cf": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "bfde5eb51d67": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "44af1ee2c514": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:excluded"
+  },
+  "30a0dd8204a5": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "fd32e33eeacb": {
+   "at": "2026-12-17T01:05:16Z",
+   "result": "skip:not-kpop"
+  },
+  "ed5bd58c4719": {
+   "at": "2026-12-17T01:05:16Z",
    "result": "skip:excluded"
   }
  }
