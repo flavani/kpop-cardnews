@@ -2,51 +2,55 @@
   "연합뉴스 연예": {
     "ok": true,
     "items": 120,
-    "new": 39,
-    "checked": "2026-12-17T07:41:28Z"
+    "new": 35,
+    "checked": "2026-12-17T11:03:28Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
-    "new": 3,
-    "checked": "2026-12-17T07:41:28Z"
+    "new": 9,
+    "checked": "2026-12-17T11:03:28Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 1,
-    "checked": "2026-12-17T07:41:28Z"
+    "new": 4,
+    "checked": "2026-12-17T11:03:28Z"
   },
   "HYBE LABELS": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
-    "checked": "2026-12-17T07:41:28Z"
+    "ok": true,
+    "items": 15,
+    "new": 15,
+    "checked": "2026-12-17T11:03:29Z"
   },
   "SMTOWN": {
     "ok": true,
     "items": 15,
     "new": 15,
-    "checked": "2026-12-17T07:41:28Z"
+    "checked": "2026-12-17T11:03:29Z"
   },
   "JYP Entertainment": {
     "ok": true,
     "items": 15,
-    "new": 9,
-    "checked": "2026-12-17T07:41:28Z"
+    "new": 8,
+    "checked": "2026-12-17T11:03:29Z"
   },
   "1theK": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCweOkPb1wVVH0Q0Tlj4a5Pw",
-    "checked": "2026-12-17T07:41:28Z"
+    "ok": true,
+    "items": 15,
+    "new": 9,
+    "checked": "2026-12-17T11:03:29Z"
   },
   "Mnet K-POP": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbD8EppRX3ZwJSou-TVo90A",
-    "checked": "2026-12-17T07:41:28Z"
+    "ok": true,
+    "items": 15,
+    "new": 0,
+    "checked": "2026-12-17T11:03:29Z"
   },
   "KBS Kpop": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeLPm9yH_a_QH8n6445G-Ow",
-    "checked": "2026-12-17T07:41:29Z"
+    "ok": true,
+    "items": 15,
+    "new": 9,
+    "checked": "2026-12-17T11:03:29Z"
   }
 }
