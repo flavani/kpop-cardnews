@@ -1,0 +1,53 @@
+{
+  "id": "20261217-2006-doc-boiler",
+  "created_at": "2026-12-17T11:06:23Z",
+  "news_key": "doc-lee-haneul-jung-jaeyong-duo-single-boiler-dec17",
+  "group": "DOC",
+  "category": "RELEASE",
+  "headline": "DJ DOC's Lee Ha-neul, Jung Jae-yong return as DOC",
+  "highlight": "DOC",
+  "sub": "New single 'Boiler' is their first new song in 8 years",
+  "photo": "https://cdn.stardailynews.co.kr/news/photo/202612/604663_605185_1559.jpg",
+  "photo_alternates": [
+    "https://img.mydaily.co.kr/photos/2026/12/17/2026121709082676529_l.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Super Jam",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 17, 6 PM KST"
+      ],
+      [
+        "Single",
+        "'Boiler'"
+      ],
+      [
+        "Feat.",
+        "Bobby Kim"
+      ],
+      [
+        "Lineup",
+        "Lee Ha-neul, Jung Jae-yong"
+      ]
+    ]
+  },
+  "source": "Source: Korean media (Star Daily News, My Daily)",
+  "caption": "DJ DOC's Lee Ha-neul and Jung Jae-yong are back as a duo under the new name DOC.\n\nTheir single 'Boiler', featuring Bobby Kim, came out Dec 17 at 6 PM KST — their first new song since 2018's 'Convenience Store'. Inspired by life during the pandemic, it uses a room that stays cold even with the boiler on to capture loneliness.\n\n📌 Source: Korean media (Star Daily News, My Daily)\n#DOC #DJDOC #디제이디오씨 #LeeHaneul #JungJaeyong #Boiler #BobbyKim #kpop #kpopnews",
+  "sources": [
+    "https://www.stardailynews.co.kr/news/articleView.html?idxno=604663",
+    "https://www.mydaily.co.kr/page/view/2026121709013182669"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Boiler",
+    "artist": "DOC"
+  },
+  "candidate_ids": [
+    "dd88939b15ba"
+  ],
+  "status": "draft"
+}

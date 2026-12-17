@@ -1,198 +1,6 @@
 {
- "last_run": "2026-12-17T06:06:40Z",
+ "last_run": "2026-12-17T11:06:23Z",
  "processed": {
-  "a523a5a7aa44": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "20261210-1510-straykids-suiatsu-riaj-million"
-  },
-  "79c0d4d1a6fb": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "20261210-1510-jinyoung-independence-donation"
-  },
-  "6cbf44b97cc7": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "20261210-1510-jinyoung-independence-donation"
-  },
-  "4e46fed296dd": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "20261210-1510-genie-billboard-global-charts"
-  },
-  "885f0194d6bd": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "20261210-1510-ichillin-mirror"
-  },
-  "31bfdf651025": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:duplicate"
-  },
-  "ad93e76deb9f": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "9296afecc66e": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e96d49ee186b": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f5314e7decd2": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2a5dad7080e9": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "814228902fd0": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "142bf753537e": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "126125291392": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2006f584ae92": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3caff9e617d5": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7154ccbc1ddb": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c80abc3c3a28": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "741718d0e5fc": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1e06e14049e0": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "380c7dcd2174": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "0bd6e60a52f7": {
-   "at": "2026-12-10T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cacf47f4d7d9": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "20261210-2005-mingyu-helelleh"
-  },
-  "6b409ac8b670": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "20261210-2005-mingyu-helelleh"
-  },
-  "ac997df02773": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "20261210-2005-mingyu-helelleh"
-  },
-  "e7e6e3f5582c": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "20261210-2005-joy-intak-chalna-stalker"
-  },
-  "dad9e26f920f": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "20261210-2005-suzy-fred-ambassador"
-  },
-  "fc4340792428": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "20261210-2005-yoonsanha-cruise-drama"
-  },
-  "ea1b51ad7b33": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "204dc826d43c": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f687e5ee1c6f": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "285b6aa5115c": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "37c21f71be52": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "dc4943c47512": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f17ea5203fd9": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "63a4a9faec45": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "91af3812f631": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "fa97c1c9519d": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "34f5a2f95708": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e3eb571b4d38": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "9883eef90cdd": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b42bbf6415e5": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "00f75ceb852a": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f3aabded231a": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "aef9e6ca74f9": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d1d286369b94": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "71abd493df51": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f46f2b8dc746": {
-   "at": "2026-12-10T11:05:00Z",
-   "result": "skip:excluded"
-  },
   "3c4912203cff": {
    "at": "2026-12-10T15:06:00Z",
    "result": "20261211-0006-straykids-replay-pt2-tracklist"
@@ -2200,6 +2008,178 @@
   "2313f0d6d26a": {
    "at": "2026-12-17T06:06:40Z",
    "result": "skip:not-kpop"
+  },
+  "496fe698b015": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "20261217-2006-bts-arirang-singapore"
+  },
+  "9ad94b6f3a02": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "20261217-2006-dean-222"
+  },
+  "6ec3b1e47e3e": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
+  },
+  "b4d434ac75ff": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
+  },
+  "dd88939b15ba": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "20261217-2006-doc-boiler"
+  },
+  "5073b9318a4d": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "2a6444cfdcfd": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "2302bd4fde6a": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "0ce91d80a544": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "326edd2faf01": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "cceb7d00e167": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "e26d52928c88": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "aa3353fa7a9a": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "71573407270f": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "425fa7ff102b": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "f35909dfe625": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "32d99212842b": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "141c61d3e22d": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "29a29fb204b7": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "6d3a84126df1": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "10616ba2319c": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "017582896784": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "73e18c50d1bf": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "75fccf8dc9c1": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "0591cba8e773": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:not-kpop"
+  },
+  "27d4a8844998": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "096016db2134": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "504c5cf6b4f6": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "7d5672e59b2e": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "30ca2311d73b": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "a53720976297": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "4b3122cf55ae": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:excluded"
+  },
+  "c3dff8ace70e": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "f26a3ffc2d5b": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "eaf3cfcec3b8": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "4dbcb835fb8f": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "1c0898eb8e7f": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "d7615fd1ca1e": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "66026901a465": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "08035a65611b": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "a3af3afdb83a": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "b40db10eeac1": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
+  },
+  "f3b4d56983d2": {
+   "at": "2026-12-17T11:06:23Z",
+   "result": "skip:duplicate"
   }
  }
 }
