@@ -608,3 +608,4 @@
 {"at": "2026-12-18T12:10:37Z", "run": "50282367601", "attempt": 2, "posted": 2, "outcome": "posted", "msg": "published 20261218-2005-kpop-album-sales-100m: https://www.instagram.com/reel/DhFuH3MNgMh/"}
 {"at": "2026-12-18T13:13:01Z", "run": "50282367601", "attempt": 3, "posted": 3, "outcome": "posted", "msg": "published 20261218-2005-leesora-remake-part1: https://www.instagram.com/reel/DhF1QmoTwY_/"}
 {"at": "2026-12-18T14:14:32Z", "run": "50282367601", "attempt": 4, "posted": 4, "outcome": "posted", "msg": "published 20261218-2005-music-core-japan-2027-lineup: https://www.instagram.com/reel/DhF8TCPAhh2/"}
+{"at": "2026-12-18T15:08:37Z", "run": "50322756630", "attempt": 1, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 54 min ago, need 55 min"}
