@@ -1,0 +1,59 @@
+{
+  "id": "20261218-1505-hybejapan-band-audition",
+  "created_at": "2026-12-18T06:06:15Z",
+  "news_key": "hybe-japan-band-audition-2027-boy-band-6-cities-korea-japan-dec18",
+  "group": "HYBE JAPAN",
+  "category": "NEWS",
+  "headline": "HYBE JAPAN opens auditions for a new boy band",
+  "highlight": "HYBE JAPAN",
+  "sub": "Vocal, guitar, bass, keys and drums wanted in 6 cities",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16303814_2120920_1620.jpg",
+  "photo_alternates": [
+    "https://cdn.specialtimes.co.kr/news/photo/202612/499837_480842_1542.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: HYBE JAPAN",
+  "info": {
+    "title": "Audition details",
+    "rows": [
+      [
+        "Who",
+        "Men born 2004–2010, any nationality"
+      ],
+      [
+        "Apply",
+        "Dec 18 – Jan 11 (KST)"
+      ],
+      [
+        "Round 2",
+        "Seoul, Busan + 4 Japan cities"
+      ],
+      [
+        "Final",
+        "Mar 6, 2027"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Positions: vocal, guitar, bass, keyboard, drums",
+      "No songwriting experience required",
+      "Round 2 runs Jan 29 – Feb 21 in person",
+      "Applicants must not be signed to an agency"
+    ]
+  },
+  "source": "Source: HYBE JAPAN via Korean media",
+  "caption": "HYBE JAPAN is looking for its next boy band. The 'HYBE JAPAN BAND AUDITION 2027' opened on Dec 18.\n\nMen of any nationality born 2004–2010 and not signed to an agency can apply individually as a vocalist, guitarist, bassist, keyboardist or drummer through Jan 11. After document screening, in-person auditions run in Seoul (Jan 29–30), Busan (Jan 31), Fukuoka (Feb 6), Aichi (Feb 13), Osaka (Feb 20) and Tokyo (Feb 21), with the final round on Mar 6. Songwriting experience isn't required.\n\n📌 Source: HYBE JAPAN (via Korean media)\n#HYBEJAPAN #HYBE #하이브 #audition #boyband #kpop #kpopnews",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16303814",
+    "https://www.specialtimes.co.kr/news/articleView.html?idxno=499837"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": null,
+  "candidate_ids": [
+    "e22fd459fefd"
+  ],
+  "status": "draft"
+}

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T01:05:28Z",
+ "last_run": "2026-12-18T06:06:15Z",
  "processed": {
   "f94a1d910d91": {
    "at": "2026-12-11T06:10:00Z",
@@ -2179,6 +2179,66 @@
   },
   "5c163b0ffadb": {
    "at": "2026-12-18T01:05:28Z",
+   "result": "skip:excluded"
+  },
+  "67b1a4b72d9d": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "20261218-1505-newjeans-ador-legal-action"
+  },
+  "c85ec8ab9f7b": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "20261218-1505-leesooman-kbs-gayo-a2o"
+  },
+  "51e5b25ee919": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "20261218-1505-joowoojae-my-seat"
+  },
+  "e22fd459fefd": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "20261218-1505-hybejapan-band-audition"
+  },
+  "85d47d71ddcd": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "2299580cae41": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "da17e29359aa": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "67b8f307699d": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "a04398bffce1": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "c6c54640ab2c": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "1d5243c6643c": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "f896ef76c46a": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "9576f71a7762": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:not-kpop"
+  },
+  "58e080fa35e7": {
+   "at": "2026-12-18T06:06:15Z",
+   "result": "skip:excluded"
+  },
+  "e8a1c8484ea7": {
+   "at": "2026-12-18T06:06:15Z",
    "result": "skip:excluded"
   }
  }
