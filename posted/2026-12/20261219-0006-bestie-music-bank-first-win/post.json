@@ -51,8 +51,13 @@
     "4dc3402a7c1b",
     "e47a5941e240"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "attempts": 1,
+  "last_error": "{\"message\": \"An unexpected error has occurred. Please retry your request later.\", \"code\": 2, \"type\": \"OAuthException\", \"is_transient\": true, \"fbtrace_id\": \"APN1LaWVGzWTv18tJVrw2xs\"}",
+  "media_id": "18099291803690408",
+  "permalink": "https://www.instagram.com/reel/DhGDShxpo_k/",
+  "published_at": "2026-12-18T15:16:07Z"
 }
