@@ -1,0 +1,54 @@
+{
+  "id": "20261218-1005-evan-snuh-childrens-hospital",
+  "created_at": "2026-12-18T01:05:28Z",
+  "news_key": "evan-snuh-childrens-hospital-performance",
+  "group": "EVAN",
+  "category": "NEWS",
+  "headline": "EVAN sings for young patients at Seoul children's hospital",
+  "highlight": "EVAN",
+  "sub": "The childhood cancer survivor gave a year-end show in the lobby",
+  "photo": "https://www.medifonews.com/data/photos/20261251/art_1797554407615_41bf22.jpg",
+  "photo_alternates": [
+    "https://www.medipharmhealth.co.kr/data/photos/20261251/art_17975531246535_2e3fe9.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Seoul National University Hospital",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Date",
+        "Dec 17"
+      ],
+      [
+        "Venue",
+        "SNU Children's Hospital lobby"
+      ],
+      [
+        "Audience",
+        "Young patients and families"
+      ],
+      [
+        "Donation",
+        "₩100M to hospital school (Oct)"
+      ]
+    ]
+  },
+  "source": "Source: Seoul National University Hospital, via Korean media",
+  "caption": "EVAN, formerly ENHYPEN's Heeseung, brought a special year-end performance to young patients at Seoul National University Children's Hospital.\n\nThe singer, who battled childhood cancer himself, performed for patients and their families in the hospital lobby on Dec 17. \"I wanted to bring even a little hope to the many patients fighting childhood cancer,\" he said, adding he hopes to keep being a singer who helps in any way he can. In October he also donated ₩100 million to the hospital's school, which helps kids in long-term treatment keep up with their studies.\n\n📌 Source: Seoul National University Hospital (via Korean media)\n#EVAN #Heeseung #이희승 #EVANxSNUH #kpop #kpopnews #kpopidol",
+  "sources": [
+    "https://www.medifonews.com/news/article.html?no=220862",
+    "https://www.medipharmhealth.co.kr/news/article.html?no=122384",
+    "https://www.medical-tribune.co.kr/news/articleView.html?idxno=216415"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Death of Me",
+    "artist": "EVAN"
+  },
+  "candidate_ids": [
+    "ec97b39c3d94"
+  ],
+  "status": "draft"
+}

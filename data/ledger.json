@@ -1,86 +1,6 @@
 {
- "last_run": "2026-12-17T20:04:55Z",
+ "last_run": "2026-12-18T01:05:28Z",
  "processed": {
-  "3cd47684f76f": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "20261211-0505-ateez-san-radiostar"
-  },
-  "292e38ecc2d9": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e93e48b07a1e": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0d0caea7bd2e": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d5301c6130fe": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "18e0bee3f42f": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "bb3e1df670cd": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "927e37873cd0": {
-   "at": "2026-12-10T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3704621e0f2b": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "20261211-1005-gdragon-galaxy-contract-valid"
-  },
-  "194242aad544": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "20261211-1005-gdragon-galaxy-contract-valid"
-  },
-  "84d198a3b997": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c7cbd2e182a2": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "def872a3ccc5": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "17e88914bc50": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a5b88391c65c": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "0c32342122ab": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1897b2ad51d7": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d84c7f05bcfd": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:excluded"
-  },
-  "cac84a8f7dae": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:excluded"
-  },
-  "953864350c5c": {
-   "at": "2026-12-11T01:05:00Z",
-   "result": "skip:excluded"
-  },
   "f94a1d910d91": {
    "at": "2026-12-11T06:10:00Z",
    "result": "20261211-1510-yousphere-sarangtaryeong"
@@ -2216,6 +2136,50 @@
   "ca17e6f80240": {
    "at": "2026-12-17T20:04:55Z",
    "result": "skip:unverified"
+  },
+  "ec97b39c3d94": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "20261218-1005-evan-snuh-childrens-hospital"
+  },
+  "5c3b3a048329": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "20261218-1005-wego6-1004-goguma-remix"
+  },
+  "80c81d30da6e": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "20261218-1005-ahnsolhee-wish-i-could-hold-you"
+  },
+  "dbdc3047622d": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "ed61de3c00e1": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "d895c079d17f": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "4a3dafce52e3": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "b3893c81a1cd": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "ab31e4e0a622": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "137363e9d6c6": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:not-kpop"
+  },
+  "5c163b0ffadb": {
+   "at": "2026-12-18T01:05:28Z",
+   "result": "skip:excluded"
   }
  }
 }
