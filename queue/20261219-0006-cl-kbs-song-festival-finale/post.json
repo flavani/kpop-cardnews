@@ -1,0 +1,65 @@
+{
+  "id": "20261219-0006-cl-kbs-song-festival-finale",
+  "created_at": "2026-12-18T15:06:00Z",
+  "news_key": "kbs-song-festival-2026-finale-cl-i-am-the-best-all-performers-dec18",
+  "group": "CL",
+  "category": "CONCERT",
+  "headline": "CL closes KBS Song Festival as all acts sing 'I Am the Best'",
+  "highlight": "CL",
+  "sub": "Every performer joined the 2NE1 classic for the year-end finale",
+  "photo": "https://i.ytimg.com/vi/OyUPwQnLKcI/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/XqUH74R-hSI/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: KBS Kpop",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "2026 KBS Song Festival"
+      ],
+      [
+        "Date",
+        "Dec 18, KBS Arena, Seoul"
+      ],
+      [
+        "CL",
+        "'SAY IT TO MY FACE' + 'ICONIC'"
+      ],
+      [
+        "Finale",
+        "2NE1's 'I Am the Best'"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Also on stage",
+    "items": [
+      "MAMAMOO performed as a full group",
+      "YENA did a punk version of 'Catch Catch'",
+      "BESTie, TXT, NMIXX, Kim Jae Joong on the lineup",
+      "Hosted by Choo Young Woo and izna's Bang Jeemin"
+    ]
+  },
+  "source": "Source: KBS official video, via Korean media",
+  "caption": "CL closed out the 2026 KBS Song Festival with a 2NE1 anthem! 🔥\n\nAt KBS Arena in Seoul on Dec 18, CL performed 'SAY IT TO MY FACE' and 'ICONIC', and then every act on the lineup came out to sing 2NE1's 'I Am the Best' together for the finale. MAMAMOO also took the stage as a full group, and YENA brought a punk version of 'Catch Catch'.\n\n📌 Source: KBS official YouTube, via Korean media\n#CL #2NE1 #IAmTheBest #KBSSongFestival #가요대축제 #MAMAMOO #YENA #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=OyUPwQnLKcI",
+    "https://www.youtube.com/watch?v=XqUH74R-hSI",
+    "https://www.sportsworldi.com/newsView/20261218512943"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "I Am the Best",
+    "artist": "2NE1"
+  },
+  "candidate_ids": [
+    "1c11d6141de5",
+    "45b804bb6522",
+    "09b5ace8e059"
+  ],
+  "status": "draft"
+}

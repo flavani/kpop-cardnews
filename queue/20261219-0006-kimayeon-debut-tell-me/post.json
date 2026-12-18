@@ -1,0 +1,54 @@
+{
+  "id": "20261219-0006-kimayeon-debut-tell-me",
+  "created_at": "2026-12-18T15:06:00Z",
+  "news_key": "kim-ayeon-debut-malhaejwoyo-dec20-lee-young-hyun-protege",
+  "group": "Kim Ayeon",
+  "category": "DEBUT",
+  "headline": "Kim Ayeon debuts Dec 20 with ballad 'Malhaejwoyo'",
+  "highlight": "Kim Ayeon",
+  "sub": "Big Mama's Lee Young Hyun co-wrote the debut song for her first protégé",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16303623_2120694_141.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16303623_2120695_147.jpg",
+    "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025714_2055142_899.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: HO ENT",
+  "info": {
+    "title": "Debut details",
+    "rows": [
+      [
+        "Release",
+        "Dec 20, 6 PM KST"
+      ],
+      [
+        "Song",
+        "'Malhaejwoyo' (ballad)"
+      ],
+      [
+        "Lyrics",
+        "Co-written by Lee Young Hyun"
+      ],
+      [
+        "Agency",
+        "HO ENT"
+      ]
+    ]
+  },
+  "source": "Source: Official announcement from HO ENT, via Korean media",
+  "caption": "A new ballad voice arrives this weekend 🎙️\n\nRookie singer Kim Ayeon debuts on Dec 20 at 6 PM KST with the ballad 'Malhaejwoyo', her agency HO ENT announced. She is the first artist Big Mama's Lee Young Hyun is personally launching as a singer — the two first met as teacher and student when Lee taught applied music — and Lee took part in writing the lyrics and music.\n\n📌 Source: HO ENT (via Korean media)\n#KimAyeon #김아연 #LeeYoungHyun #BigMama #kballad #newartist #kpop #kpopnews",
+  "sources": [
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025714",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16303623"
+  ],
+  "sensitivity": "normal",
+  "hook": 3,
+  "song": {
+    "title": "Malhaejwoyo",
+    "artist": "Kim Ayeon"
+  },
+  "candidate_ids": [
+    "9f3a6418ac78"
+  ],
+  "status": "draft"
+}

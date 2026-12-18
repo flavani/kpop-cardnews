@@ -1,0 +1,55 @@
+{
+  "id": "20261219-0006-bestie-music-bank-first-win",
+  "created_at": "2026-12-18T15:06:00Z",
+  "news_key": "bestie-love-options-music-bank-first-music-show-win-13-years-dec18",
+  "group": "BESTie",
+  "category": "MUSIC SHOW",
+  "headline": "BESTie take first music show win, 13 years after debut",
+  "highlight": "BESTie",
+  "sub": "2013 track 'Love Options' tops 'Music Bank' after viral chart run",
+  "photo": "https://cdn.specialtimes.co.kr/news/photo/202611/490975_475738_2619.jpg",
+  "photo_alternates": [
+    "https://img.sportsworldi.com/content/image/2026/12/18/20261218512942.jpg",
+    "https://korean-vibe.com/news/data/20261218/yna1065624916325256_858_thum.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BESTie official SNS",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "KBS 'Music Bank' (Dec 18)"
+      ],
+      [
+        "Song",
+        "'Love Options' (2013)"
+      ],
+      [
+        "Beat",
+        "CORTIS' 'REDRED'"
+      ],
+      [
+        "Wait",
+        "About 4,900 days since debut"
+      ]
+    ]
+  },
+  "source": "Source: Yonhap News, via Korean media",
+  "caption": "BESTie have won their first-ever music show trophy, 13 years after debut! 🏆\n\nTheir 2013 song 'Love Options' took No. 1 on KBS 'Music Bank' this week, beating CORTIS' 'REDRED'. The show didn't air a new episode on Dec 18, so the win was announced on its official website. The track went viral on short-form video and climbed back up the charts, where it is holding at No. 2 on Melon's TOP 100. Korean media report it's the longest wait for a first music show win by any K-pop girl group, at about 4,900 days.\n\n📌 Source: Yonhap News (via Korean media)\n#BESTie #베스티 #LoveOptions #MusicBank #FirstWin #kpop #kpopnews",
+  "sources": [
+    "https://korean-vibe.com/article/179584206870649",
+    "https://www.soompi.com/article/1898416wpp/bestie-takes-1st-ever-music-show-win-13-years-after-debut-on-music-bank"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "Love Options",
+    "artist": "BESTie"
+  },
+  "candidate_ids": [
+    "4dc3402a7c1b",
+    "e47a5941e240"
+  ],
+  "status": "draft"
+}
