@@ -1,0 +1,54 @@
+{
+  "id": "20261218-2005-leesora-remake-part1",
+  "created_at": "2026-12-18T11:06:00Z",
+  "news_key": "lee-sora-remake-part1-release-dec18-kim-minwoo-kang-susie-covers",
+  "group": "Lee Sora",
+  "category": "RELEASE",
+  "headline": "Lee Sora releases '90s remake album 'Lee Sora Remake part1'",
+  "highlight": "Lee Sora",
+  "sub": "She revisits hits by Kim Min-woo and Kang Susie",
+  "photo": "https://images.khan.co.kr/article/2026/12/18/news-p.v1.20261218.d5184eaf7c4447f0a22d6c3496e41a97_P1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/18/news-p.v1.20261218.6689cd453e7e4df4aa6ef91e3c67c9f5_P1.jpeg",
+    "https://img.hankyung.com/photo/202612/01.46786342.1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: Marehim",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 18, 6 PM KST"
+      ],
+      [
+        "Track 1",
+        "Kim Min-woo's 'Sarangilppunya' (1990)"
+      ],
+      [
+        "Track 2",
+        "Kang Susie's 'Heuteojin Nanaldeul' (1991)"
+      ],
+      [
+        "Producer",
+        "Jung Jichan"
+      ]
+    ]
+  },
+  "source": "Source: Korean media (Hankyung, Sports Kyunghyang)",
+  "caption": "Veteran vocalist Lee Sora has released 'Lee Sora Remake part1', reworking songs from the early '90s.\n\nThe project grew out of MBC's 'How Do You Play?' '95 Seoul Song Festival', where she sang on Dec 12. \"I wanted to properly sing again the songs I performed on the show,\" she said. The two tracks are covers of Kim Min-woo's 1990 hit and Kang Susie's 1991 song, produced by Jung Jichan with Cho Kyu-chan on vocal arrangement.\n\n📌 Source: via Korean media\n#LeeSora #이소라 #remake #kballad #kmusic #kpop #kpopnews",
+  "sources": [
+    "https://www.hankyung.com/article/202612188668H",
+    "https://sports.khan.co.kr/article/202612181243003/"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Sarangilppunya",
+    "artist": "Lee Sora"
+  },
+  "candidate_ids": [
+    "c0436a34e297"
+  ],
+  "status": "draft"
+}

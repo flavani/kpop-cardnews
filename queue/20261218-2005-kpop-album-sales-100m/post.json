@@ -1,0 +1,61 @@
+{
+  "id": "20261218-2005-kpop-album-sales-100m",
+  "created_at": "2026-12-18T11:06:00Z",
+  "news_key": "circle-chart-kpop-album-sales-100m-jan-nov-2026-first-in-3-years-bts-arirang-top",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "K-pop album sales top 100 million again, led by BTS",
+  "highlight": "BTS",
+  "sub": "First time in 3 years; BTS' 'ARIRANG' is the year's top seller",
+  "photo": "https://newsimg.koreatimes.co.kr/2026/10/15/d3d712a3-1005-44a1-97df-1bdab097f84f.jpg",
+  "photo_alternates": [
+    "https://cdn.ppss.kr/news/photo/202612/327443_152436_1227.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Top sellers (Jan-Nov)",
+    "rows": [
+      [
+        "Total",
+        "100.93M albums"
+      ],
+      [
+        "No. 1",
+        "BTS 'ARIRANG' - 4.26M"
+      ],
+      [
+        "No. 2",
+        "Stray Kids 'THIS & THAT' - 3.42M"
+      ],
+      [
+        "No. 3",
+        "CORTIS 'GREENGREEN' - 2.96M"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Sales fell to 98.37M in 2024 and 92.89M in 2025",
+      "LP sales hit 1.44M, 2.6x last year",
+      "Platform albums sold 19.62M through November"
+    ]
+  },
+  "source": "Source: Circle Chart via Korean media",
+  "caption": "K-pop album sales have passed 100 million again for the first time in three years, according to Circle Chart data released Dec 18.\n\nFrom January to November, 100.93 million albums were sold, after two straight years of decline (98.37M in 2024, 92.89M in 2025). BTS' 'ARIRANG' leads the year with 4.26 million copies, followed by Stray Kids' 'THIS & THAT' and CORTIS' 'GREENGREEN'. LPs and platform albums drove the rebound.\n\n📌 Source: Circle Chart, via Korean media\n#BTS #방탄소년단 #ARIRANG #StrayKids #CORTIS #CircleChart #kpopchart #kpop #kpopnews",
+  "sources": [
+    "https://www.g-enews.com/article/Entertainment/2026/12/20261218145449572920ae620e86_1",
+    "https://www.ppss.kr/news/articleView.html?idxno=327443"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Swim",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "a0e8004e2dba"
+  ],
+  "status": "draft"
+}
