@@ -1,90 +1,6 @@
 {
- "last_run": "2026-12-19T11:05:08Z",
+ "last_run": "2026-12-19T15:04:13Z",
  "processed": {
-  "c1eeb29a2745": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "20261212-2006-bts-pollstar-yearend-no1"
-  },
-  "1c64151a0494": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "20261212-2006-txt-jingle-ball-nyc"
-  },
-  "b358ff4015bb": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "20261212-2006-boygroup-brand-rep-dec"
-  },
-  "c7a8e84429bd": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "20261212-2006-yabbi-my-dog-mv"
-  },
-  "be7bb212fc55": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "3c524b13ca75": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "8f4524d12b7d": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "0c381db74c0f": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "f393459d42c8": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "174cbfe4cd96": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "c3925bed0cec": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "9154d8e53540": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "d33589a7cc03": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "3a10cdea3bd3": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "2a0767f01c48": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "ae7ff620b93f": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "b8c611645ef6": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "d59897a2b4e9": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:duplicate"
-  },
-  "437738a37239": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:not-kpop"
-  },
-  "0d1f87f93a55": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:unverified"
-  },
-  "c3b8f64eebfc": {
-   "at": "2026-12-12T11:06:51Z",
-   "result": "skip:excluded"
-  },
   "8e5c6152cfb7": {
    "at": "2026-12-12T15:04:41Z",
    "result": "20261213-0004-jea-concert-cancel"
@@ -2495,6 +2411,18 @@
   },
   "f8ea5b2abc89": {
    "at": "2026-12-19T11:05:08Z",
+   "result": "skip:duplicate"
+  },
+  "69a296071d85": {
+   "at": "2026-12-19T15:04:13Z",
+   "result": "skip:excluded"
+  },
+  "bb1794a3066e": {
+   "at": "2026-12-19T15:04:13Z",
+   "result": "skip:not-kpop"
+  },
+  "221171e12b95": {
+   "at": "2026-12-19T15:04:13Z",
    "result": "skip:duplicate"
   }
  }
