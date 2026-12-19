@@ -1,0 +1,56 @@
+{
+  "id": "20261219-1506-jimin-brand-rep-dec",
+  "created_at": "2026-12-19T06:06:11Z",
+  "news_key": "boy-group-member-brand-reputation-dec-2026-jimin-no1",
+  "group": "BTS",
+  "category": "NEWS",
+  "headline": "BTS' Jimin tops December boy group member brand ranking",
+  "highlight": "Jimin",
+  "sub": "GOT7's Park Jinyoung 2nd, ATEEZ's Wooyoung 3rd",
+  "photo": "https://images.khan.co.kr/article/2026/12/14/news-p.v1.20261214.0a4af1e5fbd94cf69c3689102883c204_P1.jpg",
+  "photo_alternates": [
+    "https://img.khan.co.kr/news/2026/12/16/news-p.v1.20261216.e671eb6f56bd4ec2ab77a1665217fa9d_P1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Top 5",
+    "rows": [
+      [
+        "1st",
+        "BTS' Jimin"
+      ],
+      [
+        "2nd",
+        "GOT7's Park Jinyoung"
+      ],
+      [
+        "3rd",
+        "ATEEZ's Wooyoung"
+      ],
+      [
+        "4th",
+        "BTS' Jin"
+      ],
+      [
+        "5th",
+        "BTS' Jungkook"
+      ]
+    ]
+  },
+  "source": "Source: Korean Business Research Institute",
+  "caption": "BTS' Jimin stays at No. 1 in the December brand reputation ranking for individual boy group members.\n\nThe Korean Business Research Institute analyzed big data from Nov 19 to Dec 19. Jimin scored 4,333,191, followed by GOT7's Park Jinyoung, ATEEZ's Wooyoung, and bandmates Jin and Jungkook. Top keywords for Jimin included \"ARMY\" and \"ARIRANG.\"\n\n📌 Source: Korean Business Research Institute, via Korean media\n#Jimin #BTS #방탄소년단 #GOT7 #ATEEZ #BrandReputation #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1898510wpp/december-boy-group-member-brand-reputation-rankings-announced-7"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Who",
+    "artist": "Jimin"
+  },
+  "candidate_ids": [
+    "8c245e98be27"
+  ],
+  "status": "draft"
+}

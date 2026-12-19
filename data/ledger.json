@@ -1,58 +1,6 @@
 {
- "last_run": "2026-12-19T01:04:13Z",
+ "last_run": "2026-12-19T06:06:11Z",
  "processed": {
-  "087a591ea7a4": {
-   "at": "2026-12-12T01:04:15Z",
-   "result": "skip:not-kpop"
-  },
-  "b813e7370814": {
-   "at": "2026-12-12T01:04:15Z",
-   "result": "skip:not-kpop"
-  },
-  "8d405c85b477": {
-   "at": "2026-12-12T01:04:15Z",
-   "result": "skip:not-kpop"
-  },
-  "9fc766af16bb": {
-   "at": "2026-12-12T01:04:15Z",
-   "result": "skip:not-kpop"
-  },
-  "dbdd553b4022": {
-   "at": "2026-12-12T01:04:15Z",
-   "result": "skip:excluded"
-  },
-  "6aa85db39f72": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:not-kpop"
-  },
-  "ce6164d90e55": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:not-kpop"
-  },
-  "e580921a5ed2": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:not-kpop"
-  },
-  "0401f25a54d4": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:not-kpop"
-  },
-  "d02fce95f67f": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:not-kpop"
-  },
-  "261d0973dd41": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:not-kpop"
-  },
-  "6a409f6cb96c": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:excluded"
-  },
-  "1c67cd6992f7": {
-   "at": "2026-12-12T06:04:14Z",
-   "result": "skip:excluded"
-  },
   "c1eeb29a2745": {
    "at": "2026-12-12T11:06:51Z",
    "result": "20261212-2006-bts-pollstar-yearend-no1"
@@ -2296,6 +2244,118 @@
   "28b43aa4791b": {
    "at": "2026-12-19T01:04:13Z",
    "result": "skip:excluded"
+  },
+  "87d167fc5075": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "20261219-1506-bts-arirang-nme-34"
+  },
+  "8c245e98be27": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "20261219-1506-jimin-brand-rep-dec"
+  },
+  "6c32bae36886": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "20261219-1506-rescene-woni-fansign-health"
+  },
+  "be1df847515d": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "f01fec91e4e0": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:excluded"
+  },
+  "36120e77e244": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "ef136fe4b284": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "020d2e2b0272": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "74bfd353ca27": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "3c9d07c17688": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "e594c529aff6": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "720c8676c0de": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "cc76134a3389": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:not-kpop"
+  },
+  "984ff693e2dc": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "9b1bd6cc1397": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "43230e66317b": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "2a8c2b5cd1c4": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "49b48fa9592a": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "53102d3ea5c2": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "6aca326f2978": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "32e04adaf65a": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "3730a61d33c6": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "08a230736d9c": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "7ce649fcccc0": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "35cb25cbafb1": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "e75a3f1dc090": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "1420009d7694": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
+  },
+  "8429344ecc03": {
+   "at": "2026-12-19T06:06:11Z",
+   "result": "skip:duplicate"
   }
  }
 }
