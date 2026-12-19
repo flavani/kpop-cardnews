@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-18T20:12:36Z",
+ "last_run": "2026-12-19T01:04:13Z",
  "processed": {
   "087a591ea7a4": {
    "at": "2026-12-12T01:04:15Z",
@@ -2280,6 +2280,22 @@
   "59cbbbd67c9f": {
    "at": "2026-12-18T20:12:36Z",
    "result": "skip:duplicate"
+  },
+  "056245420738": {
+   "at": "2026-12-19T01:04:13Z",
+   "result": "skip:not-kpop"
+  },
+  "55bb1b5be434": {
+   "at": "2026-12-19T01:04:13Z",
+   "result": "skip:not-kpop"
+  },
+  "32f194df6d02": {
+   "at": "2026-12-19T01:04:13Z",
+   "result": "skip:not-kpop"
+  },
+  "28b43aa4791b": {
+   "at": "2026-12-19T01:04:13Z",
+   "result": "skip:excluded"
   }
  }
 }
