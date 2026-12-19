@@ -1,18 +1,6 @@
 {
- "last_run": "2026-12-19T15:04:13Z",
+ "last_run": "2026-12-19T20:04:44Z",
  "processed": {
-  "8e5c6152cfb7": {
-   "at": "2026-12-12T15:04:41Z",
-   "result": "20261213-0004-jea-concert-cancel"
-  },
-  "5bf54e9c0e07": {
-   "at": "2026-12-12T15:04:41Z",
-   "result": "skip:excluded"
-  },
-  "81830b661e62": {
-   "at": "2026-12-12T15:04:41Z",
-   "result": "skip:not-kpop"
-  },
   "5eef2b0ba66e": {
    "at": "2026-12-12T20:05:48Z",
    "result": "20261213-0510-iu-unknown-person"
@@ -2424,6 +2412,18 @@
   "221171e12b95": {
    "at": "2026-12-19T15:04:13Z",
    "result": "skip:duplicate"
+  },
+  "5cf3f127bd0a": {
+   "at": "2026-12-19T20:04:44Z",
+   "result": "skip:excluded"
+  },
+  "4de5cca9d955": {
+   "at": "2026-12-19T20:04:44Z",
+   "result": "skip:excluded"
+  },
+  "30ab9b9b1cfa": {
+   "at": "2026-12-19T20:04:44Z",
+   "result": "skip:excluded"
   }
  }
 }
