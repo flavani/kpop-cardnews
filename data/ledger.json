@@ -1,42 +1,6 @@
 {
- "last_run": "2026-12-20T06:05:36Z",
+ "last_run": "2026-12-20T11:04:53Z",
  "processed": {
-  "b57fe9f7afa9": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "20261213-1535-illit-musiccore-8th-win"
-  },
-  "561b2ea8881a": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "20261213-1535-illit-break-even-bb200-5wks"
-  },
-  "dc34b6a2e04c": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "20261213-1535-enhypen-sin-bliss-bb200-reentry"
-  },
-  "76401f6a72bb": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "20261213-1535-girlgroup-brand-rep-dec"
-  },
-  "9418a76192af": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c3a03ebebbd4": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "skip:excluded"
-  },
-  "b432bdf7910d": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1cabfcc8597c": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "skip:not-kpop"
-  },
-  "30e4a3416917": {
-   "at": "2026-12-13T06:35:00Z",
-   "result": "skip:not-kpop"
-  },
   "d75891c46f78": {
    "at": "2026-12-13T11:05:00Z",
    "result": "20261213-2005-ateez-amazing-saturday"
@@ -2435,6 +2399,38 @@
   },
   "9dae15bbf875": {
    "at": "2026-12-20T06:05:36Z",
+   "result": "skip:not-kpop"
+  },
+  "d6e543c10427": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "20261220-2005-moonbyul-bday-record-1222"
+  },
+  "294fccf96330": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "skip:duplicate"
+  },
+  "cc36c206d3a8": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "skip:duplicate"
+  },
+  "3c66b5a5f6a7": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "skip:not-kpop"
+  },
+  "0d12e009168c": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "skip:not-kpop"
+  },
+  "b0e697fa5fcc": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "skip:not-kpop"
+  },
+  "3a948d910805": {
+   "at": "2026-12-20T11:04:53Z",
+   "result": "skip:not-kpop"
+  },
+  "3f0e7219e5ee": {
+   "at": "2026-12-20T11:04:53Z",
    "result": "skip:not-kpop"
   }
  }
