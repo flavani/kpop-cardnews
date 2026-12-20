@@ -1,38 +1,6 @@
 {
- "last_run": "2026-12-20T01:04:11Z",
+ "last_run": "2026-12-20T06:05:36Z",
  "processed": {
-  "a12310581625": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "20261213-1004-rose-apt-28b"
-  },
-  "a545532b650c": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:excluded"
-  },
-  "62572355f39b": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:not-kpop"
-  },
-  "b3d7deac6a4c": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:not-kpop"
-  },
-  "0101b1067587": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:not-kpop"
-  },
-  "bb819e40693e": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:not-kpop"
-  },
-  "2dca311975ed": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:excluded"
-  },
-  "17577864cc6f": {
-   "at": "2026-12-13T01:04:44Z",
-   "result": "skip:excluded"
-  },
   "b57fe9f7afa9": {
    "at": "2026-12-13T06:35:00Z",
    "result": "20261213-1535-illit-musiccore-8th-win"
@@ -2435,6 +2403,38 @@
   },
   "378daba3a902": {
    "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
+  },
+  "c3145051804c": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "20261220-1505-woni-brand-rep-dec"
+  },
+  "33b3a96b5a1c": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "20261220-1505-lee-daehwi-fanclub-hwilit"
+  },
+  "0ed7da96e0e4": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "skip:excluded"
+  },
+  "04102cc4aafb": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "skip:not-kpop"
+  },
+  "e4b1ab9a66b0": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "skip:not-kpop"
+  },
+  "3977a5e223e9": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "skip:not-kpop"
+  },
+  "390dce914d66": {
+   "at": "2026-12-20T06:05:36Z",
+   "result": "skip:not-kpop"
+  },
+  "9dae15bbf875": {
+   "at": "2026-12-20T06:05:36Z",
    "result": "skip:not-kpop"
   }
  }

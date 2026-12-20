@@ -1,0 +1,58 @@
+{
+  "id": "20261220-1505-woni-brand-rep-dec",
+  "created_at": "2026-12-20T06:05:36Z",
+  "news_key": "girl-group-member-brand-reputation-dec-2026-rescene-woni-no1",
+  "group": "RESCENE",
+  "category": "CHART",
+  "headline": "RESCENE's Woni tops December girl group member ranking",
+  "highlight": "RESCENE's Woni",
+  "sub": "Ahead of IVE's Wonyoung, with 3 RESCENE members in the top 5",
+  "photo": "https://img.mydaily.co.kr/photos/2026/11/03/2026110308384347206_l.jpg",
+  "photo_alternates": [
+    "https://img.mydaily.co.kr/photos/2026/11/03/2026110308390279830_l.jpg",
+    "https://isp.edailystatic.com/data/isp/image/2026/11/04/isp20261104000016.1000x.0.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: The Muze Entertainment",
+  "info": {
+    "title": "Top 5",
+    "rows": [
+      [
+        "1st",
+        "RESCENE's Woni"
+      ],
+      [
+        "2nd",
+        "IVE's Wonyoung"
+      ],
+      [
+        "3rd",
+        "RESCENE's Minami"
+      ],
+      [
+        "4th",
+        "aespa's Karina"
+      ],
+      [
+        "5th",
+        "RESCENE's Liv"
+      ]
+    ]
+  },
+  "source": "Source: Korea Corporate Reputation Research Institute, via Korean media",
+  "caption": "RESCENE's Woni ranks No. 1 in December's brand reputation rankings for individual girl group members!\n\nThe Korea Corporate Reputation Research Institute analyzed big data on 740 girl group members from Nov 20 to Dec 20. Woni came first with a brand reputation index of 4,984,360, followed by IVE's Wonyoung and her bandmate Minami. aespa's Karina and RESCENE's Liv completed the top 5, meaning three RESCENE members made the top 5.\n\n📌 Source: Korea Corporate Reputation Research Institute (via Korean media)\n#RESCENE #리센느 #Woni #Minami #Liv #brandreputation #kpop #kpopnews",
+  "sources": [
+    "https://www.gpkorea.com/news/articleView.html?idxno=149807",
+    "https://www.newsen.com/news_view.php?uid=202612200906106710"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "With",
+    "artist": "RESCENE"
+  },
+  "candidate_ids": [
+    "c3145051804c"
+  ],
+  "status": "draft"
+}
