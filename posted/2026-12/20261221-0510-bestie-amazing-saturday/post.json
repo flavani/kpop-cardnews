@@ -45,8 +45,19 @@
   "candidate_ids": [
     "f3c744609cb3"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "213441570410391",
+    "title": "연애의 조건",
+    "display_artist": "베스티 (BESTie)"
+  },
+  "music_reason": "artist's song",
+  "media_id": "18348251743274638",
+  "permalink": "https://www.instagram.com/reel/DhLvCVcAqvC/",
+  "published_at": "2026-12-20T20:14:04Z"
 }
