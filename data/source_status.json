@@ -3,54 +3,49 @@
     "ok": true,
     "items": 120,
     "new": 58,
-    "checked": "2026-12-20T01:04:37Z"
+    "checked": "2026-12-20T05:59:59Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
     "new": 13,
-    "checked": "2026-12-20T01:04:38Z"
+    "checked": "2026-12-20T05:59:59Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 0,
-    "checked": "2026-12-20T01:04:38Z"
+    "new": 1,
+    "checked": "2026-12-20T05:59:59Z"
   },
   "HYBE LABELS": {
-    "ok": true,
-    "items": 15,
-    "new": 15,
-    "checked": "2026-12-20T01:04:38Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
+    "checked": "2026-12-20T06:00:00Z"
   },
   "SMTOWN": {
     "ok": true,
     "items": 15,
     "new": 15,
-    "checked": "2026-12-20T01:04:38Z"
+    "checked": "2026-12-20T06:00:00Z"
   },
   "JYP Entertainment": {
-    "ok": true,
-    "items": 15,
-    "new": 13,
-    "checked": "2026-12-20T01:04:39Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
+    "checked": "2026-12-20T06:00:00Z"
   },
   "1theK": {
-    "ok": true,
-    "items": 15,
-    "new": 7,
-    "checked": "2026-12-20T01:04:39Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCweOkPb1wVVH0Q0Tlj4a5Pw",
+    "checked": "2026-12-20T06:00:00Z"
   },
   "Mnet K-POP": {
-    "ok": true,
-    "items": 15,
-    "new": 12,
-    "checked": "2026-12-20T01:04:39Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbD8EppRX3ZwJSou-TVo90A",
+    "checked": "2026-12-20T06:00:00Z"
   },
   "KBS Kpop": {
-    "ok": true,
-    "items": 15,
-    "new": 0,
-    "checked": "2026-12-20T01:04:39Z"
+    "ok": false,
+    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeLPm9yH_a_QH8n6445G-Ow",
+    "checked": "2026-12-20T06:00:00Z"
   }
 }
