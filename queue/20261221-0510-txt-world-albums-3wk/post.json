@@ -1,0 +1,31 @@
+{
+  "id": "20261221-0510-txt-world-albums-3wk",
+  "created_at": "2026-12-20T20:11:00Z",
+  "news_key": "txt-perfect-storm-billboard-world-albums-no1-third-week-dec19",
+  "group": "TXT",
+  "category": "CHART",
+  "headline": "TXT hold No. 1 on Billboard World Albums for 3rd week",
+  "highlight": "TXT",
+  "sub": "'PERFECT STORM' stays on top for a third straight week",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261202080141_2426936_1200_800.jpg",
+  "photo_alternates": [],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "source": "Source: Billboard World Albums chart (week ending Dec 19)",
+  "caption": "TXT's 'PERFECT STORM' is No. 1 on Billboard's World Albums chart for a third straight week.\n\nThe 9th mini album, led by 'Angel Bite', topped the chart for the week ending Dec 19. It also logged its third week on the Billboard 200, where it debuted at No. 3.\n\n📌 Source: Billboard, via Korean and English media\n#TXT #TOMORROW_X_TOGETHER #투모로우바이투게더 #PERFECTSTORM #AngelBite #Billboard #kpop #kpopnews",
+  "sources": [
+    "https://soompi.com/article/1898796wpp/txt-stray-kids-ateez-aespa-illit-cortis-enhypen-bts-p1harmony-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+    "https://sportskeeda.com/pop-culture/news-txt-claims-top-spot-billboard-world-album-charts-third-consecutive-week",
+    "https://www.etoday.co.kr/news/view/2655574"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Angel Bite",
+    "artist": "TOMORROW X TOGETHER"
+  },
+  "candidate_ids": [
+    "af77fb9e4442"
+  ],
+  "status": "draft"
+}

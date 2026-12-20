@@ -1,78 +1,6 @@
 {
- "last_run": "2026-12-20T15:05:00Z",
+ "last_run": "2026-12-20T20:11:00Z",
  "processed": {
-  "8e0b213932a5": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "20261214-0005-straykids-topline-100m"
-  },
-  "431464d45dff": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "20261214-0005-straykids-this-that-bb200-no50"
-  },
-  "faab1e55a66d": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e73638a55726": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "034798f81f41": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8eb308fc6b3d": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "645de70ed98b": {
-   "at": "2026-12-13T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "2e8cabc9dd57": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "20261214-0505-kimsungkyu-lv5-asia-tour"
-  },
-  "00c31241bf7c": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "5db413521d0a": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a388e149fa35": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4066a0ed1c47": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e2c6e11fc3f9": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f7af2cac16d9": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3d35d7860550": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "ab2a349dd7b4": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "98c1bde85082": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "af09a5946ebb": {
-   "at": "2026-12-13T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
   "b9aa0c7bb17f": {
    "at": "2026-12-14T01:15:00Z",
    "result": "20261214-1015-bts-japan-national-stadium-7"
@@ -2427,6 +2355,42 @@
   },
   "6e92a147297d": {
    "at": "2026-12-20T15:05:00Z",
+   "result": "skip:excluded"
+  },
+  "c06e6eaa608d": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "20261221-0510-zb1-fine-control-trailer"
+  },
+  "af77fb9e4442": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "20261221-0510-txt-world-albums-3wk"
+  },
+  "d569e0fca108": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "20261221-0510-onf-nocturne-trailer"
+  },
+  "f3c744609cb3": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "20261221-0510-bestie-amazing-saturday"
+  },
+  "f37951e0ab2f": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bb786034f692": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d06bb196e264": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e58ff0ba08a4": {
+   "at": "2026-12-20T20:11:00Z",
+   "result": "skip:excluded"
+  },
+  "f5bff4e843e3": {
+   "at": "2026-12-20T20:11:00Z",
    "result": "skip:excluded"
   }
  }
