@@ -8,21 +8,51 @@
   "highlight": "G-DRAGON",
   "sub": "\"What do I do with this hyung?\" GD writes, with a heart",
   "photo": "https://i.ytimg.com/vi/_PNhtPSRGZ8/maxresdefault.jpg",
-  "photo_alternates": ["https://i.ytimg.com/vi/4EFxXjiWDOM/maxresdefault.jpg", "https://img.tenasia.co.kr/photo/202612/BF.45432982.1.jpg"],
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/4EFxXjiWDOM/maxresdefault.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.45432982.1.jpg"
+  ],
   "focus": "50% 35%",
   "credit": "Photo: G-DRAGON official YouTube",
-  "info": {"title": "The story", "rows": [
-    ["Talk", "YouTube talk show, out Dec 18"],
-    ["Why", "Felt he was 'using' GD for favors"],
-    ["Reply", "GD's comment on Dec 19"],
-    ["Duo", "Hyungyong Donjong, since 2013"]
-  ]},
+  "info": {
+    "title": "The story",
+    "rows": [
+      [
+        "Talk",
+        "YouTube talk show, out Dec 18"
+      ],
+      [
+        "Why",
+        "Felt he was 'using' GD for favors"
+      ],
+      [
+        "Reply",
+        "GD's comment on Dec 19"
+      ],
+      [
+        "Duo",
+        "Hyungyong Donjong, since 2013"
+      ]
+    ]
+  },
   "source": "Source: Korean media (Ilgan Sports, SPOTV News, News1)",
   "caption": "G-DRAGON has a response after comedian Jung Hyung Don admitted he deleted GD's phone number.\n\nOn a YouTube talk show released Dec 18, Jung said they haven't been in touch and that he quietly erased the number himself, not because of a fight. People kept asking him to call GD or get him to appear, and he said he felt bad, like he was using him. On Dec 19, GD left a comment: \"Ugh... what do I do with this hyung for real?\" with a heart. The two became the duo Hyungyong Donjong on 'Infinite Challenge' back in 2013.\n\n📌 Source: Ilgan Sports, SPOTV News, News1 (via Korean media)\n#GDRAGON #GD #지드래곤 #BIGBANG #JungHyungDon #InfiniteChallenge #kpop #kpopnews",
-  "sources": ["https://isplus.com/article/view/isp202612200002", "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025900", "https://www.news1.kr/entertain/broadcast-tv/6392535"],
+  "sources": [
+    "https://isplus.com/article/view/isp202612200002",
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025900",
+    "https://www.news1.kr/entertain/broadcast-tv/6392535"
+  ],
   "sensitivity": "normal",
   "hook": 6,
-  "song": {"title": "TOO BAD", "artist": "G-DRAGON"},
-  "candidate_ids": ["c58d1b760d49"],
-  "status": "draft"
+  "song": {
+    "title": "TOO BAD",
+    "artist": "G-DRAGON"
+  },
+  "candidate_ids": [
+    "c58d1b760d49"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
