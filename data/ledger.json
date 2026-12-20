@@ -1,22 +1,6 @@
 {
- "last_run": "2026-12-19T20:04:44Z",
+ "last_run": "2026-12-20T01:04:11Z",
  "processed": {
-  "5eef2b0ba66e": {
-   "at": "2026-12-12T20:05:48Z",
-   "result": "20261213-0510-iu-unknown-person"
-  },
-  "6b41289d65b8": {
-   "at": "2026-12-12T20:05:48Z",
-   "result": "20261213-0510-jackson-chengdu-cancel"
-  },
-  "4bbee9441ea4": {
-   "at": "2026-12-12T20:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "bc3d8a1dbb22": {
-   "at": "2026-12-12T20:05:48Z",
-   "result": "skip:not-kpop"
-  },
   "a12310581625": {
    "at": "2026-12-13T01:04:44Z",
    "result": "20261213-1004-rose-apt-28b"
@@ -2424,6 +2408,34 @@
   "30ab9b9b1cfa": {
    "at": "2026-12-19T20:04:44Z",
    "result": "skip:excluded"
+  },
+  "259b3f074646": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
+  },
+  "9e0cb435c43d": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
+  },
+  "b3845608f58f": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
+  },
+  "a3817f6265cd": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
+  },
+  "3cad010e45c5": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:excluded"
+  },
+  "a2e0c61af02e": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
+  },
+  "378daba3a902": {
+   "at": "2026-12-20T01:04:11Z",
+   "result": "skip:not-kpop"
   }
  }
 }
