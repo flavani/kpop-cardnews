@@ -1,19 +1,19 @@
 {
-  "id": "20261124-0045-roundup",
+  "id": "20261221-1623-roundup",
   "covers": [
-    "20261123-0510-iu-2027-world-tour",
-    "20261123-1025-ateez-bb200-4th-no1"
+    "20261221-1505-iu-faker-refrigerator",
+    "20261221-1505-jaurim-midnight-express"
   ],
   "order_hooks": [
     9.0,
-    9.0
+    3.0
   ],
   "music": {
-    "audio_id": "622819303274042",
-    "title": "Good Time",
-    "display_artist": "Alex Blue"
+    "audio_id": "2205992909937604",
+    "title": "미리 메리 크리스마스 (FEAT. 천둥 OF MBLAQ)",
+    "display_artist": "아이유(IU)"
   },
-  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "music_reason": "artist's song",
   "music_search": [
     {
       "query": "IU From This Star",
@@ -23,125 +23,290 @@
       "query": "IU",
       "results": [
         {
-          "audio_id": "341588679807480",
-          "title": "Our Path Forward",
+          "audio_id": "2205992909937604",
+          "title": "미리 메리 크리스마스 (FEAT. 천둥 OF MBLAQ)",
+          "display_artist": "아이유(IU)"
+        },
+        {
+          "audio_id": "892984443525343",
+          "title": "London",
+          "display_artist": "cloud cover"
+        },
+        {
+          "audio_id": "4268095403410066",
+          "title": "Greasy Gears",
+          "display_artist": "Ecklectic Music"
+        },
+        {
+          "audio_id": "567822229681461",
+          "title": "Too Much Fun To Quit",
           "display_artist": "Global Genius"
         },
         {
-          "audio_id": "722549538110036",
-          "title": "Looking Up",
-          "display_artist": "Alex G"
-        },
-        {
-          "audio_id": "9498195570257877",
-          "title": "Love Me",
-          "display_artist": "Company Money"
-        },
-        {
-          "audio_id": "1946707425990894",
-          "title": "Mojo",
-          "display_artist": "Giulio Cercato"
-        },
-        {
-          "audio_id": "10054027951321261",
-          "title": "On My Heels Remix (Jazmine) (Instrumental)",
-          "display_artist": "Sleeping Lion"
-        }
-      ]
-    },
-    {
-      "query": "ATEEZ UP",
-      "results": [
-        {
-          "audio_id": "1105478964958211",
-          "title": "Seoul Vibes (Instrumental)",
-          "display_artist": "Sugartapes"
-        },
-        {
-          "audio_id": "192200826896731",
-          "title": "Lady Sunshine",
-          "display_artist": "Giulio Cercato"
-        }
-      ]
-    },
-    {
-      "query": "ATEEZ",
-      "results": [
-        {
-          "audio_id": "1105478964958211",
-          "title": "Seoul Vibes (Instrumental)",
-          "display_artist": "Sugartapes"
-        },
-        {
-          "audio_id": "192200826896731",
-          "title": "Lady Sunshine",
-          "display_artist": "Giulio Cercato"
-        },
-        {
-          "audio_id": "926080048445661",
-          "title": "Lemon Drops 30s (feat. Stephan Sharp, Jacquire King)",
-          "display_artist": "The K Club"
-        },
-        {
-          "audio_id": "1385666725964277",
-          "title": "Drip (Instrumental)",
-          "display_artist": "Sugartapes"
-        },
-        {
-          "audio_id": "1491938882701818",
-          "title": "Lemonade On A Summer Day",
-          "display_artist": "Summer Islands"
-        }
-      ]
-    },
-    {
-      "query": "kpop",
-      "results": [
-        {
-          "audio_id": "622819303274042",
-          "title": "Good Time",
-          "display_artist": "Alex Blue"
-        },
-        {
-          "audio_id": "229596876055188",
-          "title": "Good Thing",
-          "display_artist": "Faver"
-        },
-        {
-          "audio_id": "515270235014707",
-          "title": "Twilight Walk",
-          "display_artist": "Phury"
-        },
-        {
-          "audio_id": "1730743721475993",
-          "title": "Colors",
-          "display_artist": "LAVLO"
-        },
-        {
-          "audio_id": "1415057302854519",
-          "title": "Favorite",
-          "display_artist": "Tash"
+          "audio_id": "694643819824550",
+          "title": "Beauty Calls",
+          "display_artist": "Ross Lara"
         }
       ]
     }
   ],
-  "caption": "📰 K-pop roundup · NOV 24 — IU announces 2027 world tour, starting in Bangkok Jan 16\n\n1️⃣ IU announces 2027 world tour, starting in Bangkok Jan 16\n2️⃣ ATEEZ top Billboard 200 for the 4th time\n\nFull story on each in our latest posts 👆 Follow for K-pop news straight from Korean sources.\n\n#IU #ATEEZ #kpop #kpopnews #kpoproundup",
+  "caption": "📰 K-pop roundup · DEC 21 — IU and Faker open their fridges on JTBC cooking show\n\n1️⃣ IU and Faker open their fridges on JTBC cooking show\n2️⃣ JAURIM close Seoul run of 'MIDNIGHT EXPRESS' tour\n\nFull story on each in our latest posts 👆 Follow for K-pop news straight from Korean sources.\n\n#IU #JAURIM #kpop #kpopnews #kpoproundup",
   "audio_probes": [
+    {
+      "query": "upbeat pop",
+      "hits": [
+        "Jordan Olmos - Greatness",
+        "Giulio Cercato - Luxe Motion",
+        "half.cool - Don't Let Me Go (Instrumental)",
+        "Giulio Cercato - Check This Out",
+        "Giulio Cercato - It's A Vibe",
+        "LAVLO - Fighter"
+      ]
+    },
+    {
+      "query": "dance pop",
+      "hits": [
+        "Alex Blue - Good Time",
+        "Alex Blue - So Good",
+        "Giulio Cercato - Motive (Instrumental)",
+        "Scott Dugdale - Quirky Bossa (Vocals)",
+        "Sleeping Lion - Pomp And Circumstance Remix (Mike Block)",
+        "Giulio Cercato - Smile"
+      ]
+    },
     {
       "query": "kpop",
       "hits": [
         "Alex Blue - Good Time",
-        "Faver - Good Thing",
-        "Phury - Twilight Walk",
-        "LAVLO - Colors",
-        "Tash - Favorite",
+        "Giulio Cercato - Motive (Instrumental)",
+        "Sugartapes - Shibuya (Instrumental)",
+        "Neko Fuzz - I Like It A Lot (feat. Raizon)",
+        "Alex Blue - Dance With Me",
         "YUNGDAN - Melt"
       ]
+    },
+    {
+      "query": "k-pop dance",
+      "hits": [
+        "Alex Blue - Good Time",
+        "Giulio Cercato - Motive (Instrumental)",
+        "Neko Fuzz - I Like It A Lot (feat. Raizon)",
+        "Alex Blue - Dance With Me",
+        "Giulio Cercato - Pop It",
+        "bbox - Get Up Funk"
+      ]
+    },
+    {
+      "query": "electropop",
+      "hits": []
+    },
+    {
+      "query": "synth pop",
+      "hits": [
+        "Tony Dark Eyes - Dark",
+        "Sam Marshall - Reflection",
+        "Jeremy Black - Balearic Mood",
+        "Giulio Cercato - Amazing",
+        "bbox - Motivation Funk",
+        "Jason Lesser - Save Us (Instrumental)"
+      ]
+    },
+    {
+      "query": "happy",
+      "hits": [
+        "365 고양이 - 고양이 캐롤 - WE WISH YOU A MERRY CHRISTMAS (FEAT. 꼬미 KKOMI & 나미 NAMI & 행복 HAPPY & 미미 MIMI)",
+        "JAMESG - Happy Friday",
+        "Giulio Cercato - Happy Days",
+        "Global Genius - Happy Birthday Mariachi",
+        "Brent Bourgeois - Happy Birthday Piano",
+        "Brent Bourgeois - Jingle Bells"
+      ]
+    },
+    {
+      "query": "feel good",
+      "hits": [
+        "Giulio Cercato - Good Vibes",
+        "Sleeping Lion - I'm Happy",
+        "Kiri T - Feelings Matter (Instrumental)",
+        "Sleeping Lion - You Want (Instrumental)",
+        "CaroMia - Today Was A Good Day",
+        "Abby Posner - Reflect And Rise"
+      ]
+    },
+    {
+      "query": "energetic",
+      "hits": [
+        "Chela Rivas - Work",
+        "half.cool - Fit Check",
+        "Jordan Olmos - Greatness",
+        "cloud cover - Aura",
+        "Tony Dark Eyes - Speed (Instrumental)",
+        "half.cool - Move Ur Body"
+      ]
+    },
+    {
+      "query": "summer",
+      "hits": [
+        "Giulio Cercato - Happy Days",
+        "Giulio Cercato - Beautiful",
+        "Yann Falquet - Barn Owl Jig (feat. Seamus Egan)",
+        "Joelene Manuel - Grow For Me",
+        "5WEST - Waste My Time",
+        "Alex Blue - Good Time"
+      ]
+    },
+    {
+      "query": "party",
+      "hits": [
+        "Giulio Cercato - Happy Days",
+        "Neha Karode - Maya Maya (Instrumental)",
+        "Kolektivo - Gotta Go Faster",
+        "Alex Blue - Good Time",
+        "Alex Blue - So Good",
+        "Scott Dugdale - Quirky Bossa (Vocals)"
+      ]
+    },
+    {
+      "query": "funky",
+      "hits": [
+        "NMIXX - Funky Glitter Christmas",
+        "Chela Rivas - Hola",
+        "Mark Rudin - Pop The Top",
+        "Giulio Cercato - Fail Fiesta",
+        "Giulio Cercato - Luxe Motion",
+        "half.cool - Don't Let Me Go (Instrumental)"
+      ]
+    },
+    {
+      "query": "future bass",
+      "hits": [
+        "d.higgs - Way Up (feat. G7MBL3)",
+        "ill Think in ink - Look At Me Now (feat. Q The Music) (Instrumental)",
+        "Jumbo - Brand New",
+        "Company Money - Memphis Tires",
+        "Jordan Olmos - Way Up",
+        "LAVLO - Ascend"
+      ]
+    },
+    {
+      "query": "edm",
+      "hits": [
+        "Scott Dugdale - Bass Attack",
+        "Giulio Cercato - Heart Attack (Instrumental)",
+        "LAVLO - Masterpiece",
+        "Tony Dark Eyes - Life",
+        "POTG - Shop ต่อ หรือพอแค่นี้ …. ไป ไป ไป (Should I Keep Shopping Or Stop? Go, Go, Go) (Reels Sound - Photo Dump)",
+        "Giulio Cercato - Luxe Motion"
+      ]
+    },
+    {
+      "query": "bright",
+      "hits": [
+        "Jonny Houlihan - Sunny Day",
+        "Makana - Locked and Loaded",
+        "Charlie Peacock - Big Hope, Big Love, Big Everything (feat. Sam Ashworth)",
+        "Vestevent - Dancing Lights",
+        "Red Yarn - Catch The Moment (Instrumental)",
+        "Giulio Cercato - Diamonds (Instrumental)"
+      ]
+    },
+    {
+      "query": "groovy",
+      "hits": [
+        "Scott Dugdale - Disco Nights",
+        "Neon Avenue - Classy Roots",
+        "Max Holm - Hey You",
+        "half.cool - Jetski",
+        "Austin Woodward & Adam Griffith - Sharktooth",
+        "Jumbo - Measure (feat. Plum Soul)"
+      ]
+    },
+    {
+      "query": "catchy",
+      "hits": [
+        "Dhruv Goel - City Of Gardens",
+        "Cosmic Boy - Cosmic Boy Charm",
+        "Kiri T - Catch Vibes (Instrumental)",
+        "Ruby Amanfu - Who You Are",
+        "Jordan Olmos - Vibrant",
+        "424KP - Heart Cold"
+      ]
+    },
+    {
+      "query": "girl group",
+      "hits": [
+        "Sam Marshall - Slither",
+        "Ella Joy Meir - DIY Acapella",
+        "Neko Fuzz - California Flash",
+        "Kolektivo - Ayo Ola",
+        "Global Genius - Lunchbox Surfer"
+      ]
+    },
+    {
+      "query": "boy band",
+      "hits": [
+        "Mani Draper - Cash Money Mantra",
+        "Ian Ka$h - No Worries",
+        "Afro Sound Machine - My African Joy",
+        "TrackTribe - High School Crush",
+        "Ecklectic Music - Salsa Taxi",
+        "Dawn Beyer - Christmas Is Finally Here"
+      ]
+    },
+    {
+      "query": "hype",
+      "hits": [
+        "Jumbo - Voices Of Victory (feat. Plum Soul)",
+        "LAVLO - Smooth",
+        "Adam Griffith - Cosmic Disco Fever (Instrumental)",
+        "Global Genius - Please",
+        "Adam Griffith - Power Drift",
+        "Alex G - Magic"
+      ]
+    },
+    {
+      "query": "fun",
+      "hits": [
+        "NMIXX - Funky Glitter Christmas",
+        "Giulio Cercato - Happy Days",
+        "Yann Falquet - Barn Owl Jig (feat. Seamus Egan)",
+        "Dhruv Goel - Nayi Rahein",
+        "Ethan Schreiber - Ghouls Night Out",
+        "Quincas Moreira - Coelhinho (Instrumental)"
+      ]
+    },
+    {
+      "query": "confident",
+      "hits": [
+        "Company Money - Yes",
+        "Neko Fuzz - Wonderful Day (feat. Sharkie J)",
+        "Chela Rivas - Ladies",
+        "Jumbo - Self Care (feat. Plum Soul)",
+        "ill Think in ink - Around The World",
+        "Neko Fuzz - Beautiful Sight (feat. Barbasauce)"
+      ]
+    },
+    {
+      "query": "city pop",
+      "hits": [
+        "Alex Blue - Landscapes (Instrumental)",
+        "Symphonic Planet - Winter Train",
+        "Company Money - Heart & Soul (Instrumental)",
+        "Mike Floss - Trust (Instrumental)",
+        "Jumbo - Game On",
+        "Trout Recording - Camel"
+      ]
+    },
+    {
+      "query": "tropical house",
+      "hits": [
+        "Tribal Global - Island Life (feat. Carl Scharschmidt)",
+        "Giulio Cercato - Happy Everyday",
+        "Giulio Cercato - This Vibe",
+        "Afro Sound Machine - Be Happy (Instrumental)",
+        "Ecklectic Music - We Got The Vision",
+        "Caro Pierotto - Luz Do Sol (Loop)"
+      ]
     }
-  ],
-  "test_container": "18182555473445822",
-  "test_status": "FINISHED (not published)",
-  "music_attached": true,
-  "video_sent_as": "video_url",
-  "tested_at": "2026-11-23T15:46:27Z"
+  ]
 }
