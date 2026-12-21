@@ -44,8 +44,19 @@
     "09759d5395db"
   ],
   "created_at": "2026-12-21T06:05:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "722326343405794",
+    "title": "OK OK",
+    "display_artist": "Company Money"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18198828805405096",
+  "permalink": "https://www.instagram.com/reel/DhNIJ9dBMa3/",
+  "published_at": "2026-12-21T09:12:37Z"
 }
