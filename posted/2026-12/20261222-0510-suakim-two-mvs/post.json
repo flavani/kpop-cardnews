@@ -29,8 +29,19 @@
     "ab14b87b8a21",
     "5b5d2d28975d"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1845014635967563",
+    "title": "Show It To Me",
+    "display_artist": "Kiri T"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18122342912171440",
+  "permalink": "https://www.instagram.com/reel/DhOoZbbAh7g/",
+  "published_at": "2026-12-21T23:13:45Z"
 }
