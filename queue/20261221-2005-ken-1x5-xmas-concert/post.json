@@ -1,0 +1,55 @@
+{
+  "id": "20261221-2005-ken-1x5-xmas-concert",
+  "created_at": "2026-12-21T11:05:00Z",
+  "news_key": "vixx-ken-christmas-concert-1x5-all-of-me-xscala-dec24-25",
+  "group": "VIXX",
+  "category": "CONCERT",
+  "headline": "VIXX's KEN hosts Christmas concerts Dec 24–25",
+  "highlight": "KEN",
+  "sub": "'1X5 : ALL OF ME' brings his latest album to the stage",
+  "photo": "https://cdn.topstarnews.net/news/photo/202611/16271969_2082463_2619.jpg",
+  "photo_alternates": [
+    "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202611/1018915_2039692_3128.png",
+    "https://cdn.specialtimes.co.kr/news/photo/202611/483474_471296_1341.png"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: S27M Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Title",
+        "'1X5 : ALL OF ME'"
+      ],
+      [
+        "Dates",
+        "Dec 24–25"
+      ],
+      [
+        "Venue",
+        "XSCALA, Seoul"
+      ],
+      [
+        "Tickets",
+        "Melon Ticket"
+      ]
+    ]
+  },
+  "source": "Source: S27M Entertainment, via Korean media",
+  "caption": "VIXX's KEN is spending Christmas with fans! 🎄\n\nKEN holds his solo concert '1X5 : ALL OF ME' on Dec 24 and 25 at XSCALA in Seoul. The show shares its name with his kit album '1X5' (title track 'Higher Now'), released Nov 17, and promises warm ballads and holiday stages. Tickets are on Melon Ticket.\n\n📌 Source: S27M Entertainment (via Korean media)\n#VIXX #KEN #빅스 #1X5 #ALLOFME #kpopconcert #kpop #kpopnews",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16271969",
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1018915",
+    "https://m.news.nate.com/view/20261221n24414"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "Higher Now",
+    "artist": "KEN"
+  },
+  "candidate_ids": [
+    "766662236a14"
+  ],
+  "status": "draft"
+}
