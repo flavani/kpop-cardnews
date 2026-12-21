@@ -49,8 +49,19 @@
   "candidate_ids": [
     "2db3dec2c3d4"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "943652184067967",
+    "title": "City Of Gardens",
+    "display_artist": "Dhruv Goel"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18105375080426619",
+  "permalink": "https://www.instagram.com/reel/DhOhZgLN1qj/",
+  "published_at": "2026-12-21T22:12:29Z"
 }
