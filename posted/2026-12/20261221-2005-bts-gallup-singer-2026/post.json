@@ -65,8 +65,19 @@
     "7b66dc721102",
     "92aa894331ad"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1048747183119034",
+    "title": "Underground",
+    "display_artist": "Sam Marshall"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18138779071777014",
+  "permalink": "https://www.instagram.com/reel/DhNVaaHAkiI/",
+  "published_at": "2026-12-21T11:08:26Z"
 }
