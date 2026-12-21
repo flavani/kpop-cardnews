@@ -1,0 +1,56 @@
+{
+  "id": "20261222-0510-idntt-juho-departure",
+  "created_at": "2026-12-21T20:06:10Z",
+  "news_key": "idntt-juho-departure-modhaus-official-dec22",
+  "group": "idntt",
+  "category": "OFFICIAL",
+  "headline": "idntt's JuHo leaves the group, MODHAUS confirms",
+  "highlight": "idntt",
+  "sub": "Agency cites differing directions after long talks",
+  "photo": "https://cdn.frame-less.co.kr/news/photo/202612/6622_17738_1532.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16306367_2123857_552.jpg",
+    "https://cdn.topstarnews.net/news/photo/202612/16306367_2123856_549.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: MODHAUS",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Announced",
+        "Dec 22, idntt official X"
+      ],
+      [
+        "Reason",
+        "Different future directions"
+      ],
+      [
+        "Decision",
+        "Mutual agreement"
+      ],
+      [
+        "Debut",
+        "Aug 2025, ~1 yr 4 mo ago"
+      ]
+    ]
+  },
+  "source": "Source: Official notice from MODHAUS",
+  "caption": "JuHo is leaving idntt, MODHAUS announced on Dec 22.\n\nIn a notice on idntt's official X account, the agency said it had held long talks with JuHo about his future and found their directions differed, so both sides agreed to end his activities with the group. MODHAUS said it will support idntt and JuHo's new start. In a handwritten letter, JuHo told fans: \"Wherever I am, my sincerity toward music won't change. Thank you, and I truly love you.\"\n\n📌 Source: MODHAUS official notice (via Korean media)\n#idntt #아이덴티티 #JuHo #MODHAUS #kpop #kpopnews",
+  "sources": [
+    "https://www.frame-less.co.kr/news/articleView.html?idxno=6622",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16306367",
+    "https://www.soompi.com/article/1899161wpp/idntt-announces-juhos-departure-from-group"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 4,
+  "song": {
+    "title": "Kids Return",
+    "artist": "idntt"
+  },
+  "candidate_ids": [
+    "763e62464154",
+    "9ca67789bbe8"
+  ],
+  "status": "draft"
+}

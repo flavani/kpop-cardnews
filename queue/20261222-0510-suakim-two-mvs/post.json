@@ -1,0 +1,33 @@
+{
+  "id": "20261222-0510-suakim-two-mvs",
+  "created_at": "2026-12-21T20:06:10Z",
+  "news_key": "suakim-bourbon-taste-red-socks-are-missing-mv-dec21",
+  "group": "SuaKim",
+  "category": "MV",
+  "headline": "SuaKim drops 'Bourbon Taste' and 'Red Socks Are Missing' MVs",
+  "highlight": "SuaKim",
+  "sub": "Both videos premiered on 1theK on Dec 21",
+  "photo": "https://i.ytimg.com/vi/0mIoEIo6QD4/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/1NORmzFId0s/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: 1theK",
+  "source": "Source: 1theK official YouTube",
+  "caption": "SuaKim (김수아) has released music videos for two songs, 'Bourbon Taste' and 'Red Socks Are Missing'.\n\nBoth MVs premiered on Dec 21 on 1theK's official YouTube channel.\n\n📌 Source: 1theK official YouTube\n#SuaKim #김수아 #BourbonTaste #RedSocksAreMissing #newmusic #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=0mIoEIo6QD4",
+    "https://www.youtube.com/watch?v=1NORmzFId0s"
+  ],
+  "sensitivity": "normal",
+  "hook": 1,
+  "song": {
+    "title": "Bourbon Taste",
+    "artist": "SuaKim"
+  },
+  "candidate_ids": [
+    "ab14b87b8a21",
+    "5b5d2d28975d"
+  ],
+  "status": "draft"
+}
