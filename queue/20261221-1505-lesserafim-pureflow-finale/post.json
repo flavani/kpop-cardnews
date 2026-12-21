@@ -6,7 +6,7 @@
   "headline": "LE SSERAFIM wrap 'PUREFLOW' tour at Kyocera Dome",
   "highlight": "LE SSERAFIM",
   "sub": "35 shows in 24 cities drew about 320,000 fans in 5 months",
-  "photo": "https://img.sportsworldi.com/content/image/2026/12/21/20261221503573.jpg",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16305596_2122766_4139.jpg",
   "photo_alternates": [
     "https://cdn.topstarnews.net/news/photo/202612/16305596_2122766_4139.jpg",
     "https://cdn.topstarnews.net/news/photo/202612/16305596_2122767_4145.jpg"
@@ -59,5 +59,8 @@
     "bacd97a55ec0"
   ],
   "created_at": "2026-12-21T06:05:00Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }

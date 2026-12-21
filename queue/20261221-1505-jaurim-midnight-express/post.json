@@ -6,7 +6,7 @@
   "headline": "JAURIM close Seoul run of 'MIDNIGHT EXPRESS' tour",
   "highlight": "JAURIM",
   "sub": "Three nights at Olympic Hall packed 29 years of hits",
-  "photo": "https://cdn.gukjenews.com/news/photo/202610/3735012_3914101_5718.png",
+  "photo": "https://cdn.jnilbo.com/news/photo/202612/90000095612_635617_2113.png",
   "photo_alternates": [
     "https://cdn.jnilbo.com/news/photo/202612/90000095612_635617_2113.png",
     "https://cdn.gukjenews.com/news/photo/202610/3735012_3914094_5442.png"
@@ -51,5 +51,8 @@
     "0669e16eb650"
   ],
   "created_at": "2026-12-21T06:05:00Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

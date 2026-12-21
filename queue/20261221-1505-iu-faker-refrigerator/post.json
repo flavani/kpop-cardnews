@@ -47,5 +47,8 @@
     "3e12cc27410e"
   ],
   "created_at": "2026-12-21T06:05:00Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
