@@ -51,8 +51,19 @@
   "candidate_ids": [
     "766662236a14"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "25721787387518556",
+    "title": "Ascend",
+    "display_artist": "LAVLO"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17959660461039769",
+  "permalink": "https://www.instagram.com/reel/DhNcbHSviPB/",
+  "published_at": "2026-12-21T12:09:51Z"
 }
