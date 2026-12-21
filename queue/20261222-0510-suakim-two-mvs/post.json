@@ -29,5 +29,8 @@
     "ab14b87b8a21",
     "5b5d2d28975d"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }

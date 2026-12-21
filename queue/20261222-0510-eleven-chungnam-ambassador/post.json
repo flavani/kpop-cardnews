@@ -7,7 +7,7 @@
   "headline": "Girl group Eleven named Chungnam goodwill ambassadors",
   "highlight": "Eleven",
   "sub": "Appointed with samul nori master Kim Duk-soo",
-  "photo": "https://www.timenews.co.kr/files/news_article_images/202612/1801437_20261221150201-98978.720px.jpg",
+  "photo": "https://pub-4d1c22b28ee34491bdfa41946abae201.r2.dev/img/2026/12/f0fe6859-3385-47a0-b6be-131fe6df30de.jpg",
   "photo_alternates": [
     "https://pub-4d1c22b28ee34491bdfa41946abae201.r2.dev/img/2026/12/f0fe6859-3385-47a0-b6be-131fe6df30de.jpg"
   ],
@@ -42,5 +42,8 @@
   "candidate_ids": [
     "9420d9622e8a"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
