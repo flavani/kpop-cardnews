@@ -42,8 +42,19 @@
   "candidate_ids": [
     "9420d9622e8a"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "589255880851305",
+    "title": "Smile",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18115454237242171",
+  "permalink": "https://www.instagram.com/reel/DhOTRqDxBsc/",
+  "published_at": "2026-12-21T20:09:02Z"
 }
