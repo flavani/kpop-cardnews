@@ -1,1 +1,34 @@
-{"requested": "2026-11-23T15:34:12Z", "probe_queries": ["kpop"], "dirs": ["posted/2026-11/20261123-0510-iu-2027-world-tour", "posted/2026-11/20261123-1025-ateez-bb200-4th-no1"]}
+{
+ "requested": "2026-12-21T07:25:00Z",
+ "probe_only": true,
+ "probe_queries": [
+  "upbeat pop",
+  "dance pop",
+  "kpop",
+  "k-pop dance",
+  "electropop",
+  "synth pop",
+  "happy",
+  "feel good",
+  "energetic",
+  "summer",
+  "party",
+  "funky",
+  "future bass",
+  "edm",
+  "bright",
+  "groovy",
+  "catchy",
+  "girl group",
+  "boy band",
+  "hype",
+  "fun",
+  "confident",
+  "city pop",
+  "tropical house"
+ ],
+ "dirs": [
+  "posted/2026-12/20261221-1505-iu-faker-refrigerator",
+  "posted/2026-12/20261221-1505-jaurim-midnight-express"
+ ]
+}
