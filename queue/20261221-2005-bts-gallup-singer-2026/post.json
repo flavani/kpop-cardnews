@@ -65,5 +65,8 @@
     "7b66dc721102",
     "92aa894331ad"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
