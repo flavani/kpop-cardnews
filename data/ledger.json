@@ -1,2397 +1,2449 @@
 {
- "last_run": "2026-12-20T20:11:00Z",
- "processed": {
-  "b9aa0c7bb17f": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "20261214-1015-bts-japan-national-stadium-7"
-  },
-  "03fcfbd553d8": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "20261214-1015-mbc-gayo-2026-lineup"
-  },
-  "c3b4a18559c9": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "20261214-1015-brand-new-music-yearend-single"
-  },
-  "dfad67406fd8": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "20261214-1015-hanchaemin-nightday-teaser"
-  },
-  "0127146c47d8": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:excluded"
-  },
-  "8a50b22dd921": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:excluded"
-  },
-  "1fbcc8f38fe2": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:excluded"
-  },
-  "4d3c0a7dcaaf": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e20eac4a462c": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6a1ade64ed60": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5ee03c3d000c": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f26925f741fb": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "c4dbbe215900": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "034ddce49f7c": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d3fc66e90b25": {
-   "at": "2026-12-14T01:15:00Z",
-   "result": "skip:duplicate"
-  },
-  "6d2cdfa0d7db": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "20261214-1520-cortis-variety-breakout"
-  },
-  "66cecb50bda9": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "20261214-1520-wayv-shanghai-3rd-year"
-  },
-  "394ee8226a75": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "20261214-1520-rescene-concert-soldout-extra"
-  },
-  "eb3d4f0b9b41": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "20261214-1520-voidtag-predebut-single"
-  },
-  "55c9cc965760": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "9d2b96f243c4": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "3b171cd82f7d": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "e10af86f0117": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "3e3b80c29351": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "1c0213f2402c": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "90845f0e107e": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "a4ea4c6b845f": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "e5a5a641aab4": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "fda8a39dc009": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "a286c8feaa28": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "1e727e65dc0d": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "ebf0905d8aa0": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "f2d2843f86a6": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "c7c912e0193a": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "aa7225fcbe2c": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "42bf7447409b": {
-   "at": "2026-12-14T06:06:33Z",
-   "result": "skip:not-kpop"
-  },
-  "546368fc4b50": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "20261214-2005-kickflip-first-tour"
-  },
-  "c3b702bc061d": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "20261214-2005-kickflip-first-tour"
-  },
-  "b9f1f6283e3d": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "20261214-2005-jimin-set-me-free-500m"
-  },
-  "f4dd9aa4aee7": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "8ef354a75ba4": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "060bff0191b5": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "5636e2a65cfa": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "53df767cb90e": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "71386e46fb49": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "760fddc312a2": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "b44184eed90c": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "35951cc2189e": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "36616617c22f": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "022f00dc6fa0": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "e27a64d6538d": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "a9c5603f1e35": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "df1b6a21fd2f": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "cfee3d4b5c49": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "8cc2b30787c4": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:not-kpop"
-  },
-  "93d7dcb81c8d": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "418c9f56332f": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "08c604ea75b1": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "54bce7aedf56": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "ed093818f0c9": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:duplicate"
-  },
-  "bc69cffb3521": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "a52ec8af9294": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "0446cc728b3f": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "6605cbac1928": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "46e7d23609df": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "f5aa5f4c5aa3": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "8b0d1f05b9fe": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "2ee159cd8b9d": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "f75420a12287": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "ac6e1ecf5ec3": {
-   "at": "2026-12-14T11:05:40Z",
-   "result": "skip:excluded"
-  },
-  "edd412b8669f": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
-  },
-  "e1b44289559b": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
-  },
-  "efee0e8e517b": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
-  },
-  "b291f5c7d1d3": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-lightsum-showkpop-first-win"
-  },
-  "007abada9c19": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-lightsum-showkpop-first-win"
-  },
-  "35b67cb5e3c1": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-jyp-edm-day-2026"
-  },
-  "58e3ab7241d3": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "20261215-0011-leejuck-sydney-concert"
-  },
-  "782bd7efef55": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "3a81b2030732": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "d8d0a9158c42": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "430c5be5feb9": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "572beeebba0d": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "efe3afb550fd": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "5074e3f482e5": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "52b52ea1421a": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "6bc1938b2059": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "a8b985146f99": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "96af7570e621": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "a91178397c2d": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "1afb4cdb1355": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "d8a212b2790d": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "c9568be17b0e": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "0671e8463de4": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "d0c0c5da7b15": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "2af92481400e": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:excluded"
-  },
-  "2b59820c147b": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "22f18cb0d973": {
-   "at": "2026-12-14T15:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d8a086106aac": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "f9340659c5f4": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:excluded"
-  },
-  "a250a51921ee": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:excluded"
-  },
-  "694fd19749de": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:excluded"
-  },
-  "d34544891329": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:excluded"
-  },
-  "35bc5600cf84": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:duplicate"
-  },
-  "84869ad54057": {
-   "at": "2026-12-14T20:04:11Z",
-   "result": "skip:excluded"
-  },
-  "7aa3cbb5b2c9": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "ca9dddf29a3b": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "6a43404f5771": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "67b1013f3041": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "567bd3a5bdff": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "b8d60779cdb3": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "0c0cb2615800": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "skip:not-kpop"
-  },
-  "b08335908ca0": {
-   "at": "2026-12-15T01:05:12Z",
-   "result": "20261215-1005-leejunho-lightstick"
-  },
-  "97c0769e62f6": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "20261215-1505-newjeans-ditto-1b-spotify"
-  },
-  "e5b32a9c0540": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "20261215-1506-atrp-new-girl-group-jan"
-  },
-  "4b23a9e0587c": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "a982196cebdd": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "ca80d17c6b8e": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cc9d06264126": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bdb090179dbf": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0cf794aae974": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "296c2102d8eb": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3dcaff72f434": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5ae69c8cfce2": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7aea9638fb03": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "585c056ecfc0": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "91042bf1f98f": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "90d654845314": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e7cca03d6882": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:excluded"
-  },
-  "cfd456452246": {
-   "at": "2026-12-15T06:05:00Z",
-   "result": "skip:excluded"
-  },
-  "bfb8dcf6bfae": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "e7b453493a7b": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7774c5561654": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f6f9278fa818": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "54a1e137ed50": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d1dd0bf0b881": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "090c07c5dbd5": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "c118eb9f6530": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "148ca23b5867": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "25d827f33b31": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "a75e0c6e6d75": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "6b314835c73a": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "395bcc5b27dc": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "2068b7d9c03f": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "2dcc6b4eaf55": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "332faf2494bc": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "7eb2f97cc93c": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "978d5febd75a": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "fe5bccdb778f": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7a5577a655e9": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "94d8f497d65a": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a0ef77a95787": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a00cca70a9eb": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "18d1aac93d89": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3ce48e4dfc32": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0a93c85d5355": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7783f98aca44": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1aec9b8ae45b": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0596e43697a4": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "20261215-2005-lisa-lloud-legal-action"
-  },
-  "3ec2774fccfa": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "20261215-2005-hrs-get-it-beauty-2027"
-  },
-  "ffa240872e45": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "20261215-2005-ryujin-teen-cop-stills"
-  },
-  "1ea225a8731c": {
-   "at": "2026-12-15T11:05:00Z",
-   "result": "20261215-2005-solji-aiya"
-  },
-  "d6e89e9918df": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "20261216-0005-straykids-irreplaceable-teaser"
-  },
-  "dde38c22af31": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "20261216-0005-cravity-idol1n2d-xmas"
-  },
-  "9e9720908063": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:excluded"
-  },
-  "20625a90cadc": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:excluded"
-  },
-  "af87138eb965": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:not-kpop"
-  },
-  "53d0d33b27a6": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:not-kpop"
-  },
-  "3200fcce8550": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "20261216-0505-enhypen-hot100-debut"
-  },
-  "688d1122ec57": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "20261216-0505-scoups-card-boardgame-show"
-  },
-  "4a1bb43d6766": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "20261216-0505-slowly-beautiful-farewell-mv"
-  },
-  "a1e278ce43c1": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0ea0ea482c18": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "4fa5abb5405d": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f274451e78b5": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5bd1e360d620": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "93cf82d9bdba": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "3025141706b5": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "7a4187e10fa1": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "2183b331a139": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "c2eaf5747173": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "f0b16139397d": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "9c3b9bed5c28": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "80bad2653914": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "f12dbdb8c312": {
-   "at": "2026-12-15T20:10:00Z",
-   "result": "skip:excluded"
-  },
-  "0f52a9e30c25": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "20261216-1005-katseye-animal-pop-airplay-top3"
-  },
-  "0d6f8c3217e4": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "20261216-1005-jeonsomi-seodaemun-ambassador"
-  },
-  "5b329fb7c1cd": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "20261216-1005-mcthemax-ripples-piece1"
-  },
-  "b48b7c05413d": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "20261216-1005-nflying-kimjaehyun-impostor-warning"
-  },
-  "44b1c3fb84a7": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "4e466c58e5da": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:excluded"
-  },
-  "fca99bbad854": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6a565c260056": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "21222d5f53d9": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "437c160b1537": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1f7774a111ee": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e00b53a69546": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "76d42a5ba417": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e649336b96ac": {
-   "at": "2026-12-16T01:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d7978b721e1e": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "20261216-1505-bigbang-tokyodome-165k"
-  },
-  "6e1df0af3b76": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:duplicate"
-  },
-  "eb80a409ed9a": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:duplicate"
-  },
-  "c047bc038e47": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "8c27bc05e4d2": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "952a49b9fd8d": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:unverified"
-  },
-  "b563a4722a64": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "9cbc7bf67e08": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "8766c73b8801": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:excluded"
-  },
-  "dd8340918036": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "95923b5486eb": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ebee86a1faa4": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7ca885788311": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e22170bd8bab": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1c2cd0c9de65": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "00ef18ce4b6d": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e27019e7bc92": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "189a06d05f75": {
-   "at": "2026-12-16T06:10:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7aea43f0e842": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-codekunst-jungkook-dss-no1"
-  },
-  "7fa05617fe67": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-jimin-chungnam-scholarship"
-  },
-  "93c566b95c27": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-idle-cube-ai-fake-legal"
-  },
-  "ac2891d6422b": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-yooksungjae-ninetosix-ost"
-  },
-  "994fa3739958": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ff3c6ed453a2": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "93189e468ddc": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cca4750b2190": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5ce427d288cd": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2930ca157b36": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1ab20c22b75e": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f7f5f1ef03b3": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "77d0a5f1b158": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5ed9243699b3": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8c0e29e21fab": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "69785dbe3685": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "834e1a314aa3": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d5060168007a": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e5e42af446e0": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "59e51c9f1dab": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "cf58099ca1e5": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "97863b052bf9": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "a241aaad7baa": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "b45bcd88849d": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "0e4fb58d422e": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "bf48207e64cc": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "5076954247d9": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
-  },
-  "1c04a6e49b78": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
-  },
-  "8121feafee55": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
-  },
-  "70073bca9ba0": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-kangta-jungyumi-agency-statement"
-  },
-  "8e866d0e25a3": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-mcmong-wedding-jan"
-  },
-  "1aa2aa6f065c": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-mcmong-wedding-jan"
-  },
-  "ad44ee07c058": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-mcmong-wedding-jan"
-  },
-  "8752666506af": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-kimjongkook-parkwon-maeummun"
-  },
-  "6d92edc98874": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "296e4d8ef1ce": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "aea4483ad922": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:not-kpop"
-  },
-  "fbaef176baf0": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:not-kpop"
-  },
-  "cff4bf691731": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:excluded"
-  },
-  "235a7249b7d7": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:excluded"
-  },
-  "d5e460df4eef": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "e7e1053eb417": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "0328a585636c": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "c7862e2cee8f": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "20261217-0505-bestie-dahye-surgery-rumors"
-  },
-  "8e224333318d": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cfd162c7a0f4": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "203b4f7e3fb0": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "871278c9f503": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "32d91b0ff2e4": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "03284e85c6b5": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "846e6363b56d": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a272765af1bb": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d28a4e822620": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "6f117f2bdc4d": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "cfbd35e9b253": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "305060f25d50": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "0b9ee5a4e811": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "0067a21be6bc": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "29c846316b3e": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3800988f6098": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "2e5b05f02c61": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7b99a2e5ff57": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "104b7efbea60": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "cd70e13bbd9f": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "76dc34267675": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "f56f942122b0": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "294c45edfa3d": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "6798b676cec0": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "3ff99d2f08cf": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "bfde5eb51d67": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "44af1ee2c514": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:excluded"
-  },
-  "30a0dd8204a5": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "fd32e33eeacb": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "ed5bd58c4719": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:excluded"
-  },
-  "711ba9a3b361": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-straykids-skz-replay-pt2"
-  },
-  "c2ad0336d679": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-taeyong-tytrack2-tour"
-  },
-  "9a2d38bdd71f": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-miyeon-first-fancon"
-  },
-  "3428efd4e3cf": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-baejinyoung-26"
-  },
-  "5894767775b6": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "be7169ab529d": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "5b0b947c997c": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "40ec9a2f6141": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "813f81b60956": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "5a8bc606fe52": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "09e3ef0d5bdc": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "7ecaa8b99f80": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "2a99af64f75d": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "8113e7518937": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "a79c2b3822ec": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "8c9b5e646cf3": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "04dccab5b6a9": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "2313f0d6d26a": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "496fe698b015": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-bts-arirang-singapore"
-  },
-  "9ad94b6f3a02": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-dean-222"
-  },
-  "6ec3b1e47e3e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
-  },
-  "b4d434ac75ff": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
-  },
-  "dd88939b15ba": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-doc-boiler"
-  },
-  "5073b9318a4d": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "2a6444cfdcfd": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "2302bd4fde6a": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "0ce91d80a544": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "326edd2faf01": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "cceb7d00e167": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "e26d52928c88": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "aa3353fa7a9a": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "71573407270f": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "425fa7ff102b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "f35909dfe625": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "32d99212842b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "141c61d3e22d": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "29a29fb204b7": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "6d3a84126df1": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "10616ba2319c": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "017582896784": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "73e18c50d1bf": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "75fccf8dc9c1": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "0591cba8e773": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "27d4a8844998": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "096016db2134": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "504c5cf6b4f6": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "7d5672e59b2e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "30ca2311d73b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "a53720976297": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "4b3122cf55ae": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "c3dff8ace70e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "f26a3ffc2d5b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "eaf3cfcec3b8": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "4dbcb835fb8f": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "1c0898eb8e7f": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "d7615fd1ca1e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "66026901a465": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "08035a65611b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "a3af3afdb83a": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "b40db10eeac1": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "f3b4d56983d2": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "6ee1ca5ad245": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "20261218-0005-kimsungkyu-break-the-silence"
-  },
-  "4bb504f84cab": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "20261218-0005-mark-lee-seasons-1999-band"
-  },
-  "2ef167d06e39": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "20261218-0005-kpop-idol-encyclopedia"
-  },
-  "5b304be0819c": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:excluded"
-  },
-  "5ad58d0bcd8f": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:excluded"
-  },
-  "91dc8f306161": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "8e4fb50f30f7": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "29754487ba2a": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "1a1f562564ef": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "0c26e42a3c85": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "20261218-0505-coii-bluff"
-  },
-  "2a4f4404f133": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:not-kpop"
-  },
-  "af304ebd1fd6": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:not-kpop"
-  },
-  "7b497e60f344": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:not-kpop"
-  },
-  "b50026b74a6e": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:not-kpop"
-  },
-  "ea730d7c578c": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:excluded"
-  },
-  "5ba8e07bbb4c": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:excluded"
-  },
-  "15f80724be67": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:excluded"
-  },
-  "8ffaa5dfa327": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:excluded"
-  },
-  "477b27a700b1": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:not-kpop"
-  },
-  "b1db48578ad8": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:not-kpop"
-  },
-  "ca17e6f80240": {
-   "at": "2026-12-17T20:04:55Z",
-   "result": "skip:unverified"
-  },
-  "ec97b39c3d94": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "20261218-1005-evan-snuh-childrens-hospital"
-  },
-  "5c3b3a048329": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "20261218-1005-wego6-1004-goguma-remix"
-  },
-  "80c81d30da6e": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "20261218-1005-ahnsolhee-wish-i-could-hold-you"
-  },
-  "dbdc3047622d": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "ed61de3c00e1": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "d895c079d17f": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "4a3dafce52e3": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "b3893c81a1cd": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "ab31e4e0a622": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "137363e9d6c6": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "5c163b0ffadb": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:excluded"
-  },
-  "67b1a4b72d9d": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "20261218-1505-newjeans-ador-legal-action"
-  },
-  "c85ec8ab9f7b": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "20261218-1505-leesooman-kbs-gayo-a2o"
-  },
-  "51e5b25ee919": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "20261218-1505-joowoojae-my-seat"
-  },
-  "e22fd459fefd": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "20261218-1505-hybejapan-band-audition"
-  },
-  "85d47d71ddcd": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "2299580cae41": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "da17e29359aa": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "67b8f307699d": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "a04398bffce1": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "c6c54640ab2c": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "1d5243c6643c": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "f896ef76c46a": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "9576f71a7762": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:not-kpop"
-  },
-  "58e080fa35e7": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:excluded"
-  },
-  "e8a1c8484ea7": {
-   "at": "2026-12-18T06:06:15Z",
-   "result": "skip:excluded"
-  },
-  "ee74a4ac0474": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-music-core-japan-2027-lineup"
-  },
-  "a0e8004e2dba": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-kpop-album-sales-100m"
-  },
-  "32725a363721": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-kimchaewon-minami-leemujin-service"
-  },
-  "c0436a34e297": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-leesora-remake-part1"
-  },
-  "daae4f37c7a6": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "32fee5d03884": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "491bc6c41735": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "f0c9f793ce62": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "583f96e89762": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "72d4f297f4b7": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cb49128cec46": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "23c3039714a2": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0f410b80436b": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b4c882d380dc": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "83202017cda9": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3604e15e1f3e": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7971ddb1b440": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a227ebc9880d": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "179d4f1aaafb": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "72ffd9a363d1": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4f20de8a8f4a": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "295251328b6e": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "69f54f9a1a24": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "fc7cf800adb3": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "d976f4d29e9e": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "7aab8a592ad1": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4dc3402a7c1b": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-bestie-music-bank-first-win"
-  },
-  "e47a5941e240": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-bestie-music-bank-first-win"
-  },
-  "1c11d6141de5": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-cl-kbs-song-festival-finale"
-  },
-  "45b804bb6522": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-cl-kbs-song-festival-finale"
-  },
-  "09b5ace8e059": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-cl-kbs-song-festival-finale"
-  },
-  "23fda41c745a": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-jinyoung-eulatchacha-drama"
-  },
-  "9f3a6418ac78": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-kimayeon-debut-tell-me"
-  },
-  "494ea4117947": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "521e59a34155": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "21822e8cd6fd": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "8d05d084163c": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "db9926d144a2": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "34575e162bff": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "58f76c7264ab": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f53395c97970": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f4bbe5d2c517": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "538e1aaea38b": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "252f7fa6f780": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "5c6121002cfb": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "e7ca38075c48": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4a27d57af5e7": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "9a70e7b55346": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "dcc4dca74c6f": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "72d06a35309b": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "8e3fbbd3ec09": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "2b753714cf46": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "1d1800023a57": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "55e3a2c833af": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "15695548df67": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "90bd03cd5c1a": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2809978ca98c": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:not-kpop"
-  },
-  "4125500f3a43": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:excluded"
-  },
-  "e8ce1e8e9a32": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "f05fc3a5b9d1": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:excluded"
-  },
-  "c7965201eed3": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:not-kpop"
-  },
-  "7a8186828e85": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:excluded"
-  },
-  "d609897668b5": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:not-kpop"
-  },
-  "642472de88b9": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "fc48a50b336d": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "0f99678c80fe": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "0684b5b2b166": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "34f44a4c21fd": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "2f2ba7f22903": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "674e6900e11b": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "7846ac0dd4fc": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "d2540cce4900": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "22d33b4901bc": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "86059c86afe6": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "c6a40271b614": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "87a0edf32fca": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "18f2651232d6": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "b7a9db7b77d0": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "39a2d416df98": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "11bf60f3ccaf": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "8656bf5be647": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "26e75b2c6e55": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "c24c4d3015d0": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "7ed728b7bef0": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "6149874fa3fb": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "79cf19f15702": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "f03fcb3e80ca": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "00319abcbf84": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "d14ef25acf92": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "59cbbbd67c9f": {
-   "at": "2026-12-18T20:12:36Z",
-   "result": "skip:duplicate"
-  },
-  "056245420738": {
-   "at": "2026-12-19T01:04:13Z",
-   "result": "skip:not-kpop"
-  },
-  "55bb1b5be434": {
-   "at": "2026-12-19T01:04:13Z",
-   "result": "skip:not-kpop"
-  },
-  "32f194df6d02": {
-   "at": "2026-12-19T01:04:13Z",
-   "result": "skip:not-kpop"
-  },
-  "28b43aa4791b": {
-   "at": "2026-12-19T01:04:13Z",
-   "result": "skip:excluded"
-  },
-  "87d167fc5075": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "20261219-1506-bts-arirang-nme-34"
-  },
-  "8c245e98be27": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "20261219-1506-jimin-brand-rep-dec"
-  },
-  "6c32bae36886": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "20261219-1506-rescene-woni-fansign-health"
-  },
-  "be1df847515d": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "f01fec91e4e0": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:excluded"
-  },
-  "36120e77e244": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "ef136fe4b284": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "020d2e2b0272": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "74bfd353ca27": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "3c9d07c17688": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "e594c529aff6": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "720c8676c0de": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "cc76134a3389": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:not-kpop"
-  },
-  "984ff693e2dc": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "9b1bd6cc1397": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "43230e66317b": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "2a8c2b5cd1c4": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "49b48fa9592a": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "53102d3ea5c2": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "6aca326f2978": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "32e04adaf65a": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "3730a61d33c6": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "08a230736d9c": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "7ce649fcccc0": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "35cb25cbafb1": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "e75a3f1dc090": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "1420009d7694": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "8429344ecc03": {
-   "at": "2026-12-19T06:06:11Z",
-   "result": "skip:duplicate"
-  },
-  "dfe47e470ab0": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "20261219-2005-bts-jacky-liang-tribute"
-  },
-  "3920e08b5649": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:excluded"
-  },
-  "0245c2192026": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:excluded"
-  },
-  "ff06a0d392ac": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "1363ad675c01": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "13fcb48d0e54": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "39c2962b89ff": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "b48e14f59526": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "96b290c94ff0": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "55a8b77d550d": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "00437abd8d5d": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "8e620c6287c0": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "2ac2f0a54e63": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "30aa4776e574": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "448bb0b87474": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "8a64e0c7c65a": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "85589e1882e5": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "cc179aa219c8": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "2c036e5a3630": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "8b64058f9bb4": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:not-kpop"
-  },
-  "d7256c6cf781": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "571810527124": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "8aefd02bd2a1": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "129ace69bf7b": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "dc6e7425924d": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "a4ef34376247": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "31a43eef1605": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "1d6bde38eae7": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "ca993e00937c": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "a2ebab032c68": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "1a99a87d06c0": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "08d737882c30": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "a99cb03110ba": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "fe885e727f00": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "f8ea5b2abc89": {
-   "at": "2026-12-19T11:05:08Z",
-   "result": "skip:duplicate"
-  },
-  "69a296071d85": {
-   "at": "2026-12-19T15:04:13Z",
-   "result": "skip:excluded"
-  },
-  "bb1794a3066e": {
-   "at": "2026-12-19T15:04:13Z",
-   "result": "skip:not-kpop"
-  },
-  "221171e12b95": {
-   "at": "2026-12-19T15:04:13Z",
-   "result": "skip:duplicate"
-  },
-  "5cf3f127bd0a": {
-   "at": "2026-12-19T20:04:44Z",
-   "result": "skip:excluded"
-  },
-  "4de5cca9d955": {
-   "at": "2026-12-19T20:04:44Z",
-   "result": "skip:excluded"
-  },
-  "30ab9b9b1cfa": {
-   "at": "2026-12-19T20:04:44Z",
-   "result": "skip:excluded"
-  },
-  "259b3f074646": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "9e0cb435c43d": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "b3845608f58f": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "a3817f6265cd": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "3cad010e45c5": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:excluded"
-  },
-  "a2e0c61af02e": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "378daba3a902": {
-   "at": "2026-12-20T01:04:11Z",
-   "result": "skip:not-kpop"
-  },
-  "c3145051804c": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "20261220-1505-woni-brand-rep-dec"
-  },
-  "33b3a96b5a1c": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "20261220-1505-lee-daehwi-fanclub-hwilit"
-  },
-  "0ed7da96e0e4": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "skip:excluded"
-  },
-  "04102cc4aafb": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "skip:not-kpop"
-  },
-  "e4b1ab9a66b0": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "skip:not-kpop"
-  },
-  "3977a5e223e9": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "skip:not-kpop"
-  },
-  "390dce914d66": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "skip:not-kpop"
-  },
-  "9dae15bbf875": {
-   "at": "2026-12-20T06:05:36Z",
-   "result": "skip:not-kpop"
-  },
-  "d6e543c10427": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "20261220-2005-moonbyul-bday-record-1222"
-  },
-  "294fccf96330": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:duplicate"
-  },
-  "cc36c206d3a8": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:duplicate"
-  },
-  "3c66b5a5f6a7": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:not-kpop"
-  },
-  "0d12e009168c": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:not-kpop"
-  },
-  "b0e697fa5fcc": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:not-kpop"
-  },
-  "3a948d910805": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:not-kpop"
-  },
-  "3f0e7219e5ee": {
-   "at": "2026-12-20T11:04:53Z",
-   "result": "skip:not-kpop"
-  },
-  "c58d1b760d49": {
-   "at": "2026-12-20T15:05:00Z",
-   "result": "20261221-0005-gdragon-jung-hyungdon-number"
-  },
-  "c869411620f9": {
-   "at": "2026-12-20T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d5a041511e30": {
-   "at": "2026-12-20T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ee7cb4c0dee7": {
-   "at": "2026-12-20T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "6e92a147297d": {
-   "at": "2026-12-20T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "c06e6eaa608d": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "20261221-0510-zb1-fine-control-trailer"
-  },
-  "af77fb9e4442": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "20261221-0510-txt-world-albums-3wk"
-  },
-  "d569e0fca108": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "20261221-0510-onf-nocturne-trailer"
-  },
-  "f3c744609cb3": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "20261221-0510-bestie-amazing-saturday"
-  },
-  "f37951e0ab2f": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "bb786034f692": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d06bb196e264": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e58ff0ba08a4": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "skip:excluded"
-  },
-  "f5bff4e843e3": {
-   "at": "2026-12-20T20:11:00Z",
-   "result": "skip:excluded"
+  "last_run": "2026-12-21T01:11:00Z",
+  "processed": {
+    "b9aa0c7bb17f": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "20261214-1015-bts-japan-national-stadium-7"
+    },
+    "03fcfbd553d8": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "20261214-1015-mbc-gayo-2026-lineup"
+    },
+    "c3b4a18559c9": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "20261214-1015-brand-new-music-yearend-single"
+    },
+    "dfad67406fd8": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "20261214-1015-hanchaemin-nightday-teaser"
+    },
+    "0127146c47d8": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:excluded"
+    },
+    "8a50b22dd921": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:excluded"
+    },
+    "1fbcc8f38fe2": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:excluded"
+    },
+    "4d3c0a7dcaaf": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e20eac4a462c": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "6a1ade64ed60": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "5ee03c3d000c": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "f26925f741fb": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "c4dbbe215900": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "034ddce49f7c": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:not-kpop"
+    },
+    "d3fc66e90b25": {
+      "at": "2026-12-14T01:15:00Z",
+      "result": "skip:duplicate"
+    },
+    "6d2cdfa0d7db": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "20261214-1520-cortis-variety-breakout"
+    },
+    "66cecb50bda9": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "20261214-1520-wayv-shanghai-3rd-year"
+    },
+    "394ee8226a75": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "20261214-1520-rescene-concert-soldout-extra"
+    },
+    "eb3d4f0b9b41": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "20261214-1520-voidtag-predebut-single"
+    },
+    "55c9cc965760": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "9d2b96f243c4": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "3b171cd82f7d": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "e10af86f0117": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "3e3b80c29351": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "1c0213f2402c": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "90845f0e107e": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "a4ea4c6b845f": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "e5a5a641aab4": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "fda8a39dc009": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "a286c8feaa28": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "1e727e65dc0d": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "ebf0905d8aa0": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "f2d2843f86a6": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "c7c912e0193a": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "aa7225fcbe2c": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "42bf7447409b": {
+      "at": "2026-12-14T06:06:33Z",
+      "result": "skip:not-kpop"
+    },
+    "546368fc4b50": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "20261214-2005-kickflip-first-tour"
+    },
+    "c3b702bc061d": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "20261214-2005-kickflip-first-tour"
+    },
+    "b9f1f6283e3d": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "20261214-2005-jimin-set-me-free-500m"
+    },
+    "f4dd9aa4aee7": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "8ef354a75ba4": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "060bff0191b5": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "5636e2a65cfa": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "53df767cb90e": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "71386e46fb49": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "760fddc312a2": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "b44184eed90c": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "35951cc2189e": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "36616617c22f": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "022f00dc6fa0": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "e27a64d6538d": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "a9c5603f1e35": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "df1b6a21fd2f": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "cfee3d4b5c49": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "8cc2b30787c4": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:not-kpop"
+    },
+    "93d7dcb81c8d": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "418c9f56332f": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "08c604ea75b1": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "54bce7aedf56": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "ed093818f0c9": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:duplicate"
+    },
+    "bc69cffb3521": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "a52ec8af9294": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "0446cc728b3f": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "6605cbac1928": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "46e7d23609df": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "f5aa5f4c5aa3": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "8b0d1f05b9fe": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "2ee159cd8b9d": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "f75420a12287": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "ac6e1ecf5ec3": {
+      "at": "2026-12-14T11:05:40Z",
+      "result": "skip:excluded"
+    },
+    "edd412b8669f": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
+    },
+    "e1b44289559b": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
+    },
+    "efee0e8e517b": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-kimjonghyeon-leehyunjoo-dating"
+    },
+    "b291f5c7d1d3": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-lightsum-showkpop-first-win"
+    },
+    "007abada9c19": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-lightsum-showkpop-first-win"
+    },
+    "35b67cb5e3c1": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-jyp-edm-day-2026"
+    },
+    "58e3ab7241d3": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "20261215-0011-leejuck-sydney-concert"
+    },
+    "782bd7efef55": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "3a81b2030732": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "d8d0a9158c42": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "430c5be5feb9": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "572beeebba0d": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "efe3afb550fd": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "5074e3f482e5": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "52b52ea1421a": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "6bc1938b2059": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "a8b985146f99": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "96af7570e621": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "a91178397c2d": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "1afb4cdb1355": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "d8a212b2790d": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "c9568be17b0e": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "0671e8463de4": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "d0c0c5da7b15": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "2af92481400e": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:excluded"
+    },
+    "2b59820c147b": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "22f18cb0d973": {
+      "at": "2026-12-14T15:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "d8a086106aac": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "f9340659c5f4": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:excluded"
+    },
+    "a250a51921ee": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:excluded"
+    },
+    "694fd19749de": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:excluded"
+    },
+    "d34544891329": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:excluded"
+    },
+    "35bc5600cf84": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:duplicate"
+    },
+    "84869ad54057": {
+      "at": "2026-12-14T20:04:11Z",
+      "result": "skip:excluded"
+    },
+    "7aa3cbb5b2c9": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "ca9dddf29a3b": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "6a43404f5771": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "67b1013f3041": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "567bd3a5bdff": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "b8d60779cdb3": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "0c0cb2615800": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "skip:not-kpop"
+    },
+    "b08335908ca0": {
+      "at": "2026-12-15T01:05:12Z",
+      "result": "20261215-1005-leejunho-lightstick"
+    },
+    "97c0769e62f6": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "20261215-1505-newjeans-ditto-1b-spotify"
+    },
+    "e5b32a9c0540": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "20261215-1506-atrp-new-girl-group-jan"
+    },
+    "4b23a9e0587c": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "a982196cebdd": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "ca80d17c6b8e": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "cc9d06264126": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "bdb090179dbf": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "0cf794aae974": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "296c2102d8eb": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "3dcaff72f434": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "5ae69c8cfce2": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "7aea9638fb03": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "585c056ecfc0": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "91042bf1f98f": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "90d654845314": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e7cca03d6882": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:excluded"
+    },
+    "cfd456452246": {
+      "at": "2026-12-15T06:05:00Z",
+      "result": "skip:excluded"
+    },
+    "bfb8dcf6bfae": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:excluded"
+    },
+    "e7b453493a7b": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:excluded"
+    },
+    "7774c5561654": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:excluded"
+    },
+    "f6f9278fa818": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:excluded"
+    },
+    "54a1e137ed50": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:excluded"
+    },
+    "d1dd0bf0b881": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:excluded"
+    },
+    "090c07c5dbd5": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "c118eb9f6530": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "148ca23b5867": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "25d827f33b31": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "a75e0c6e6d75": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "6b314835c73a": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "395bcc5b27dc": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "2068b7d9c03f": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "2dcc6b4eaf55": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "332faf2494bc": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "7eb2f97cc93c": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "978d5febd75a": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "fe5bccdb778f": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "7a5577a655e9": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "94d8f497d65a": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "a0ef77a95787": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "a00cca70a9eb": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "18d1aac93d89": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "3ce48e4dfc32": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "0a93c85d5355": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "7783f98aca44": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "1aec9b8ae45b": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "0596e43697a4": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "20261215-2005-lisa-lloud-legal-action"
+    },
+    "3ec2774fccfa": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "20261215-2005-hrs-get-it-beauty-2027"
+    },
+    "ffa240872e45": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "20261215-2005-ryujin-teen-cop-stills"
+    },
+    "1ea225a8731c": {
+      "at": "2026-12-15T11:05:00Z",
+      "result": "20261215-2005-solji-aiya"
+    },
+    "d6e89e9918df": {
+      "at": "2026-12-15T15:05:43Z",
+      "result": "20261216-0005-straykids-irreplaceable-teaser"
+    },
+    "dde38c22af31": {
+      "at": "2026-12-15T15:05:43Z",
+      "result": "20261216-0005-cravity-idol1n2d-xmas"
+    },
+    "9e9720908063": {
+      "at": "2026-12-15T15:05:43Z",
+      "result": "skip:excluded"
+    },
+    "20625a90cadc": {
+      "at": "2026-12-15T15:05:43Z",
+      "result": "skip:excluded"
+    },
+    "af87138eb965": {
+      "at": "2026-12-15T15:05:43Z",
+      "result": "skip:not-kpop"
+    },
+    "53d0d33b27a6": {
+      "at": "2026-12-15T15:05:43Z",
+      "result": "skip:not-kpop"
+    },
+    "3200fcce8550": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "20261216-0505-enhypen-hot100-debut"
+    },
+    "688d1122ec57": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "20261216-0505-scoups-card-boardgame-show"
+    },
+    "4a1bb43d6766": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "20261216-0505-slowly-beautiful-farewell-mv"
+    },
+    "a1e278ce43c1": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "0ea0ea482c18": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "4fa5abb5405d": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "f274451e78b5": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "5bd1e360d620": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "93cf82d9bdba": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "3025141706b5": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "7a4187e10fa1": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "2183b331a139": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "c2eaf5747173": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "f0b16139397d": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "9c3b9bed5c28": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "80bad2653914": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "f12dbdb8c312": {
+      "at": "2026-12-15T20:10:00Z",
+      "result": "skip:excluded"
+    },
+    "0f52a9e30c25": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "20261216-1005-katseye-animal-pop-airplay-top3"
+    },
+    "0d6f8c3217e4": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "20261216-1005-jeonsomi-seodaemun-ambassador"
+    },
+    "5b329fb7c1cd": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "20261216-1005-mcthemax-ripples-piece1"
+    },
+    "b48b7c05413d": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "20261216-1005-nflying-kimjaehyun-impostor-warning"
+    },
+    "44b1c3fb84a7": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:duplicate"
+    },
+    "4e466c58e5da": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:excluded"
+    },
+    "fca99bbad854": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "6a565c260056": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "21222d5f53d9": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "437c160b1537": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "1f7774a111ee": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e00b53a69546": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "76d42a5ba417": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e649336b96ac": {
+      "at": "2026-12-16T01:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "d7978b721e1e": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "20261216-1505-bigbang-tokyodome-165k"
+    },
+    "6e1df0af3b76": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:duplicate"
+    },
+    "eb80a409ed9a": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:duplicate"
+    },
+    "c047bc038e47": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:excluded"
+    },
+    "8c27bc05e4d2": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:excluded"
+    },
+    "952a49b9fd8d": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:unverified"
+    },
+    "b563a4722a64": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:excluded"
+    },
+    "9cbc7bf67e08": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:excluded"
+    },
+    "8766c73b8801": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:excluded"
+    },
+    "dd8340918036": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "95923b5486eb": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "ebee86a1faa4": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "7ca885788311": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e22170bd8bab": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "1c2cd0c9de65": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "00ef18ce4b6d": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e27019e7bc92": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "189a06d05f75": {
+      "at": "2026-12-16T06:10:00Z",
+      "result": "skip:not-kpop"
+    },
+    "7aea43f0e842": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "20261216-2020-codekunst-jungkook-dss-no1"
+    },
+    "7fa05617fe67": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "20261216-2020-jimin-chungnam-scholarship"
+    },
+    "93c566b95c27": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "20261216-2020-idle-cube-ai-fake-legal"
+    },
+    "ac2891d6422b": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "20261216-2020-yooksungjae-ninetosix-ost"
+    },
+    "994fa3739958": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "ff3c6ed453a2": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "93189e468ddc": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "cca4750b2190": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "5ce427d288cd": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "2930ca157b36": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "1ab20c22b75e": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "f7f5f1ef03b3": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "77d0a5f1b158": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "5ed9243699b3": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "8c0e29e21fab": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "69785dbe3685": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "834e1a314aa3": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "d5060168007a": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e5e42af446e0": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:not-kpop"
+    },
+    "59e51c9f1dab": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "cf58099ca1e5": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "97863b052bf9": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "a241aaad7baa": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "b45bcd88849d": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "0e4fb58d422e": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "bf48207e64cc": {
+      "at": "2026-12-16T11:20:00Z",
+      "result": "skip:excluded"
+    },
+    "5076954247d9": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
+    },
+    "1c04a6e49b78": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
+    },
+    "8121feafee55": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
+    },
+    "70073bca9ba0": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-kangta-jungyumi-agency-statement"
+    },
+    "8e866d0e25a3": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-mcmong-wedding-jan"
+    },
+    "1aa2aa6f065c": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-mcmong-wedding-jan"
+    },
+    "ad44ee07c058": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-mcmong-wedding-jan"
+    },
+    "8752666506af": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "20261217-0015-kimjongkook-parkwon-maeummun"
+    },
+    "6d92edc98874": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:duplicate"
+    },
+    "296e4d8ef1ce": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:duplicate"
+    },
+    "aea4483ad922": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:not-kpop"
+    },
+    "fbaef176baf0": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:not-kpop"
+    },
+    "cff4bf691731": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:excluded"
+    },
+    "235a7249b7d7": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:excluded"
+    },
+    "d5e460df4eef": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:duplicate"
+    },
+    "e7e1053eb417": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:duplicate"
+    },
+    "0328a585636c": {
+      "at": "2026-12-16T15:06:07Z",
+      "result": "skip:duplicate"
+    },
+    "c7862e2cee8f": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "20261217-0505-bestie-dahye-surgery-rumors"
+    },
+    "8e224333318d": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "cfd162c7a0f4": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "203b4f7e3fb0": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "871278c9f503": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "32d91b0ff2e4": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "03284e85c6b5": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "846e6363b56d": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "a272765af1bb": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "d28a4e822620": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "6f117f2bdc4d": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "cfbd35e9b253": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "305060f25d50": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "0b9ee5a4e811": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "0067a21be6bc": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "29c846316b3e": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "3800988f6098": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "2e5b05f02c61": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "7b99a2e5ff57": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "104b7efbea60": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "cd70e13bbd9f": {
+      "at": "2026-12-16T20:05:00Z",
+      "result": "skip:excluded"
+    },
+    "76dc34267675": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "f56f942122b0": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "294c45edfa3d": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "6798b676cec0": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "3ff99d2f08cf": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "bfde5eb51d67": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "44af1ee2c514": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:excluded"
+    },
+    "30a0dd8204a5": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "fd32e33eeacb": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:not-kpop"
+    },
+    "ed5bd58c4719": {
+      "at": "2026-12-17T01:05:16Z",
+      "result": "skip:excluded"
+    },
+    "711ba9a3b361": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "20261217-1506-straykids-skz-replay-pt2"
+    },
+    "c2ad0336d679": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "20261217-1506-taeyong-tytrack2-tour"
+    },
+    "9a2d38bdd71f": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "20261217-1506-miyeon-first-fancon"
+    },
+    "3428efd4e3cf": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "20261217-1506-baejinyoung-26"
+    },
+    "5894767775b6": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "be7169ab529d": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "5b0b947c997c": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "40ec9a2f6141": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "813f81b60956": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "5a8bc606fe52": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "09e3ef0d5bdc": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "7ecaa8b99f80": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "2a99af64f75d": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "8113e7518937": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "a79c2b3822ec": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "8c9b5e646cf3": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "04dccab5b6a9": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "2313f0d6d26a": {
+      "at": "2026-12-17T06:06:40Z",
+      "result": "skip:not-kpop"
+    },
+    "496fe698b015": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "20261217-2006-bts-arirang-singapore"
+    },
+    "9ad94b6f3a02": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "20261217-2006-dean-222"
+    },
+    "6ec3b1e47e3e": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
+    },
+    "b4d434ac75ff": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
+    },
+    "dd88939b15ba": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "20261217-2006-doc-boiler"
+    },
+    "5073b9318a4d": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "2a6444cfdcfd": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "2302bd4fde6a": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "0ce91d80a544": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "326edd2faf01": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "cceb7d00e167": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "e26d52928c88": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "aa3353fa7a9a": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "71573407270f": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "425fa7ff102b": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "f35909dfe625": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "32d99212842b": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "141c61d3e22d": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "29a29fb204b7": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "6d3a84126df1": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "10616ba2319c": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "017582896784": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "73e18c50d1bf": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "75fccf8dc9c1": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "0591cba8e773": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:not-kpop"
+    },
+    "27d4a8844998": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "096016db2134": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "504c5cf6b4f6": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "7d5672e59b2e": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "30ca2311d73b": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "a53720976297": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "4b3122cf55ae": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:excluded"
+    },
+    "c3dff8ace70e": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "f26a3ffc2d5b": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "eaf3cfcec3b8": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "4dbcb835fb8f": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "1c0898eb8e7f": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "d7615fd1ca1e": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "66026901a465": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "08035a65611b": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "a3af3afdb83a": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "b40db10eeac1": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "f3b4d56983d2": {
+      "at": "2026-12-17T11:06:23Z",
+      "result": "skip:duplicate"
+    },
+    "6ee1ca5ad245": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "20261218-0005-kimsungkyu-break-the-silence"
+    },
+    "4bb504f84cab": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "20261218-0005-mark-lee-seasons-1999-band"
+    },
+    "2ef167d06e39": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "20261218-0005-kpop-idol-encyclopedia"
+    },
+    "5b304be0819c": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "skip:excluded"
+    },
+    "5ad58d0bcd8f": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "skip:excluded"
+    },
+    "91dc8f306161": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "skip:not-kpop"
+    },
+    "8e4fb50f30f7": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "skip:not-kpop"
+    },
+    "29754487ba2a": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "skip:not-kpop"
+    },
+    "1a1f562564ef": {
+      "at": "2026-12-17T15:05:48Z",
+      "result": "skip:not-kpop"
+    },
+    "0c26e42a3c85": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "20261218-0505-coii-bluff"
+    },
+    "2a4f4404f133": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:not-kpop"
+    },
+    "af304ebd1fd6": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:not-kpop"
+    },
+    "7b497e60f344": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:not-kpop"
+    },
+    "b50026b74a6e": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:not-kpop"
+    },
+    "ea730d7c578c": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:excluded"
+    },
+    "5ba8e07bbb4c": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:excluded"
+    },
+    "15f80724be67": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:excluded"
+    },
+    "8ffaa5dfa327": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:excluded"
+    },
+    "477b27a700b1": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:not-kpop"
+    },
+    "b1db48578ad8": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:not-kpop"
+    },
+    "ca17e6f80240": {
+      "at": "2026-12-17T20:04:55Z",
+      "result": "skip:unverified"
+    },
+    "ec97b39c3d94": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "20261218-1005-evan-snuh-childrens-hospital"
+    },
+    "5c3b3a048329": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "20261218-1005-wego6-1004-goguma-remix"
+    },
+    "80c81d30da6e": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "20261218-1005-ahnsolhee-wish-i-could-hold-you"
+    },
+    "dbdc3047622d": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "ed61de3c00e1": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "d895c079d17f": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "4a3dafce52e3": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "b3893c81a1cd": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "ab31e4e0a622": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "137363e9d6c6": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:not-kpop"
+    },
+    "5c163b0ffadb": {
+      "at": "2026-12-18T01:05:28Z",
+      "result": "skip:excluded"
+    },
+    "67b1a4b72d9d": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "20261218-1505-newjeans-ador-legal-action"
+    },
+    "c85ec8ab9f7b": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "20261218-1505-leesooman-kbs-gayo-a2o"
+    },
+    "51e5b25ee919": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "20261218-1505-joowoojae-my-seat"
+    },
+    "e22fd459fefd": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "20261218-1505-hybejapan-band-audition"
+    },
+    "85d47d71ddcd": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "2299580cae41": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "da17e29359aa": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "67b8f307699d": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "a04398bffce1": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "c6c54640ab2c": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "1d5243c6643c": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "f896ef76c46a": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "9576f71a7762": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:not-kpop"
+    },
+    "58e080fa35e7": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:excluded"
+    },
+    "e8a1c8484ea7": {
+      "at": "2026-12-18T06:06:15Z",
+      "result": "skip:excluded"
+    },
+    "ee74a4ac0474": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "20261218-2005-music-core-japan-2027-lineup"
+    },
+    "a0e8004e2dba": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "20261218-2005-kpop-album-sales-100m"
+    },
+    "32725a363721": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "20261218-2005-kimchaewon-minami-leemujin-service"
+    },
+    "c0436a34e297": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "20261218-2005-leesora-remake-part1"
+    },
+    "daae4f37c7a6": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "32fee5d03884": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "491bc6c41735": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "f0c9f793ce62": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "583f96e89762": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "72d4f297f4b7": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "cb49128cec46": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "23c3039714a2": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "0f410b80436b": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "b4c882d380dc": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "83202017cda9": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "3604e15e1f3e": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "7971ddb1b440": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "a227ebc9880d": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "179d4f1aaafb": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "72ffd9a363d1": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "4f20de8a8f4a": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "295251328b6e": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "69f54f9a1a24": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "fc7cf800adb3": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "d976f4d29e9e": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "7aab8a592ad1": {
+      "at": "2026-12-18T11:06:00Z",
+      "result": "skip:excluded"
+    },
+    "4dc3402a7c1b": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-bestie-music-bank-first-win"
+    },
+    "e47a5941e240": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-bestie-music-bank-first-win"
+    },
+    "1c11d6141de5": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-cl-kbs-song-festival-finale"
+    },
+    "45b804bb6522": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-cl-kbs-song-festival-finale"
+    },
+    "09b5ace8e059": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-cl-kbs-song-festival-finale"
+    },
+    "23fda41c745a": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-jinyoung-eulatchacha-drama"
+    },
+    "9f3a6418ac78": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "20261219-0006-kimayeon-debut-tell-me"
+    },
+    "494ea4117947": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "521e59a34155": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "21822e8cd6fd": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "8d05d084163c": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:duplicate"
+    },
+    "db9926d144a2": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "34575e162bff": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "58f76c7264ab": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "f53395c97970": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "f4bbe5d2c517": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "538e1aaea38b": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "252f7fa6f780": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "5c6121002cfb": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "e7ca38075c48": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "4a27d57af5e7": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "9a70e7b55346": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "dcc4dca74c6f": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "72d06a35309b": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "8e3fbbd3ec09": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "2b753714cf46": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "1d1800023a57": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:excluded"
+    },
+    "55e3a2c833af": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "15695548df67": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "90bd03cd5c1a": {
+      "at": "2026-12-18T15:06:00Z",
+      "result": "skip:not-kpop"
+    },
+    "2809978ca98c": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:not-kpop"
+    },
+    "4125500f3a43": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:excluded"
+    },
+    "e8ce1e8e9a32": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "f05fc3a5b9d1": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:excluded"
+    },
+    "c7965201eed3": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:not-kpop"
+    },
+    "7a8186828e85": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:excluded"
+    },
+    "d609897668b5": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:not-kpop"
+    },
+    "642472de88b9": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "fc48a50b336d": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "0f99678c80fe": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "0684b5b2b166": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "34f44a4c21fd": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "2f2ba7f22903": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "674e6900e11b": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "7846ac0dd4fc": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "d2540cce4900": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "22d33b4901bc": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "86059c86afe6": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "c6a40271b614": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "87a0edf32fca": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "18f2651232d6": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "b7a9db7b77d0": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "39a2d416df98": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "11bf60f3ccaf": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "8656bf5be647": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "26e75b2c6e55": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "c24c4d3015d0": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "7ed728b7bef0": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "6149874fa3fb": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "79cf19f15702": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "f03fcb3e80ca": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "00319abcbf84": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "d14ef25acf92": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "59cbbbd67c9f": {
+      "at": "2026-12-18T20:12:36Z",
+      "result": "skip:duplicate"
+    },
+    "056245420738": {
+      "at": "2026-12-19T01:04:13Z",
+      "result": "skip:not-kpop"
+    },
+    "55bb1b5be434": {
+      "at": "2026-12-19T01:04:13Z",
+      "result": "skip:not-kpop"
+    },
+    "32f194df6d02": {
+      "at": "2026-12-19T01:04:13Z",
+      "result": "skip:not-kpop"
+    },
+    "28b43aa4791b": {
+      "at": "2026-12-19T01:04:13Z",
+      "result": "skip:excluded"
+    },
+    "87d167fc5075": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "20261219-1506-bts-arirang-nme-34"
+    },
+    "8c245e98be27": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "20261219-1506-jimin-brand-rep-dec"
+    },
+    "6c32bae36886": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "20261219-1506-rescene-woni-fansign-health"
+    },
+    "be1df847515d": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "f01fec91e4e0": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:excluded"
+    },
+    "36120e77e244": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "ef136fe4b284": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "020d2e2b0272": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "74bfd353ca27": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "3c9d07c17688": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "e594c529aff6": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "720c8676c0de": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "cc76134a3389": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:not-kpop"
+    },
+    "984ff693e2dc": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "9b1bd6cc1397": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "43230e66317b": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "2a8c2b5cd1c4": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "49b48fa9592a": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "53102d3ea5c2": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "6aca326f2978": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "32e04adaf65a": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "3730a61d33c6": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "08a230736d9c": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "7ce649fcccc0": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "35cb25cbafb1": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "e75a3f1dc090": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "1420009d7694": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "8429344ecc03": {
+      "at": "2026-12-19T06:06:11Z",
+      "result": "skip:duplicate"
+    },
+    "dfe47e470ab0": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "20261219-2005-bts-jacky-liang-tribute"
+    },
+    "3920e08b5649": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:excluded"
+    },
+    "0245c2192026": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:excluded"
+    },
+    "ff06a0d392ac": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "1363ad675c01": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "13fcb48d0e54": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "39c2962b89ff": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "b48e14f59526": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "96b290c94ff0": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "55a8b77d550d": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "00437abd8d5d": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "8e620c6287c0": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "2ac2f0a54e63": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "30aa4776e574": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "448bb0b87474": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "8a64e0c7c65a": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "85589e1882e5": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "cc179aa219c8": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "2c036e5a3630": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "8b64058f9bb4": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:not-kpop"
+    },
+    "d7256c6cf781": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "571810527124": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "8aefd02bd2a1": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "129ace69bf7b": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "dc6e7425924d": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "a4ef34376247": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "31a43eef1605": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "1d6bde38eae7": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "ca993e00937c": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "a2ebab032c68": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "1a99a87d06c0": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "08d737882c30": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "a99cb03110ba": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "fe885e727f00": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "f8ea5b2abc89": {
+      "at": "2026-12-19T11:05:08Z",
+      "result": "skip:duplicate"
+    },
+    "69a296071d85": {
+      "at": "2026-12-19T15:04:13Z",
+      "result": "skip:excluded"
+    },
+    "bb1794a3066e": {
+      "at": "2026-12-19T15:04:13Z",
+      "result": "skip:not-kpop"
+    },
+    "221171e12b95": {
+      "at": "2026-12-19T15:04:13Z",
+      "result": "skip:duplicate"
+    },
+    "5cf3f127bd0a": {
+      "at": "2026-12-19T20:04:44Z",
+      "result": "skip:excluded"
+    },
+    "4de5cca9d955": {
+      "at": "2026-12-19T20:04:44Z",
+      "result": "skip:excluded"
+    },
+    "30ab9b9b1cfa": {
+      "at": "2026-12-19T20:04:44Z",
+      "result": "skip:excluded"
+    },
+    "259b3f074646": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "9e0cb435c43d": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "b3845608f58f": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "a3817f6265cd": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "3cad010e45c5": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:excluded"
+    },
+    "a2e0c61af02e": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "378daba3a902": {
+      "at": "2026-12-20T01:04:11Z",
+      "result": "skip:not-kpop"
+    },
+    "c3145051804c": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "20261220-1505-woni-brand-rep-dec"
+    },
+    "33b3a96b5a1c": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "20261220-1505-lee-daehwi-fanclub-hwilit"
+    },
+    "0ed7da96e0e4": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "skip:excluded"
+    },
+    "04102cc4aafb": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "skip:not-kpop"
+    },
+    "e4b1ab9a66b0": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "skip:not-kpop"
+    },
+    "3977a5e223e9": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "skip:not-kpop"
+    },
+    "390dce914d66": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "skip:not-kpop"
+    },
+    "9dae15bbf875": {
+      "at": "2026-12-20T06:05:36Z",
+      "result": "skip:not-kpop"
+    },
+    "d6e543c10427": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "20261220-2005-moonbyul-bday-record-1222"
+    },
+    "294fccf96330": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:duplicate"
+    },
+    "cc36c206d3a8": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:duplicate"
+    },
+    "3c66b5a5f6a7": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:not-kpop"
+    },
+    "0d12e009168c": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:not-kpop"
+    },
+    "b0e697fa5fcc": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:not-kpop"
+    },
+    "3a948d910805": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:not-kpop"
+    },
+    "3f0e7219e5ee": {
+      "at": "2026-12-20T11:04:53Z",
+      "result": "skip:not-kpop"
+    },
+    "c58d1b760d49": {
+      "at": "2026-12-20T15:05:00Z",
+      "result": "20261221-0005-gdragon-jung-hyungdon-number"
+    },
+    "c869411620f9": {
+      "at": "2026-12-20T15:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "d5a041511e30": {
+      "at": "2026-12-20T15:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "ee7cb4c0dee7": {
+      "at": "2026-12-20T15:05:00Z",
+      "result": "skip:not-kpop"
+    },
+    "6e92a147297d": {
+      "at": "2026-12-20T15:05:00Z",
+      "result": "skip:excluded"
+    },
+    "c06e6eaa608d": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "20261221-0510-zb1-fine-control-trailer"
+    },
+    "af77fb9e4442": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "20261221-0510-txt-world-albums-3wk"
+    },
+    "d569e0fca108": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "20261221-0510-onf-nocturne-trailer"
+    },
+    "f3c744609cb3": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "20261221-0510-bestie-amazing-saturday"
+    },
+    "f37951e0ab2f": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "bb786034f692": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "d06bb196e264": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "e58ff0ba08a4": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "skip:excluded"
+    },
+    "f5bff4e843e3": {
+      "at": "2026-12-20T20:11:00Z",
+      "result": "skip:excluded"
+    },
+    "bc6aa1948998": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "20261221-1011-limyoungwoong-the-seasons"
+    },
+    "171a11ceccd1": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "20261221-1011-kangseungyoon-superstark2-reunion"
+    },
+    "79c3e0b81772": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "c67c0ce6d3d0": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "84984ea2b0e3": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "8ca3551ec2fa": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "0e3b60f148e1": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "802fbca311bb": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "1871ea53a983": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "c6e1a5ecd066": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    },
+    "f4183cef5daa": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:duplicate"
+    },
+    "080c7830be75": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:duplicate"
+    },
+    "7c946df7a9d5": {
+      "at": "2026-12-21T01:11:00Z",
+      "result": "skip:not-kpop"
+    }
   }
- }
 }
