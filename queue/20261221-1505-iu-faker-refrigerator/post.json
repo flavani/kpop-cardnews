@@ -1,0 +1,51 @@
+{
+  "id": "20261221-1505-iu-faker-refrigerator",
+  "news_key": "iu-faker-please-take-care-of-my-refrigerator-jtbc-jan3-jan10-2027",
+  "group": "IU",
+  "category": "TV",
+  "headline": "IU and Faker open their fridges on JTBC cooking show",
+  "highlight": "IU",
+  "sub": "The pair guest on 'Please Take Care of My Refrigerator' in January",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46736284.1.jpg",
+  "photo_alternates": [
+    "https://img.tenasia.co.kr/photo/202612/BF.46736285.1.jpg",
+    "https://img.mydaily.co.kr/photos/2026/12/12/2026121221572800894_l.png"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: EDAM Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "JTBC 'Please Take Care of My Refrigerator'"
+      ],
+      [
+        "Guests",
+        "IU & Faker (T1's Lee Sang-hyeok)"
+      ],
+      [
+        "Airs",
+        "Jan 3 & Jan 10, 2027"
+      ]
+    ]
+  },
+  "source": "Source: JTBC via Korean media",
+  "caption": "IU and League of Legends legend Faker are teaming up on JTBC's 'Please Take Care of My Refrigerator'!\n\nJTBC confirmed the two will appear together, with their episodes set to air on Jan 3 and Jan 10, 2027. The show's chefs cook with whatever is in the guests' own fridges, so fans will finally see what these two keep at home. The episodes land right around IU's Jan 4 comeback with her 6th full album 'Unknown Person'.\n\n📌 Source: JTBC, via Korean media (Newsen, Topstar News)\n#IU #아이유 #Faker #T1 #PleaseTakeCareOfMyRefrigerator #UnknownPerson #kpop #kpopnews",
+  "sources": [
+    "https://www.newsen.com/news_view.php?uid=202612211242560310",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16305906"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "From This Star",
+    "artist": "IU"
+  },
+  "candidate_ids": [
+    "8232d8e28251",
+    "3e12cc27410e"
+  ],
+  "created_at": "2026-12-21T06:05:00Z",
+  "status": "draft"
+}

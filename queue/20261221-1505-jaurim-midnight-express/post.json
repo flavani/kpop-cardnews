@@ -1,0 +1,55 @@
+{
+  "id": "20261221-1505-jaurim-midnight-express",
+  "news_key": "jaurim-midnight-express-2026-2027-seoul-olympic-hall-dec18-20-nationwide-tour",
+  "group": "JAURIM",
+  "category": "CONCERT",
+  "headline": "JAURIM close Seoul run of 'MIDNIGHT EXPRESS' tour",
+  "highlight": "JAURIM",
+  "sub": "Three nights at Olympic Hall packed 29 years of hits",
+  "photo": "https://cdn.gukjenews.com/news/photo/202610/3735012_3914101_5718.png",
+  "photo_alternates": [
+    "https://cdn.jnilbo.com/news/photo/202612/90000095612_635617_2113.png",
+    "https://cdn.gukjenews.com/news/photo/202610/3735012_3914094_5442.png"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: NOL UNIVERSE",
+  "info": {
+    "title": "Tour dates",
+    "rows": [
+      [
+        "Seoul",
+        "Dec 18–20, Olympic Hall (done)"
+      ],
+      [
+        "Busan",
+        "Dec 25, BEXCO Auditorium"
+      ],
+      [
+        "Daejeon",
+        "Jan 2, CNU Jeongsimhwa Hall"
+      ],
+      [
+        "Daegu",
+        "Jan 9, EXCO Auditorium"
+      ]
+    ]
+  },
+  "source": "Source: NOL UNIVERSE via Korean media",
+  "caption": "Veteran rock band JAURIM wrapped the Seoul leg of their year-end tour 'MIDNIGHT EXPRESS 2026-2027' with three nights at Olympic Hall (Dec 18–20).\n\nThe setlist spanned 29 years of music, from 'Twenty-Five, Twenty-One' to 'Magic Carpet Ride', plus solo stages from Kim Jin-man and Lee Sun-kyu. The tour heads to Busan on Dec 25, Daejeon on Jan 2 and Daegu on Jan 9.\n\n📌 Source: NOL UNIVERSE, via Korean media (Jnilbo, Gukje News)\n#JAURIM #자우림 #MidnightExpress #KimYoonA #krock #kpop #kpopnews",
+  "sources": [
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000095612",
+    "https://korean-vibe.com/article/179543817245430",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3735012"
+  ],
+  "sensitivity": "normal",
+  "hook": 3,
+  "song": {
+    "title": "Twenty-Five, Twenty-One",
+    "artist": "JAURIM"
+  },
+  "candidate_ids": [
+    "0669e16eb650"
+  ],
+  "created_at": "2026-12-21T06:05:00Z",
+  "status": "draft"
+}
