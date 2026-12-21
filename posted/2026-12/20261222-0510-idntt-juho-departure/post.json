@@ -52,8 +52,19 @@
     "763e62464154",
     "9ca67789bbe8"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1582849070288093",
+    "title": "Hypercurrent",
+    "display_artist": "Fellow Travelers"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17974536680965731",
+  "permalink": "https://www.instagram.com/reel/DhOaVGPhthE/",
+  "published_at": "2026-12-21T21:10:51Z"
 }
