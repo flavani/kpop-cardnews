@@ -163,23 +163,63 @@ def pick_music(ig, uid, posts, log):
     return None, None, "no matching music in Instagram's catalog"
 
 
-FALLBACK_QUERIES = ["kpop", "k-pop dance", "upbeat pop", "dance pop"]
+# 2026-12-21: one track ("Good Time") had ended up on 191 of 258 reels. Widen the pool:
+# search several moods each time, skip tracks used on recent reels, pick at random.
+# Queries checked against the catalog on 2026-12-21 (reel-test probe); "happy", "summer", "fun",
+# "boy band" etc. returned birthday songs, carols and folk jigs, "electropop" returned nothing.
+FALLBACK_QUERIES = ["upbeat pop", "dance pop", "kpop", "k-pop dance", "energetic", "future bass",
+                    "groovy", "hype", "confident", "feel good", "catchy", "party"]
+FALLBACK_SKIP_TITLE = re.compile(r"christmas|xmas|carol|birthday|mariachi|halloween|ghoul|lullaby|"
+                                 r"jig|acapella|piano|loop|reels sound|캐롤|크리스마스", re.I)
+FALLBACK_QUERIES_PER_PICK = 4
+FALLBACK_AVOID_RECENT = 30          # reels
 
 
-def fallback_music(ig, uid, log):
-    """Instagram's API catalog (business accounts) has no K-pop label tracks; use an upbeat track from it."""
-    for q in FALLBACK_QUERIES:
+def recent_music_ids(n=FALLBACK_AVOID_RECENT):
+    """audio_ids attached to the n most recently published reels (newest first)."""
+    rows = []
+    for f in POSTED.glob("*/*/post.json"):
+        try:
+            p = json.loads(f.read_text())
+        except Exception:
+            continue
+        m = p.get("music") or {}
+        if m.get("audio_id") and p.get("published_at"):
+            rows.append((p["published_at"], str(m["audio_id"])))
+    rows.sort(reverse=True)
+    return [a for _, a in rows[:n]]
+
+
+def fallback_music(ig, uid, log, queries=None, rng=None):
+    """Instagram's API catalog (business accounts) has no K-pop label tracks; use an upbeat
+    track from it, rotating so the same track doesn't repeat across reels."""
+    import random
+    rng = rng or random.Random()
+    queries = list(queries or FALLBACK_QUERIES)
+    rng.shuffle(queries)
+    pool = {}
+    for n, q in enumerate(queries):
+        if n >= FALLBACK_QUERIES_PER_PICK and pool:      # enough searched; keep going only if empty
+            break
         try:
             res = search_audio(ig, uid, q)
         except Exception as ex:
-            log.append({"query": q, "error": str(ex)[:300]})
+            log.append({"query": q, "fallback": True, "error": str(ex)[:300]})
             continue
-        log.append({"query": q, "results": [{k: a.get(k) for k in ("audio_id", "title", "display_artist")}
-                                            for a in res[:5]]})
+        log.append({"query": q, "fallback": True,
+                    "results": [{k: a.get(k) for k in ("audio_id", "title", "display_artist")} for a in res[:8]]})
         for a in res:
-            if a.get("audio_id") and (a.get("duration_in_ms") or 0) >= 25000:
-                return a
-    return None
+            if (a.get("audio_id") and (a.get("duration_in_ms") or 0) >= 25000
+                    and not FALLBACK_SKIP_TITLE.search(f"{a.get('title')} {a.get('display_artist')}")):
+                pool.setdefault(str(a["audio_id"]), a)
+    if not pool:
+        return None
+    recent = recent_music_ids()
+    fresh = [a for i, a in pool.items() if i not in recent]
+    if fresh:
+        return rng.choice(fresh)
+    # everything was used lately: take the one used longest ago
+    return max(pool.values(), key=lambda a: recent.index(str(a["audio_id"])))
 
 
 # ---------- caption ----------
