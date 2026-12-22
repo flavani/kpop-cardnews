@@ -1,0 +1,51 @@
+{
+  "id": "20261223-0010-skz-felix-flu",
+  "created_at": "2026-12-22T15:10:51Z",
+  "news_key": "stray-kids-felix-influenza-a-misses-the-seasons-recording-jyp-dec22",
+  "group": "Stray Kids",
+  "category": "OFFICIAL",
+  "headline": "Stray Kids' Felix misses schedule with influenza A",
+  "highlight": "Stray Kids",
+  "sub": "JYP says he is resting after treatment, apologizes to STAY",
+  "photo": "https://images.khan.co.kr/article/2026/12/16/news-p.v1.20261216.36f1a10ce8af4753ad84e9701b6ab405_P1.jpg",
+  "photo_alternates": [],
+  "focus": "50% 40%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "Official update",
+    "rows": [
+      [
+        "Date",
+        "Dec 22"
+      ],
+      [
+        "Diagnosis",
+        "Influenza A"
+      ],
+      [
+        "Missed",
+        "'The Seasons' recording"
+      ],
+      [
+        "Next",
+        "Schedule changes TBA"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from JYP Entertainment",
+  "caption": "Stray Kids' Felix sat out a schedule on Dec 22 after being diagnosed with influenza A.\n\nAccording to JYP Entertainment, Felix suddenly developed a cough and body aches, went to the hospital the same day and was diagnosed with type A influenza. He has received treatment and is resting. He missed that day's recording of KBS 'The Seasons', and the agency said it couldn't give notice in advance because the show keeps its guests under wraps until filming. JYP apologized to STAY and said any changes to his upcoming schedule will be announced separately.\n\nGet well soon, Felix 💛\n\n📌 Source: JYP Entertainment official statement\n#StrayKids #Felix #필릭스 #스트레이키즈 #GetWellSoonFelix #STAY #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1899483wpp/stray-kids-felix-sits-out-schedule-after-being-diagnosed-with-type-a-influenza",
+    "https://www.yesasia.ru/article/2000909"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 9,
+  "song": {
+    "title": "Irreplaceable",
+    "artist": "Stray Kids"
+  },
+  "candidate_ids": [
+    "8b8ab2aba757"
+  ],
+  "status": "draft"
+}

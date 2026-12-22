@@ -1,30 +1,6 @@
 {
- "last_run": "2026-12-22T11:06:00Z",
+ "last_run": "2026-12-22T15:10:51Z",
  "processed": {
-  "d6e89e9918df": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "20261216-0005-straykids-irreplaceable-teaser"
-  },
-  "dde38c22af31": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "20261216-0005-cravity-idol1n2d-xmas"
-  },
-  "9e9720908063": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:excluded"
-  },
-  "20625a90cadc": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:excluded"
-  },
-  "af87138eb965": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:not-kpop"
-  },
-  "53d0d33b27a6": {
-   "at": "2026-12-15T15:05:43Z",
-   "result": "skip:not-kpop"
-  },
   "3200fcce8550": {
    "at": "2026-12-15T20:10:00Z",
    "result": "20261216-0505-enhypen-hot100-debut"
@@ -2504,6 +2480,50 @@
   "b751f33fb814": {
    "at": "2026-12-22T11:06:00Z",
    "result": "skip:not-kpop"
+  },
+  "8b8ab2aba757": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "20261223-0010-skz-felix-flu"
+  },
+  "cc60c25b4e72": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "20261223-0010-illit-pop-holiday-film"
+  },
+  "e0fb3f040d67": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "20261223-0010-illit-pop-holiday-film"
+  },
+  "2bc6f75adbd4": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "20261223-0010-fiveoone-for-your-love-mv"
+  },
+  "c83a72e75573": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:not-kpop"
+  },
+  "83246ba65108": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:not-kpop"
+  },
+  "a5b3705cfd17": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:excluded"
+  },
+  "9d1181a7b267": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:not-kpop"
+  },
+  "47f6266230db": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:excluded"
+  },
+  "cbd08397ffd6": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:not-kpop"
+  },
+  "197d68697636": {
+   "at": "2026-12-22T15:10:51Z",
+   "result": "skip:excluded"
   }
  }
 }

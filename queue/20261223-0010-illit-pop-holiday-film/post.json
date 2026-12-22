@@ -1,0 +1,65 @@
+{
+  "id": "20261223-0010-illit-pop-holiday-film",
+  "created_at": "2026-12-22T15:10:51Z",
+  "news_key": "illit-pop-holiday-ver-special-film-dec22",
+  "group": "ILLIT",
+  "category": "MV",
+  "headline": "ILLIT drop 'Pop (Holiday Ver.)' special film",
+  "highlight": "ILLIT",
+  "sub": "A festive visual for the viral B-side from 'BREAK EVEN'",
+  "photo": "https://i.ytimg.com/vi/9kWvsMCzyCU/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/19/news-p.v1.20261219.848e3772c59e443ebd0da7e5e75bf62f_P1.jpg",
+    "https://i.ytimg.com/vi/yG5yerBT-l0/maxresdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BELIFT LAB",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Film",
+        "Dec 22, HYBE LABELS"
+      ],
+      [
+        "Track",
+        "'Pop (Holiday Ver.)'"
+      ],
+      [
+        "Released",
+        "Dec 18, 2 PM KST"
+      ],
+      [
+        "Album",
+        "5th mini 'BREAK EVEN'"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Why it matters",
+    "items": [
+      "'Pop' had no MV or performance video before",
+      "Holiday remix adds handbells to the original",
+      "Hit No. 4 on Spotify's global Top Song Debut",
+      "On YouTube Shorts daily chart in 19 regions"
+    ]
+  },
+  "source": "Source: BELIFT LAB / HYBE LABELS via Korean media",
+  "caption": "ILLIT just gave 'Pop (Holiday Ver.)' its own special film.\n\nThe holiday remix of 'Pop', a B-side from their 5th mini album 'BREAK EVEN', came out Dec 18 at 2 PM KST with handbells layered over the original. The song had no music video or official performance video, yet it debuted at No. 4 on Spotify's global Top Song Debut chart and has been on YouTube's daily Shorts popular songs chart in 19 countries and regions. The special film dropped Dec 22 on HYBE LABELS.\n\n📌 Source: BELIFT LAB via Korean media (Tenasia, Sports Kyunghyang)\n#ILLIT #아일릿 #Pop #PopHolidayVer #BREAKEVEN #GLLIT #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=9kWvsMCzyCU",
+    "https://www.tenasia.co.kr/article/2026121888644",
+    "https://sports.khan.co.kr/en/article/202612190923007/"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Pop (Holiday Ver.)",
+    "artist": "ILLIT"
+  },
+  "candidate_ids": [
+    "cc60c25b4e72",
+    "e0fb3f040d67"
+  ],
+  "status": "draft"
+}
