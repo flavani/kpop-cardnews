@@ -52,5 +52,8 @@
     "4aeb08d238fb",
     "1571457881e3"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
