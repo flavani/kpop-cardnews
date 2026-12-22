@@ -1,0 +1,52 @@
+{
+  "id": "20261223-0505-cortis-greengreen-bb200-22wks",
+  "news_key": "cortis-greengreen-billboard200-reentry-no177-22-weeks-dec26-chart",
+  "group": "CORTIS",
+  "category": "CHART",
+  "headline": "CORTIS' 'GREENGREEN' re-enters Billboard 200 again",
+  "highlight": "CORTIS",
+  "sub": "Back at No. 177, now 22 weeks on the chart in total",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46609464.1.jpg",
+  "photo_alternates": [],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "Chart check",
+    "rows": [
+      [
+        "Billboard 200",
+        "No. 177 (22 weeks total)"
+      ],
+      [
+        "World Albums",
+        "No. 2, 33rd week in a row"
+      ],
+      [
+        "Top Album Sales",
+        "No. 27"
+      ],
+      [
+        "Chart week",
+        "Ending Dec 26"
+      ]
+    ]
+  },
+  "source": "Source: Billboard charts",
+  "caption": "CORTIS' 2nd EP 'GREENGREEN' is back on the Billboard 200, seven months after its release.\n\nOn the chart for the week ending Dec 26, 'GREENGREEN' re-entered at No. 177, bringing its total to 22 weeks on the Billboard 200 — the second K-pop boy group ever to chart an album that long, after BTS. It also ranked No. 2 on World Albums, its 33rd straight week there.\n\n📌 Source: Billboard\n#CORTIS #코르티스 #GREENGREEN #Billboard200 #BIGHITMUSIC #kpop #kpopnews",
+  "sources": [
+    "https://shiningawards.com/cortiss-greengreen-re-enters-billboard-200-at-no-177-after-7-months/",
+    "https://www.soompi.com/article/1899501wpp/cortiss-greengreen-re-enters-billboard-200-7-months-after-release",
+    "https://www.tenasia.co.kr/article/2026120236094"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "GO!",
+    "artist": "CORTIS"
+  },
+  "candidate_ids": [
+    "1bbd169dff21"
+  ],
+  "created_at": "2026-12-22T20:10:00Z",
+  "status": "draft"
+}
