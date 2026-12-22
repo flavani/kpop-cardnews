@@ -50,8 +50,19 @@
   "candidate_ids": [
     "06f000a62cda"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "838674124312983",
+    "title": "Game Winner",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17878510308639948",
+  "permalink": "https://www.instagram.com/reel/DhPX527CBRx/",
+  "published_at": "2026-12-22T06:08:50Z"
 }
