@@ -61,8 +61,19 @@
     "cc60c25b4e72",
     "e0fb3f040d67"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1153512347563665",
+    "title": "Pop (Holiday Ver.)",
+    "display_artist": "ILLIT"
+  },
+  "music_reason": "named song",
+  "media_id": "18104057246387570",
+  "permalink": "https://www.instagram.com/reel/DhQdSQthLUr/",
+  "published_at": "2026-12-22T16:15:05Z"
 }
