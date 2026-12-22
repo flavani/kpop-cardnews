@@ -44,8 +44,19 @@
   "candidate_ids": [
     "2fe5f94c97f0"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1590634959104738",
+    "title": "Next Level",
+    "display_artist": "LAVLO"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17922569766538628",
+  "permalink": "https://www.instagram.com/reel/DhQBj6dsLRz/",
+  "published_at": "2026-12-22T12:12:43Z"
 }
