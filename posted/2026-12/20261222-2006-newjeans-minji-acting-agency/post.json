@@ -50,8 +50,19 @@
   "candidate_ids": [
     "291df05fbccd"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1744948239772680",
+    "title": "Greatness",
+    "display_artist": "Jordan Olmos"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17921271906603083",
+  "permalink": "https://www.instagram.com/reel/DhQImBnAUew/",
+  "published_at": "2026-12-22T13:14:07Z"
 }
