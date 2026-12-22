@@ -7,16 +7,29 @@
   "headline": "Ailee's agency confirms divorce from Choi Si Hun",
   "highlight": "Ailee",
   "sub": "\"The two will sincerely support each other's futures\"",
-  "photo": "https://img.segye.com/content/image/2026/12/22/20261222503249.jpg",
-  "photo_alternates": ["https://images.khan.co.kr/article/2026/12/22/news-p.v1.20261222.581ab984d7b24a68bb0d155550612fa4_P1.jpg", "https://img.tenasia.co.kr/photo/202612/BF.46816438.1.jpg"],
+  "photo": "https://images.khan.co.kr/article/2026/12/22/news-p.v1.20261222.581ab984d7b24a68bb0d155550612fa4_P1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/22/news-p.v1.20261222.581ab984d7b24a68bb0d155550612fa4_P1.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46816438.1.jpg"
+  ],
   "focus": "50% 35%",
   "credit": "Photo: A2Z Entertainment",
   "source": "Source: Official statement from A2Z Entertainment",
   "caption": "Ailee and Choi Si Hun have divorced, her agency A2Z Entertainment confirmed on Dec 22.\n\nThe agency said the two recently ended their legal marriage by mutual agreement after long, careful discussion, and will \"sincerely support each other's futures.\" It added that Ailee will keep working as an artist to repay her fans' love. The couple registered their marriage in August 2024 and held their wedding in April 2025.\n\n📌 Source: A2Z Entertainment (via Korean media)\n#Ailee #에일리 #ChoiSiHun #A2ZEntertainment #kpop #kpopnews",
-  "sources": ["https://www.segye.com/newsView/20261222503266", "https://sports.khan.co.kr/article/202612220830003/", "https://www.tenasia.co.kr/article/2026122242944"],
+  "sources": [
+    "https://www.segye.com/newsView/20261222503266",
+    "https://sports.khan.co.kr/article/202612220830003/",
+    "https://www.tenasia.co.kr/article/2026122242944"
+  ],
   "sensitivity": "official_statement",
   "hook": 6,
   "song": null,
-  "candidate_ids": ["b3c10ca11111", "6d02eb9487d6"],
-  "status": "draft"
+  "candidate_ids": [
+    "b3c10ca11111",
+    "6d02eb9487d6"
+  ],
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }
