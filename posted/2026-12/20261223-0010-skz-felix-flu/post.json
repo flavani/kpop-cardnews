@@ -47,8 +47,19 @@
   "candidate_ids": [
     "8b8ab2aba757"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2923567651413572",
+    "title": "Feelings Matter (Instrumental)",
+    "display_artist": "Kiri T"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18277517770305791",
+  "permalink": "https://www.instagram.com/reel/DhQkTqBBxVl/",
+  "published_at": "2026-12-22T17:16:31Z"
 }
