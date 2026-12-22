@@ -1,0 +1,54 @@
+{
+  "id": "20261222-2006-newjeans-minji-acting-agency",
+  "created_at": "2026-12-22T11:06:00Z",
+  "news_key": "newjeans-minji-acting-management-entrust-ador-meetings-dec22",
+  "group": "NewJeans",
+  "category": "OFFICIAL",
+  "headline": "NewJeans' Minji to get an acting agency, says ADOR",
+  "highlight": "NewJeans' Minji",
+  "sub": "She stays an ADOR artist; only acting work will be outsourced",
+  "photo": "https://images.khan.co.kr/article/2026/12/22/news-p.v1.20261222.7bd5d33edad541d8a200d064b4f5ce23_P1.jpg",
+  "photo_alternates": [
+    "https://cdn.frame-less.co.kr/news/photo/202612/6438_17243_4051.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: ADOR",
+  "info": {
+    "title": "What ADOR said",
+    "rows": [
+      [
+        "Plan",
+        "Acting work handled by an actor agency"
+      ],
+      [
+        "Status",
+        "Meeting several firms, nothing decided"
+      ],
+      [
+        "Contract",
+        "Minji remains with ADOR"
+      ],
+      [
+        "Earlier",
+        "Dec 8: ADOR confirmed acting plans"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from ADOR via Korean media",
+  "caption": "NewJeans' Minji will have her acting career handled by a specialist actor management agency, ADOR confirmed on Dec 22.\n\nADOR said it is meeting several companies that could support her acting work, though nothing has been decided yet. Minji remains an ADOR artist, and only her acting activities will be entrusted to the new agency. Earlier this month, ADOR said Minji was taking on a new challenge as an actress and reviewing offers.\n\n📌 Source: Official statement from ADOR (via Korean media)\n#NewJeans #Minji #뉴진스 #ADOR #kpopactor #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/star/2026/12/22/2026122218583816847",
+    "https://sports.khan.co.kr/article/202612221950003/",
+    "https://www.etoday.co.kr/news/view/2664220"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "Supernatural",
+    "artist": "NewJeans"
+  },
+  "candidate_ids": [
+    "291df05fbccd"
+  ],
+  "status": "draft"
+}
