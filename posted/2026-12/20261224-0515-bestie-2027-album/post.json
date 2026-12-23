@@ -50,8 +50,19 @@
   "candidate_ids": [
     "614b1e372ea2"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1105679376462286",
+    "title": "Work",
+    "display_artist": "Chela Rivas"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18205747375377348",
+  "permalink": "https://www.instagram.com/reel/DhTddA6Buia/",
+  "published_at": "2026-12-23T20:14:23Z"
 }
