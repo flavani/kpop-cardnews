@@ -8,17 +8,56 @@
   "highlight": "UNB",
   "sub": "'The Unit' project group drops a new digital release",
   "photo": "https://0.soompi.io/wp-content/uploads/2026/12/23060127/UNB-2.jpg",
-  "photo_alternates": ["https://storage.ghost.io/c/3a/55/3a558e15-07f0-4658-8806-c5a29d8cc457/content/images/size/w1200/2026/12/ghost-6b2af44ba426020001caef06.webp"],
+  "photo_alternates": [
+    "https://storage.ghost.io/c/3a/55/3a558e15-07f0-4658-8806-c5a29d8cc457/content/images/size/w1200/2026/12/ghost-6b2af44ba426020001caef06.webp"
+  ],
   "focus": "50% 40%",
   "credit": "Photo: UNB official SNS",
-  "info": {"title": "Comeback details", "rows": [["Release", "Jan 13, 2027, 12 PM KST"], ["Format", "New digital release"], ["Announced", "Dec 23, midnight KST"]]},
-  "points": {"title": "What to know", "items": ["Formed on KBS2's 'The Unit', debuted April 2018", "Wrapped group activities in January 2019", "6 members reunited in Nov with 'Flower in the Snow'", "Feb Japan fan meetings were put on hold Dec 17"]},
+  "info": {
+    "title": "Comeback details",
+    "rows": [
+      [
+        "Release",
+        "Jan 13, 2027, 12 PM KST"
+      ],
+      [
+        "Format",
+        "New digital release"
+      ],
+      [
+        "Announced",
+        "Dec 23, midnight KST"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Formed on KBS2's 'The Unit', debuted April 2018",
+      "Wrapped group activities in January 2019",
+      "6 members reunited in Nov with 'Flower in the Snow'",
+      "Feb Japan fan meetings were put on hold Dec 17"
+    ]
+  },
   "source": "Source: UNB official announcement",
   "caption": "UNB are officially coming back on Jan 13, their first group return in eight years!\n\nThe 'The Unit' project group revealed the date at midnight KST on Dec 23 with a new teaser: a new digital release drops Jan 13, 2027 at 12 PM KST. Six members reunited in November and gifted fans 'Flower in the Snow' on Nov 29. Their February fan meetings in Japan were put on hold earlier this month, but organizers said the comeback plans stand.\n\n📌 Source: UNB official announcement, via Korean media\n#UNB #유앤비 #TheUnit #UNBcomeback #kpopcomeback #kpop #kpopnews",
-  "sources": ["https://www.soompi.com/article/1899513wpp/unb-announces-comeback-date-and-details-for-first-return-in-8-years", "https://www.5news.com.hk/unb-comeback-january-2027/", "https://sports.khan.co.kr/en/article/202612191044007", "https://www.newsen.com/news_view.php?uid=202611230919172410"],
+  "sources": [
+    "https://www.soompi.com/article/1899513wpp/unb-announces-comeback-date-and-details-for-first-return-in-8-years",
+    "https://www.5news.com.hk/unb-comeback-january-2027/",
+    "https://sports.khan.co.kr/en/article/202612191044007",
+    "https://www.newsen.com/news_view.php?uid=202611230919172410"
+  ],
   "sensitivity": "normal",
   "hook": 5,
-  "song": {"title": "Flower in the Snow", "artist": "UNB"},
-  "candidate_ids": ["3fd0f0a983cd"],
-  "status": "draft"
+  "song": {
+    "title": "Flower in the Snow",
+    "artist": "UNB"
+  },
+  "candidate_ids": [
+    "3fd0f0a983cd"
+  ],
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }

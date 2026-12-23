@@ -8,16 +8,44 @@
   "highlight": "Nada",
   "sub": "The rapper shared the news herself in a letter to fans",
   "photo": "https://img.tenasia.co.kr/photo/202612/BF.46826375.1.jpg",
-  "photo_alternates": ["https://img.tenasia.co.kr/photo/202612/BF.46826374.1.jpg", "https://img.mydaily.co.kr/photos/2026/12/22/2026122221305621758_l.png"],
+  "photo_alternates": [
+    "https://img.tenasia.co.kr/photo/202612/BF.46826374.1.jpg",
+    "https://img.mydaily.co.kr/photos/2026/12/22/2026122221305621758_l.png"
+  ],
   "focus": "50% 35%",
   "credit": "Photo: Nada's official SNS",
-  "info": {"title": "At a glance", "rows": [["Wedding", "Jan 23, 2027, in Seoul"], ["Partner", "Non-celebrity, dated 5+ years"], ["Announced", "Dec 22, via Instagram"]]},
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Wedding",
+        "Jan 23, 2027, in Seoul"
+      ],
+      [
+        "Partner",
+        "Non-celebrity, dated 5+ years"
+      ],
+      [
+        "Announced",
+        "Dec 22, via Instagram"
+      ]
+    ]
+  },
   "source": "Source: Nada's official Instagram, via Korean media",
   "caption": "Former WA$$UP member and 'Unpretty Rapstar 3' rapper Nada is getting married on Jan 23!\n\nIn a letter posted to Instagram on Dec 22, Nada said she will become \"family for life\" with someone she has loved for a long time. Her partner is not a celebrity, and the two have dated for over five years. She thanked fans for 13 years of support and said she was sorry to those who were waiting for new music.\n\n📌 Source: Nada's official Instagram, via Korean media\n#Nada #나다 #WASSUP #UnprettyRapstar #kpop #kpopnews",
-  "sources": ["https://www.tenasia.co.kr/article/2026122366014", "https://www.mydaily.co.kr/page/view/2026122221193050165", "https://www.starnewskorea.com/star/2026/12/22/2026122222561192853"],
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026122366014",
+    "https://www.mydaily.co.kr/page/view/2026122221193050165",
+    "https://www.starnewskorea.com/star/2026/12/22/2026122222561192853"
+  ],
   "sensitivity": "normal",
   "hook": 4,
   "song": null,
-  "candidate_ids": ["7bb3dee06982"],
-  "status": "draft"
+  "candidate_ids": [
+    "7bb3dee06982"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
