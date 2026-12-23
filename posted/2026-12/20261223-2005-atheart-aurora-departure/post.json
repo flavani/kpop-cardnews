@@ -48,8 +48,19 @@
     "e5a73126b639",
     "d5d004456b05"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1579921342191993",
+    "title": "Motive (Instrumental)",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17907201684608553",
+  "permalink": "https://www.instagram.com/reel/DhSfHkOIz4x/",
+  "published_at": "2026-12-23T11:09:34Z"
 }
