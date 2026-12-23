@@ -44,8 +44,19 @@
   "candidate_ids": [
     "7bb3dee06982"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "177759253150601",
+    "title": "I'm Happy",
+    "display_artist": "Sleeping Lion"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18123584938814347",
+  "permalink": "https://www.instagram.com/reel/DhRacr2vII5/",
+  "published_at": "2026-12-23T01:09:36Z"
 }
