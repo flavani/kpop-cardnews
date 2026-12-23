@@ -7,7 +7,7 @@
   "headline": "G-DRAGON to go solo again in 2H 2027, agency says",
   "highlight": "G-DRAGON",
   "sub": "Galaxy CEO plans a solo world tour and new music",
-  "photo": "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.33425273bd6a4ece9bfe08fd71861d53_P1.jpg",
+  "photo": "https://cdn.jnilbo.com/news/photo/202612/90000096916_637588_046.png",
   "photo_alternates": [
     "https://cdn.jnilbo.com/news/photo/202612/90000096916_637588_046.png"
   ],
@@ -53,5 +53,8 @@
   "candidate_ids": [
     "3d8260ad2f5e"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
