@@ -55,8 +55,19 @@
   "candidate_ids": [
     "aebc500d4bb0"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1066877225925121",
+    "title": "Way To Go",
+    "display_artist": "LAVLO"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17881290195582550",
+  "permalink": "https://www.instagram.com/reel/DhStM46Pbf1/",
+  "published_at": "2026-12-23T13:12:42Z"
 }
