@@ -59,8 +59,19 @@
   "candidate_ids": [
     "854cc120955b"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1030263145726523",
+    "title": "Voices Of Victory (feat. Plum Soul)",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18080681723479951",
+  "permalink": "https://www.instagram.com/reel/DhSR_03BtWJ/",
+  "published_at": "2026-12-23T09:14:54Z"
 }
