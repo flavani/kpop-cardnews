@@ -7,7 +7,7 @@
   "headline": "PIPPP, ATRP's first girl group, debut in January",
   "highlight": "PIPPP",
   "sub": "Five-member team opens with animated 'Aurora' MV",
-  "photo": "https://image.starnewskorea.com/i/o-640/21/2026/12/2026122316583717165_1.jpg",
+  "photo": "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.c5cb61bcc4274147acb4d26ecb7615a8_P1.jpg",
   "photo_alternates": [
     "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.c5cb61bcc4274147acb4d26ecb7615a8_P1.jpg",
     "https://image.starnewskorea.com/i/o-640/21/2026/12/2026122316583717165_2.jpg"
@@ -55,5 +55,8 @@
   "candidate_ids": [
     "aebc500d4bb0"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

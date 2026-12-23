@@ -7,7 +7,7 @@
   "headline": "AtHeart's Aurora leaves the group, agency confirms",
   "highlight": "AtHeart",
   "sub": "AtHeart continue as six ahead of their Jan 18 return",
-  "photo": "https://static.inews24.com/v1/d70d8465496e24.jpg",
+  "photo": "https://www.bntnews.co.kr/data/bnt/image/2026/12/23/bnt20261223000546.jpg",
   "photo_alternates": [
     "https://www.bntnews.co.kr/data/bnt/image/2026/12/23/bnt20261223000546.jpg"
   ],
@@ -48,5 +48,8 @@
     "e5a73126b639",
     "d5d004456b05"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
