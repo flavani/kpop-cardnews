@@ -1,0 +1,59 @@
+{
+  "id": "20261223-2005-pippp-pink-aurora-debut",
+  "created_at": "2026-12-23T11:06:00Z",
+  "news_key": "pippp-atrp-debut-pink-aurora-jan-2027-announce",
+  "group": "PIPPP",
+  "category": "DEBUT",
+  "headline": "PIPPP, ATRP's first girl group, debut in January",
+  "highlight": "PIPPP",
+  "sub": "Five-member team opens with animated 'Aurora' MV",
+  "photo": "https://image.starnewskorea.com/i/o-640/21/2026/12/2026122316583717165_1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/23/news-p.v1.20261223.c5cb61bcc4274147acb4d26ecb7615a8_P1.jpg",
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026122316583717165_2.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: ATRP",
+  "info": {
+    "title": "Debut details",
+    "rows": [
+      [
+        "Agency",
+        "ATRP (OH MY GIRL Arin's label)"
+      ],
+      [
+        "Members",
+        "5"
+      ],
+      [
+        "Album",
+        "1st mini 'PINK AURORA'"
+      ],
+      [
+        "Debut",
+        "January 2027"
+      ],
+      [
+        "Pre-release",
+        "'Aurora' animated MV"
+      ]
+    ]
+  },
+  "source": "Source: ATRP via Korean media",
+  "caption": "Meet PIPPP — the first girl group from ATRP, the agency home to OH MY GIRL's Arin.\n\nThe five-member group will officially debut in January 2027 with their 1st mini album 'PINK AURORA'. Ahead of that, they shared a full animated MV for 'Aurora', a cinematic alternative pop track about following the aurora's light into an unknown world. The name comes from 'pip', a small seed.\n\n📌 Source: ATRP (via Korean media)\n#PIPPP #핍 #PINKAURORA #ATRP #newgirlgroup #kpopdebut #kpop #kpopnews",
+  "sources": [
+    "https://www.joynews24.com/view/9991200",
+    "https://www.starnewskorea.com/music/2026/12/23/2026122316583717165",
+    "https://sports.khan.co.kr/article/202612231005003/"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Aurora",
+    "artist": "PIPPP"
+  },
+  "candidate_ids": [
+    "aebc500d4bb0"
+  ],
+  "status": "draft"
+}
