@@ -1,158 +1,6 @@
 {
- "last_run": "2026-12-23T15:05:33Z",
+ "last_run": "2026-12-23T20:15:00Z",
  "processed": {
-  "5076954247d9": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
-  },
-  "1c04a6e49b78": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
-  },
-  "8121feafee55": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
-  },
-  "70073bca9ba0": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-kangta-jungyumi-agency-statement"
-  },
-  "8e866d0e25a3": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-mcmong-wedding-jan"
-  },
-  "1aa2aa6f065c": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-mcmong-wedding-jan"
-  },
-  "ad44ee07c058": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-mcmong-wedding-jan"
-  },
-  "8752666506af": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "20261217-0015-kimjongkook-parkwon-maeummun"
-  },
-  "6d92edc98874": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "296e4d8ef1ce": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "aea4483ad922": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:not-kpop"
-  },
-  "fbaef176baf0": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:not-kpop"
-  },
-  "cff4bf691731": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:excluded"
-  },
-  "235a7249b7d7": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:excluded"
-  },
-  "d5e460df4eef": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "e7e1053eb417": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "0328a585636c": {
-   "at": "2026-12-16T15:06:07Z",
-   "result": "skip:duplicate"
-  },
-  "c7862e2cee8f": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "20261217-0505-bestie-dahye-surgery-rumors"
-  },
-  "8e224333318d": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cfd162c7a0f4": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "203b4f7e3fb0": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "871278c9f503": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "32d91b0ff2e4": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "03284e85c6b5": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "846e6363b56d": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a272765af1bb": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d28a4e822620": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "6f117f2bdc4d": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "cfbd35e9b253": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "305060f25d50": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "0b9ee5a4e811": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "0067a21be6bc": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "29c846316b3e": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3800988f6098": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "2e5b05f02c61": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7b99a2e5ff57": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "104b7efbea60": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
-  "cd70e13bbd9f": {
-   "at": "2026-12-16T20:05:00Z",
-   "result": "skip:excluded"
-  },
   "76dc34267675": {
    "at": "2026-12-17T01:05:16Z",
    "result": "skip:not-kpop"
@@ -2680,6 +2528,42 @@
   "5028dc3e2934": {
    "at": "2026-12-23T15:05:33Z",
    "result": "skip:excluded"
+  },
+  "614b1e372ea2": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "20261224-0515-bestie-2027-album"
+  },
+  "d100aaa5d51a": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "20261224-0515-h2h-rude-nme-16"
+  },
+  "2238caf55185": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:excluded"
+  },
+  "53c20ab15c07": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:excluded"
+  },
+  "73be875ff8a6": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:excluded"
+  },
+  "616c99154766": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:excluded"
+  },
+  "1aa033f16f1d": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5f12a114e0b6": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:not-kpop"
+  },
+  "124a68d98564": {
+   "at": "2026-12-23T20:15:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }
