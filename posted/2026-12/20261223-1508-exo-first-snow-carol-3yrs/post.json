@@ -49,8 +49,19 @@
   "candidate_ids": [
     "d9f51a344d86"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "960083707668808",
+    "title": "첫 눈 The First Snow",
+    "display_artist": "EXO"
+  },
+  "music_reason": "named song",
+  "media_id": "18173729602482231",
+  "permalink": "https://www.instagram.com/reel/DhSK-YUxX_v/",
+  "published_at": "2026-12-23T08:13:30Z"
 }
