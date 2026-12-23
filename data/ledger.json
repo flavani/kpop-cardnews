@@ -1,110 +1,6 @@
 {
- "last_run": "2026-12-23T11:06:00Z",
+ "last_run": "2026-12-23T15:05:33Z",
  "processed": {
-  "7aea43f0e842": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-codekunst-jungkook-dss-no1"
-  },
-  "7fa05617fe67": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-jimin-chungnam-scholarship"
-  },
-  "93c566b95c27": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-idle-cube-ai-fake-legal"
-  },
-  "ac2891d6422b": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "20261216-2020-yooksungjae-ninetosix-ost"
-  },
-  "994fa3739958": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "ff3c6ed453a2": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "93189e468ddc": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cca4750b2190": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5ce427d288cd": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2930ca157b36": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "1ab20c22b75e": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "f7f5f1ef03b3": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "77d0a5f1b158": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "5ed9243699b3": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "8c0e29e21fab": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "69785dbe3685": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "834e1a314aa3": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d5060168007a": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e5e42af446e0": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:not-kpop"
-  },
-  "59e51c9f1dab": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "cf58099ca1e5": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "97863b052bf9": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "a241aaad7baa": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "b45bcd88849d": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "0e4fb58d422e": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
-  "bf48207e64cc": {
-   "at": "2026-12-16T11:20:00Z",
-   "result": "skip:excluded"
-  },
   "5076954247d9": {
    "at": "2026-12-16T15:06:07Z",
    "result": "20261217-0015-cortis-boyinluv-mbgf-japan"
@@ -2700,6 +2596,90 @@
   "09c5364bc7cf": {
    "at": "2026-12-23T11:06:00Z",
    "result": "skip:not-kpop"
+  },
+  "04fa627c8673": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "20261224-0005-bumkey-love-one-another"
+  },
+  "3efb5526a1b8": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "9355b91acbb3": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "c0826661d9c8": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "1d07b3415504": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "3d3641f175f4": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "cc4f81d1ab1b": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:not-kpop"
+  },
+  "8de7c95c183c": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "932afae33f80": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "b4729b39323d": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "04e2668d6f79": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "89e593dffd86": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "e2ec10ff1038": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "dce66bb24986": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "6464bf553659": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "ad662d09c460": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "547540df1402": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "7dd47f3159db": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "3912f5ca65b7": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "164bc225cdf7": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
+  },
+  "5028dc3e2934": {
+   "at": "2026-12-23T15:05:33Z",
+   "result": "skip:excluded"
   }
  }
 }
