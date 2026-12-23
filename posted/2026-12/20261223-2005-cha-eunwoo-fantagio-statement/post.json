@@ -23,8 +23,19 @@
   "candidate_ids": [
     "36e98f943710"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "592225504451687",
+    "title": "Seasons",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17971083195237290",
+  "permalink": "https://www.instagram.com/reel/DhSmLUSvEar/",
+  "published_at": "2026-12-23T12:11:13Z"
 }
