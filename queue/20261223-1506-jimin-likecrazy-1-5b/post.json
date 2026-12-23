@@ -1,0 +1,53 @@
+{
+  "id": "20261223-1506-jimin-likecrazy-1-5b",
+  "created_at": "2026-12-23T06:06:00Z",
+  "news_key": "bts-jimin-like-crazy-spotify-1-5b-streams-dec23-2026",
+  "group": "BTS",
+  "category": "CHART",
+  "headline": "Jimin's 'Like Crazy' hits 1.5 billion Spotify streams",
+  "highlight": "Jimin",
+  "sub": "His second solo song to reach the mark, after 'Who'",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16307565_2125349_3659.jpg",
+  "photo_alternates": [
+    "https://wimg.heraldcorp.com/news/cms/2026/12/23/news-p.v1.20261223.ac787aa691464c22aa101f49dc1723a7_P1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Song",
+        "'Like Crazy'"
+      ],
+      [
+        "Album",
+        "1st solo album 'FACE'"
+      ],
+      [
+        "Released",
+        "March 2023"
+      ],
+      [
+        "Streams",
+        "1.5 billion on Spotify"
+      ]
+    ]
+  },
+  "source": "Source: Korean media",
+  "caption": "BTS' Jimin has pushed 'Like Crazy' past 1.5 billion streams on Spotify.\n\nThe title track of his first solo album 'FACE' (March 2023) becomes his second song to reach the milestone, following 'Who' from his second solo album 'MUSE'. 'Like Crazy' also made Jimin the first Korean solo artist to debut at No. 1 on the Billboard Hot 100. 💜\n\n📌 Source: Korean media\n#BTS #Jimin #지민 #LikeCrazy #FACE #Spotify #ARMY #kpop #kpopnews",
+  "sources": [
+    "https://www.koreaherald.com/article/10978440",
+    "https://global.topstarnews.net/en/articleView.html?idxno=16307565"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "Like Crazy",
+    "artist": "Jimin"
+  },
+  "candidate_ids": [
+    "8ac15015d112"
+  ],
+  "status": "draft"
+}

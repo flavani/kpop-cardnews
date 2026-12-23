@@ -1,0 +1,53 @@
+{
+  "id": "20261223-1508-exo-first-snow-carol-3yrs",
+  "created_at": "2026-12-23T06:06:00Z",
+  "news_key": "exo-first-snow-circle-chart-carol-no1-three-years-2023-2025",
+  "group": "EXO",
+  "category": "CHART",
+  "headline": "EXO's 'The First Snow' is Korea's No. 1 carol 3 years running",
+  "highlight": "EXO",
+  "sub": "Ahead of Ariana Grande and Mariah Carey on Circle Chart",
+  "photo": "https://cdn.jnilbo.com/news/photo/202612/90000096879_637535_3139.jpg",
+  "photo_alternates": [
+    "https://cdn.mhns.co.kr/news/photo/202612/773624_908876_1123.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "December rank on Circle Chart",
+    "rows": [
+      [
+        "2023",
+        "No. 3 overall"
+      ],
+      [
+        "2024",
+        "No. 9 overall"
+      ],
+      [
+        "2025",
+        "No. 8 overall"
+      ],
+      [
+        "Released",
+        "December 2013"
+      ]
+    ]
+  },
+  "source": "Source: Circle Chart, via Korean media",
+  "caption": "EXO's 'The First Snow' has been Korea's top carol for three winters in a row. ❄️\n\nCircle Chart looked at its December monthly streaming charts from 2021 to 2025, and the 2013 winter song ranked highest among carols in 2023, 2024 and 2025, ahead of Ariana Grande's 'Santa Tell Me' and Mariah Carey's 'All I Want for Christmas Is You'. It placed No. 3, No. 9 and No. 8 overall in those Decembers, and this December's weekly data puts it on track for a fourth year.\n\n📌 Source: Circle Chart, via Korean media\n#EXO #엑소 #TheFirstSnow #CircleChart #EXOL #Christmas #kpop #kpopnews",
+  "sources": [
+    "https://www.mhns.co.kr/news/articleView.html?idxno=773624",
+    "https://www.jnilbo.com/news/articleView.html?idxno=90000096879"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "The First Snow",
+    "artist": "EXO"
+  },
+  "candidate_ids": [
+    "d9f51a344d86"
+  ],
+  "status": "draft"
+}

@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T01:05:00Z",
+ "last_run": "2026-12-23T06:06:00Z",
  "processed": {
   "d7978b721e1e": {
    "at": "2026-12-16T06:10:00Z",
@@ -2536,6 +2536,82 @@
   "5c681d466ea0": {
    "at": "2026-12-23T01:05:00Z",
    "result": "skip:excluded"
+  },
+  "8ac15015d112": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "20261223-1506-jimin-likecrazy-1-5b"
+  },
+  "3d8260ad2f5e": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "20261223-1507-gdragon-solo-tour-2027"
+  },
+  "d9f51a344d86": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "20261223-1508-exo-first-snow-carol-3yrs"
+  },
+  "854cc120955b": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "20261223-1509-finkl-company-kbs-jan15"
+  },
+  "c2b40f21caa4": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "9f99db1273ba": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "b0a25b9d3485": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "17417146ae58": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "de62efea6ce8": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:excluded"
+  },
+  "394c2befc3f0": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "88b691fc8eae": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6dd48e746cb6": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5a36f51314f9": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4a29c7810ff3": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bcf648d8d481": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "152b76dffc4a": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "8a43d8d5a1a7": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "be48258bf53c": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2ff049bf280c": {
+   "at": "2026-12-23T06:06:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }
