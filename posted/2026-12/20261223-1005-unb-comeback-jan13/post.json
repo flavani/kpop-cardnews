@@ -56,8 +56,19 @@
   "candidate_ids": [
     "3fd0f0a983cd"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "27752501584442336",
+    "title": "Groovy Hat",
+    "display_artist": "erloom"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18140027899775873",
+  "permalink": "https://www.instagram.com/reel/DhRhe44IIov/",
+  "published_at": "2026-12-23T02:11:00Z"
 }
