@@ -1,46 +1,6 @@
 {
- "last_run": "2026-12-23T20:15:00Z",
+ "last_run": "2026-12-24T01:06:45Z",
  "processed": {
-  "76dc34267675": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "f56f942122b0": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "294c45edfa3d": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "6798b676cec0": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "3ff99d2f08cf": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "bfde5eb51d67": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "44af1ee2c514": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:excluded"
-  },
-  "30a0dd8204a5": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "fd32e33eeacb": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:not-kpop"
-  },
-  "ed5bd58c4719": {
-   "at": "2026-12-17T01:05:16Z",
-   "result": "skip:excluded"
-  },
   "711ba9a3b361": {
    "at": "2026-12-17T06:06:40Z",
    "result": "20261217-1506-straykids-skz-replay-pt2"
@@ -2564,6 +2524,38 @@
   "124a68d98564": {
    "at": "2026-12-23T20:15:00Z",
    "result": "skip:not-kpop"
+  },
+  "8bc8ea90db47": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "20261224-1006-daesung-kumc-donation"
+  },
+  "d866a76719d4": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "20261224-1006-keyvitup-rukia-apology"
+  },
+  "7214fe74e0b6": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "skip:not-kpop"
+  },
+  "9c2d0edd5389": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "skip:not-kpop"
+  },
+  "01b74b36ce48": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "skip:not-kpop"
+  },
+  "c8c8fbb03ec5": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "skip:duplicate"
+  },
+  "df99939c1670": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "skip:duplicate"
+  },
+  "266febdc259b": {
+   "at": "2026-12-24T01:06:45Z",
+   "result": "skip:excluded"
   }
  }
 }
