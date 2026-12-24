@@ -49,8 +49,19 @@
     "19d51804cd28"
   ],
   "created_at": "2026-12-24T06:06:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2505471799505082",
+    "title": "Glow",
+    "display_artist": "Eveningland"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18105065621426091",
+  "permalink": "https://www.instagram.com/reel/DhUhlKxtpjn/",
+  "published_at": "2026-12-24T06:09:38Z"
 }
