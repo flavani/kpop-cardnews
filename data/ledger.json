@@ -1,250 +1,6 @@
 {
- "last_run": "2026-12-24T06:06:00Z",
+ "last_run": "2026-12-24T11:12:00Z",
  "processed": {
-  "711ba9a3b361": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-straykids-skz-replay-pt2"
-  },
-  "c2ad0336d679": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-taeyong-tytrack2-tour"
-  },
-  "9a2d38bdd71f": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-miyeon-first-fancon"
-  },
-  "3428efd4e3cf": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "20261217-1506-baejinyoung-26"
-  },
-  "5894767775b6": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "be7169ab529d": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "5b0b947c997c": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "40ec9a2f6141": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "813f81b60956": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "5a8bc606fe52": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "09e3ef0d5bdc": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "7ecaa8b99f80": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "2a99af64f75d": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "8113e7518937": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "a79c2b3822ec": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "8c9b5e646cf3": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "04dccab5b6a9": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "2313f0d6d26a": {
-   "at": "2026-12-17T06:06:40Z",
-   "result": "skip:not-kpop"
-  },
-  "496fe698b015": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-bts-arirang-singapore"
-  },
-  "9ad94b6f3a02": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-dean-222"
-  },
-  "6ec3b1e47e3e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
-  },
-  "b4d434ac75ff": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-kimwooseok-kangnaeon-breakup"
-  },
-  "dd88939b15ba": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "20261217-2006-doc-boiler"
-  },
-  "5073b9318a4d": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "2a6444cfdcfd": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "2302bd4fde6a": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "0ce91d80a544": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "326edd2faf01": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "cceb7d00e167": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "e26d52928c88": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "aa3353fa7a9a": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "71573407270f": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "425fa7ff102b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "f35909dfe625": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "32d99212842b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "141c61d3e22d": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "29a29fb204b7": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "6d3a84126df1": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "10616ba2319c": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "017582896784": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "73e18c50d1bf": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "75fccf8dc9c1": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "0591cba8e773": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:not-kpop"
-  },
-  "27d4a8844998": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "096016db2134": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "504c5cf6b4f6": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "7d5672e59b2e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "30ca2311d73b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "a53720976297": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "4b3122cf55ae": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:excluded"
-  },
-  "c3dff8ace70e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "f26a3ffc2d5b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "eaf3cfcec3b8": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "4dbcb835fb8f": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "1c0898eb8e7f": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "d7615fd1ca1e": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "66026901a465": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "08035a65611b": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "a3af3afdb83a": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "b40db10eeac1": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
-  "f3b4d56983d2": {
-   "at": "2026-12-17T11:06:23Z",
-   "result": "skip:duplicate"
-  },
   "6ee1ca5ad245": {
    "at": "2026-12-17T15:05:48Z",
    "result": "20261218-0005-kimsungkyu-break-the-silence"
@@ -2623,6 +2379,94 @@
   },
   "399eb3aa4040": {
    "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "b5e47fe01a2d": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "20261224-2012-viviz-name-return"
+  },
+  "7c7bdd7f6480": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "20261224-2012-seotaiji-hiatus-parents"
+  },
+  "eacc3229e14b": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "20261224-2012-ahof-japan-fanmeeting"
+  },
+  "5d1b4683656e": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "20261224-2012-changmin-xmas-donation"
+  },
+  "356d1007e359": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "e07c7f05c26b": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "1303a670aca4": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "eb8e50e69c65": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "658f9ce5b207": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "8245bf00a04f": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "473c0d56bca1": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "3c7259d37895": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "50aebfd6a277": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "fe91450900a2": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:excluded"
+  },
+  "eebf544c80b5": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "ad426903f723": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2c2319836e89": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "c6a9a886df99": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "65fb85aa0ecb": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "b3d1899f48ad": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "5bcfb4e1a76f": {
+   "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "19713232dd79": {
+   "at": "2026-12-24T11:12:00Z",
    "result": "skip:not-kpop"
   }
  }
