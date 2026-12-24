@@ -51,8 +51,19 @@
   "candidate_ids": [
     "8bc8ea90db47"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "3241602069329291",
+    "title": "Speed (Instrumental)",
+    "display_artist": "Tony Dark Eyes"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18038517179887608",
+  "permalink": "https://www.instagram.com/reel/DhT_UOBBeII/",
+  "published_at": "2026-12-24T01:10:12Z"
 }
