@@ -1,54 +1,57 @@
 {
- "id": "20261224-2012-viviz-name-return",
- "created_at": "2026-12-24T11:12:00Z",
- "news_key": "viviz-eunha-sinb-umji-resume-as-viviz-uncore-dec24-2026",
- "group": "VIVIZ",
- "category": "OFFICIAL",
- "headline": "VIVIZ is back: Eunha, SinB and Umji reclaim their name",
- "highlight": "VIVIZ",
- "sub": "New agency UNCORE confirms the trio will promote as VIVIZ again",
- "photo": "https://isp.edailystatic.com/data/isp/image/2026/10/05/isp20261005000033.1080x.0.jpg",
- "photo_alternates": [
-  "https://isp.edailystatic.com/data/isp/image/2026/10/05/isp20261005000034.1080x.0.jpg",
-  "https://cdn.specialtimes.co.kr/news/photo/202612/502311_482270_568.jpg"
- ],
- "focus": "50% 40%",
- "credit": "Photo: UNCORE",
- "info": {
-  "title": "At a glance",
-  "rows": [
-   [
-    "Group",
-    "VIVIZ (Eunha, SinB, Umji)"
-   ],
-   [
-    "Agency",
-    "UNCORE"
-   ],
-   [
-    "Announced",
-    "Dec 24"
-   ],
-   [
-    "Channels",
-    "Official VIVIZ SNS, run by UNCORE"
-   ]
-  ]
- },
- "source": "Source: Official statement from UNCORE",
- "caption": "Eunha, SinB and Umji are officially VIVIZ again!\n\nOn Dec 24, their agency UNCORE announced that the trio will continue promoting under the group name VIVIZ. UNCORE will now run VIVIZ's existing official social media channels, and updates from the 'EUNHA SINB UMJI' accounts will move there. The agency thanked Na.V for waiting and said the members will show more diverse activities ahead.\n\n📌 Source: Official statement from UNCORE, via Korean media\n#VIVIZ #비비지 #Eunha #SinB #Umji #GFRIEND #NaV #kpop #kpopnews",
- "sources": [
-  "https://www.starnewskorea.com/music/2026/12/24/2026122419120920216",
-  "https://www.specialtimes.co.kr/news/articleView.html?idxno=502311"
- ],
- "sensitivity": "normal",
- "hook": 8,
- "song": {
-  "title": "La La Love Me",
-  "artist": "VIVIZ"
- },
- "candidate_ids": [
-  "b5e47fe01a2d"
- ],
- "status": "draft"
+  "id": "20261224-2012-viviz-name-return",
+  "created_at": "2026-12-24T11:12:00Z",
+  "news_key": "viviz-eunha-sinb-umji-resume-as-viviz-uncore-dec24-2026",
+  "group": "VIVIZ",
+  "category": "OFFICIAL",
+  "headline": "VIVIZ is back: Eunha, SinB and Umji reclaim their name",
+  "highlight": "VIVIZ",
+  "sub": "New agency UNCORE confirms the trio will promote as VIVIZ again",
+  "photo": "https://isp.edailystatic.com/data/isp/image/2026/10/05/isp20261005000033.1080x.0.jpg",
+  "photo_alternates": [
+    "https://isp.edailystatic.com/data/isp/image/2026/10/05/isp20261005000034.1080x.0.jpg",
+    "https://cdn.specialtimes.co.kr/news/photo/202612/502311_482270_568.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: UNCORE",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Group",
+        "VIVIZ (Eunha, SinB, Umji)"
+      ],
+      [
+        "Agency",
+        "UNCORE"
+      ],
+      [
+        "Announced",
+        "Dec 24"
+      ],
+      [
+        "Channels",
+        "Official VIVIZ SNS, run by UNCORE"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from UNCORE",
+  "caption": "Eunha, SinB and Umji are officially VIVIZ again!\n\nOn Dec 24, their agency UNCORE announced that the trio will continue promoting under the group name VIVIZ. UNCORE will now run VIVIZ's existing official social media channels, and updates from the 'EUNHA SINB UMJI' accounts will move there. The agency thanked Na.V for waiting and said the members will show more diverse activities ahead.\n\n📌 Source: Official statement from UNCORE, via Korean media\n#VIVIZ #비비지 #Eunha #SinB #Umji #GFRIEND #NaV #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/music/2026/12/24/2026122419120920216",
+    "https://www.specialtimes.co.kr/news/articleView.html?idxno=502311"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "La La Love Me",
+    "artist": "VIVIZ"
+  },
+  "candidate_ids": [
+    "b5e47fe01a2d"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

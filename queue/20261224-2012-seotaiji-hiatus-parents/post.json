@@ -1,32 +1,35 @@
 {
- "id": "20261224-2012-seotaiji-hiatus-parents",
- "created_at": "2026-12-24T11:12:00Z",
- "news_key": "seo-taiji-christmas-eve-message-2026-pause-caring-for-parents-not-retirement",
- "group": "Seo Taiji",
- "category": "OFFICIAL",
- "headline": "Seo Taiji pauses music to care for his parents",
- "highlight": "Seo Taiji",
- "sub": "\"Retirement isn't the right word,\" he says in a Christmas Eve post",
- "photo": "https://korean-vibe.com/news/data/20261224/yna1065624916331167_254.jpg",
- "photo_alternates": [
-  "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224163300005_02_i_P4.jpg"
- ],
- "focus": "50% 30%",
- "credit": "Photo: Seo Taiji Instagram",
- "source": "Source: Seo Taiji's official SNS, via Korean media",
- "caption": "K-pop pioneer Seo Taiji says he is taking a temporary break to care for his parents.\n\nIn his annual Christmas Eve message on Dec 24, he shared that his parents have needed constant care in recent years, and that he is by their side. He asked fans to see this as a temporary pause rather than retirement: \"Retirement isn't the right word,\" he wrote, adding that he still has plenty of music he wants to make and will dive back into work when the time comes.\n\n📌 Source: Seo Taiji's official SNS, via Korean media\n#SeoTaiji #서태지 #SeoTaijiAndBoys #kpoplegend #kpop #kpopnews",
- "sources": [
-  "https://www.hankyung.com/article/2026122415007",
-  "https://supple.kr/news/cmy1e4m23ae1fz2y9i0d4m5wq"
- ],
- "sensitivity": "official_statement",
- "hook": 7,
- "song": {
-  "title": "Christmalo.win",
-  "artist": "Seo Taiji"
- },
- "candidate_ids": [
-  "7c7bdd7f6480"
- ],
- "status": "draft"
+  "id": "20261224-2012-seotaiji-hiatus-parents",
+  "created_at": "2026-12-24T11:12:00Z",
+  "news_key": "seo-taiji-christmas-eve-message-2026-pause-caring-for-parents-not-retirement",
+  "group": "Seo Taiji",
+  "category": "OFFICIAL",
+  "headline": "Seo Taiji pauses music to care for his parents",
+  "highlight": "Seo Taiji",
+  "sub": "\"Retirement isn't the right word,\" he says in a Christmas Eve post",
+  "photo": "https://korean-vibe.com/news/data/20261224/yna1065624916331167_254.jpg",
+  "photo_alternates": [
+    "https://img.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224163300005_02_i_P4.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Seo Taiji Instagram",
+  "source": "Source: Seo Taiji's official SNS, via Korean media",
+  "caption": "K-pop pioneer Seo Taiji says he is taking a temporary break to care for his parents.\n\nIn his annual Christmas Eve message on Dec 24, he shared that his parents have needed constant care in recent years, and that he is by their side. He asked fans to see this as a temporary pause rather than retirement: \"Retirement isn't the right word,\" he wrote, adding that he still has plenty of music he wants to make and will dive back into work when the time comes.\n\n📌 Source: Seo Taiji's official SNS, via Korean media\n#SeoTaiji #서태지 #SeoTaijiAndBoys #kpoplegend #kpop #kpopnews",
+  "sources": [
+    "https://www.hankyung.com/article/2026122415007",
+    "https://supple.kr/news/cmy1e4m23ae1fz2y9i0d4m5wq"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "Christmalo.win",
+    "artist": "Seo Taiji"
+  },
+  "candidate_ids": [
+    "7c7bdd7f6480"
+  ],
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }
