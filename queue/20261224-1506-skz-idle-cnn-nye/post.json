@@ -52,5 +52,8 @@
     "c50fa7fa0bdb"
   ],
   "created_at": "2026-12-24T06:06:00Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
