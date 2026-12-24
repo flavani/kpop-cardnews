@@ -44,8 +44,19 @@
   "candidate_ids": [
     "d866a76719d4"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "612291812716191",
+    "title": "Hype Beast",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18126421763284639",
+  "permalink": "https://www.instagram.com/reel/DhUGWIQAK4T/",
+  "published_at": "2026-12-24T02:11:36Z"
 }
