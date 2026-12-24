@@ -768,3 +768,4 @@
 {"at": "2026-12-24T12:16:54Z", "run": "51572871297", "attempt": 2, "posted": 2, "outcome": "posted", "msg": "published 20261224-2012-changmin-xmas-donation: https://www.instagram.com/reel/DhVLoWrhubv/"}
 {"at": "2026-12-24T13:18:11Z", "run": "51572871297", "attempt": 3, "posted": 3, "outcome": "posted", "msg": "published 20261224-2012-seotaiji-hiatus-parents: https://www.instagram.com/reel/DhVSoTahISV/"}
 {"at": "2026-12-24T14:19:38Z", "run": "51572871297", "attempt": 4, "posted": 4, "outcome": "posted", "msg": "published 20261224-2012-viviz-name-return: https://www.instagram.com/reel/DhVZqlaB1Ie/"}
+{"at": "2026-12-24T15:07:27Z", "run": "51611081941", "attempt": 1, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 48 min ago, need 55 min"}
