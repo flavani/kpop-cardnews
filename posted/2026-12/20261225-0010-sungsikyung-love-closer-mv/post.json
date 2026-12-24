@@ -49,8 +49,19 @@
     "1458f7dece45"
   ],
   "created_at": "2026-12-24T15:06:01Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "9121939431256694",
+    "title": "Heart & Soul (Instrumental)",
+    "display_artist": "Company Money"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18093734489286043",
+  "permalink": "https://www.instagram.com/reel/DhVui5tia8K/",
+  "published_at": "2026-12-24T17:22:08Z"
 }
