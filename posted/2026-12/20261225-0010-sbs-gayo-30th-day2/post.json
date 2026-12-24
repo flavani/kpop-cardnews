@@ -59,8 +59,19 @@
     "f16ede6e204e"
   ],
   "created_at": "2026-12-24T15:06:01Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1011961334426779",
+    "title": "Stillness",
+    "display_artist": "Daria Novo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17919746709591733",
+  "permalink": "https://www.instagram.com/reel/DhVnf6JviM6/",
+  "published_at": "2026-12-24T16:20:35Z"
 }

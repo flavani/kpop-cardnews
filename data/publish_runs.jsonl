@@ -771,3 +771,4 @@
 {"at": "2026-12-24T15:07:27Z", "run": "51611081941", "attempt": 1, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 48 min ago, need 55 min"}
 {"at": "2026-12-24T15:12:29Z", "run": "51611081941", "attempt": 2, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 53 min ago, need 55 min"}
 {"at": "2026-12-24T15:19:01Z", "run": "51611081941", "attempt": 3, "posted": 1, "outcome": "posted", "msg": "published 20261225-0010-nssign-injunction: https://www.instagram.com/reel/DhVgdZZoenO/"}
+{"at": "2026-12-24T16:20:35Z", "run": "51611081941", "attempt": 4, "posted": 2, "outcome": "posted", "msg": "published 20261225-0010-sbs-gayo-30th-day2: https://www.instagram.com/reel/DhVnf6JviM6/"}
