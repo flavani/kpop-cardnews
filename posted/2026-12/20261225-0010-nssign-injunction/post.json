@@ -49,8 +49,19 @@
     "0dcfa4d8bab4"
   ],
   "created_at": "2026-12-24T15:06:01Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "150504705576125",
+    "title": "Quirky Bossa (Vocals)",
+    "display_artist": "Scott Dugdale"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18128794432931237",
+  "permalink": "https://www.instagram.com/reel/DhVgdZZoenO/",
+  "published_at": "2026-12-24T15:19:01Z"
 }
