@@ -28,8 +28,19 @@
   "candidate_ids": [
     "7c7bdd7f6480"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "661642533260913",
+    "title": "Who You Are",
+    "display_artist": "Ruby Amanfu"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18244689565319173",
+  "permalink": "https://www.instagram.com/reel/DhVSoTahISV/",
+  "published_at": "2026-12-24T13:18:11Z"
 }
