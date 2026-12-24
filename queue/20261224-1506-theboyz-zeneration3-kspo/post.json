@@ -1,0 +1,62 @@
+{
+  "id": "20261224-1506-theboyz-zeneration3-kspo",
+  "news_key": "the-boyz-zeneration-3-kspo-dome-dec24-27-first-concert-new-label",
+  "group": "THE BOYZ",
+  "category": "CONCERT",
+  "headline": "THE BOYZ open sold-out 'ZENERATION Ⅲ' tonight",
+  "highlight": "THE BOYZ",
+  "sub": "First 9-member solo concert under new label 78 RECORDS",
+  "photo": "https://static.inews24.com/v1/7a15e181ee909a.jpg",
+  "focus": "50% 30%",
+  "credit": "Photo: 78 RECORDS",
+  "info": {
+    "title": "Concert details",
+    "rows": [
+      [
+        "Venue",
+        "KSPO DOME, Seoul"
+      ],
+      [
+        "Dec 24",
+        "7:30 PM KST"
+      ],
+      [
+        "Dec 25",
+        "6 PM KST"
+      ],
+      [
+        "Dec 26",
+        "5 PM KST"
+      ],
+      [
+        "Dec 27",
+        "4 PM KST"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "All 4 shows sold out in November",
+      "First solo concert in about 8 months",
+      "Original 'ZENERATION' production team returns"
+    ]
+  },
+  "source": "Source: Korean media",
+  "caption": "THE BOYZ are spending Christmas on stage. Their 2026 solo concert 'ZENERATION Ⅲ' opens tonight at KSPO DOME in Seoul and runs through Dec 27.\n\nIt's the group's first solo show as nine under their new label 78 RECORDS, and all four nights sold out back in November. The team behind the first 'ZENERATION' in 2023 is back for the third chapter.\n\n📌 Source: via Korean media\n#THEBOYZ #더보이즈 #THEB #ZENERATION3 #KSPODOME #kpopconcert #kpop #kpopnews",
+  "sources": [
+    "https://www.slist.kr/news/articleView.html?idxno=792073",
+    "https://www.joynews24.com/view/9991648"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "THRILL RIDE",
+    "artist": "THE BOYZ"
+  },
+  "candidate_ids": [
+    "f4fbe8115481"
+  ],
+  "created_at": "2026-12-24T06:06:00Z",
+  "status": "draft"
+}

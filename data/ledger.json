@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T01:06:45Z",
+ "last_run": "2026-12-24T06:06:00Z",
  "processed": {
   "711ba9a3b361": {
    "at": "2026-12-17T06:06:40Z",
@@ -2556,6 +2556,74 @@
   "266febdc259b": {
    "at": "2026-12-24T01:06:45Z",
    "result": "skip:excluded"
+  },
+  "2128f3402311": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "20261224-1506-ive-mufg-stadium-jul2027"
+  },
+  "c50fa7fa0bdb": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "20261224-1506-skz-idle-cnn-nye"
+  },
+  "19d51804cd28": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "20261224-1506-ateez-melon-2026-streams"
+  },
+  "f4fbe8115481": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "20261224-1506-theboyz-zeneration3-kspo"
+  },
+  "d67535b9ab70": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "8fcb55a06c49": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4aa2b2fe45e8": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bc63dc288714": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d505223ae51b": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "3dfa361dcc8d": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "fabba795ecc6": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "daacc57a4b42": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "12196b2cb841": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "be5c71f0fb7e": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "97ec4ed4cfb5": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e3e9b952e4e6": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "399eb3aa4040": {
+   "at": "2026-12-24T06:06:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }

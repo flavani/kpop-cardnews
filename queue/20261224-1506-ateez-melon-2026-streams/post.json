@@ -1,0 +1,53 @@
+{
+  "id": "20261224-1506-ateez-melon-2026-streams",
+  "news_key": "ateez-melon-2026-year-end-75-82m-streams-2-6x",
+  "group": "ATEEZ",
+  "category": "CHART",
+  "headline": "ATEEZ hit 75.8M Melon streams in 2026, up 2.6x",
+  "highlight": "ATEEZ",
+  "sub": "'BAD' led the surge with over 31 million plays",
+  "photo": "https://i.ytimg.com/vi/-q_S27LbNKU/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/-q_S27LbNKU/sddefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: KQ ENTERTAINMENT",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Streams",
+        "75.82M (2025: 28.14M)"
+      ],
+      [
+        "Listeners",
+        "1.71M, about 3x"
+      ],
+      [
+        "Top song",
+        "'BAD' – 31.03M plays"
+      ],
+      [
+        "Peak",
+        "No. 7 on Melon daily chart"
+      ]
+    ]
+  },
+  "source": "Source: Melon 2026 Year-End Review via Korean media",
+  "caption": "ATEEZ had a breakout year on Korea's biggest music app. According to Melon's 2026 Year-End Review, the group racked up about 75.82 million streams this year.\n\nThat's more than 2.6 times last year's 28.14 million, and their listener count roughly tripled to 1.71 million. The engine was 'BAD', the title track of 'GOLDEN HOUR : Part.5', with over 31 million plays and a peak of No. 7 on Melon's daily chart.\n\n📌 Source: Melon, via Korean media\n#ATEEZ #에이티즈 #ATINY #BAD #GOLDENHOUR #Melon #kpop #kpopnews",
+  "sources": [
+    "https://sbsstar.net/article/N1008908159/ateez-hits-7582-million-streams-on-melon-this-year-soaring-26fold-from-2025",
+    "https://www.lawissue.co.kr/view.php?ud=202612241232158561204ead0791_12"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "BAD",
+    "artist": "ATEEZ"
+  },
+  "candidate_ids": [
+    "19d51804cd28"
+  ],
+  "created_at": "2026-12-24T06:06:00Z",
+  "status": "draft"
+}
