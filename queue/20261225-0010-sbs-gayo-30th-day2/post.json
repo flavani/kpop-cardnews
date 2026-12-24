@@ -59,5 +59,8 @@
     "f16ede6e204e"
   ],
   "created_at": "2026-12-24T15:06:01Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
