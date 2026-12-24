@@ -1,42 +1,6 @@
 {
- "last_run": "2026-12-24T11:12:00Z",
+ "last_run": "2026-12-24T15:06:01Z",
  "processed": {
-  "6ee1ca5ad245": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "20261218-0005-kimsungkyu-break-the-silence"
-  },
-  "4bb504f84cab": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "20261218-0005-mark-lee-seasons-1999-band"
-  },
-  "2ef167d06e39": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "20261218-0005-kpop-idol-encyclopedia"
-  },
-  "5b304be0819c": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:excluded"
-  },
-  "5ad58d0bcd8f": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:excluded"
-  },
-  "91dc8f306161": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "8e4fb50f30f7": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "29754487ba2a": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
-  "1a1f562564ef": {
-   "at": "2026-12-17T15:05:48Z",
-   "result": "skip:not-kpop"
-  },
   "0c26e42a3c85": {
    "at": "2026-12-17T20:04:55Z",
    "result": "20261218-0505-coii-bluff"
@@ -2467,6 +2431,42 @@
   },
   "19713232dd79": {
    "at": "2026-12-24T11:12:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f16ede6e204e": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "20261225-0010-sbs-gayo-30th-day2"
+  },
+  "0dcfa4d8bab4": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "20261225-0010-nssign-injunction"
+  },
+  "1458f7dece45": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "20261225-0010-sungsikyung-love-closer-mv"
+  },
+  "b7be6046bf9f": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "skip:not-kpop"
+  },
+  "22d5ae720704": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "skip:not-kpop"
+  },
+  "e4a9073e3b24": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "skip:not-kpop"
+  },
+  "124f32d8b2c6": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "skip:excluded"
+  },
+  "28cff77c47ff": {
+   "at": "2026-12-24T15:06:01Z",
+   "result": "skip:not-kpop"
+  },
+  "b1e6ab1d033b": {
+   "at": "2026-12-24T15:06:01Z",
    "result": "skip:not-kpop"
   }
  }
