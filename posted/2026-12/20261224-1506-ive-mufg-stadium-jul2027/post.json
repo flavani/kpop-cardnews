@@ -60,8 +60,19 @@
     "2128f3402311"
   ],
   "created_at": "2026-12-24T06:06:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1228535308045115",
+    "title": "Party People",
+    "display_artist": "Chela Rivas"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18120922994611678",
+  "permalink": "https://www.instagram.com/reel/DhUon1xxX_d/",
+  "published_at": "2026-12-24T07:11:10Z"
 }
