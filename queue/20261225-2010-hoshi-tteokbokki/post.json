@@ -8,16 +8,53 @@
   "highlight": "HOSHI",
   "sub": "A self-written song he recorded for fans waiting on him",
   "photo": "https://i.ytimg.com/vi/GxnKvB1MRms/maxresdefault.jpg",
-  "photo_alternates": ["https://img.mydaily.co.kr/photos/2026/12/25/2026122508100916031_l.jpg", "https://img.mydaily.co.kr/photos/2026/12/25/2026122508100808396_l.jpg"],
+  "photo_alternates": [
+    "https://img.mydaily.co.kr/photos/2026/12/25/2026122508100916031_l.jpg",
+    "https://img.mydaily.co.kr/photos/2026/12/25/2026122508100808396_l.jpg"
+  ],
   "focus": "50% 35%",
   "credit": "Photo: PLEDIS Entertainment",
-  "info": {"title": "At a glance", "rows": [["Release", "Dec 25, 6 PM KST"], ["Song", "'TTEOKBOKKI' + MV"], ["Credits", "Lyrics & music by HOSHI"], ["Recorded", "Aug 2025"]]},
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 25, 6 PM KST"
+      ],
+      [
+        "Song",
+        "'TTEOKBOKKI' + MV"
+      ],
+      [
+        "Credits",
+        "Lyrics & music by HOSHI"
+      ],
+      [
+        "Recorded",
+        "Aug 2025"
+      ]
+    ]
+  },
   "source": "Source: PLEDIS Entertainment via Korean media",
   "caption": "SEVENTEEN's HOSHI surprised fans with a brand-new song, 'TTEOKBOKKI', on Christmas Day 🎄🌶️\n\nReleased Dec 25 at 6 PM KST with a music video, the track compares falling for someone to sweet-and-spicy tteokbokki — one taste and you keep coming back. HOSHI took part in writing the lyrics and music, and recorded it in August last year with the fans who'd be waiting for him in mind. It follows his October single 'BOYFRIEND'.\n\n📌 Source: PLEDIS Entertainment via Korean media (My Daily, Slist)\n#HOSHI #SEVENTEEN #세븐틴 #TTEOKBOKKI #CARAT #kpopchristmas #kpop #kpopnews",
-  "sources": ["https://www.mydaily.co.kr/page/view/2026122508075869246", "https://www.slist.kr/news/articleView.html?idxno=792430", "https://www.soompi.com/article/1900451wpp/watch-seventeens-hoshi-gifts-fans-a-little-christmas-treat-with-adorable-mv-for-tteokbokki"],
+  "sources": [
+    "https://www.mydaily.co.kr/page/view/2026122508075869246",
+    "https://www.slist.kr/news/articleView.html?idxno=792430",
+    "https://www.soompi.com/article/1900451wpp/watch-seventeens-hoshi-gifts-fans-a-little-christmas-treat-with-adorable-mv-for-tteokbokki"
+  ],
   "sensitivity": "normal",
   "hook": 8,
-  "song": {"title": "TTEOKBOKKI", "artist": "HOSHI"},
-  "candidate_ids": ["d547168ef7c9", "4eabecfbe547", "240d94cc408e"],
-  "status": "draft"
+  "song": {
+    "title": "TTEOKBOKKI",
+    "artist": "HOSHI"
+  },
+  "candidate_ids": [
+    "d547168ef7c9",
+    "4eabecfbe547",
+    "240d94cc408e"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
