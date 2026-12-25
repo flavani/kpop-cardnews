@@ -17,10 +17,22 @@
   "info": {
     "title": "Debut details",
     "rows": [
-      ["Debut", "Jan 11, 2027, 6 PM KST"],
-      ["EP", "1st EP 'out of the blue'"],
-      ["Title", "'Bye 100 Times'"],
-      ["Tracks", "6 songs incl. 'Don't Forget Sweet'"]
+      [
+        "Debut",
+        "Jan 11, 2027, 6 PM KST"
+      ],
+      [
+        "EP",
+        "1st EP 'out of the blue'"
+      ],
+      [
+        "Title",
+        "'Bye 100 Times'"
+      ],
+      [
+        "Tracks",
+        "6 songs incl. 'Don't Forget Sweet'"
+      ]
     ]
   },
   "source": "Source: JYP Entertainment",
@@ -31,7 +43,15 @@
   ],
   "sensitivity": "normal",
   "hook": 5,
-  "song": {"title": "Aerotherapy", "artist": "oftheblue"},
-  "candidate_ids": ["f2bf1a06093d"],
-  "status": "draft"
+  "song": {
+    "title": "Aerotherapy",
+    "artist": "oftheblue"
+  },
+  "candidate_ids": [
+    "f2bf1a06093d"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
