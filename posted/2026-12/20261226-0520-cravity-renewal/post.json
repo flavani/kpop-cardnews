@@ -51,8 +51,19 @@
   "candidate_ids": [
     "1211e9869272"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1016828648951288",
+    "title": "Party Mood",
+    "display_artist": "Gia Sky"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18162182884520688",
+  "permalink": "https://www.instagram.com/reel/DhYnAwuy_eD/",
+  "published_at": "2026-12-25T20:14:00Z"
 }
