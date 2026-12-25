@@ -1,110 +1,6 @@
 {
- "last_run": "2026-12-25T06:07:00Z",
+ "last_run": "2026-12-25T11:10:00Z",
  "processed": {
-  "ee74a4ac0474": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-music-core-japan-2027-lineup"
-  },
-  "a0e8004e2dba": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-kpop-album-sales-100m"
-  },
-  "32725a363721": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-kimchaewon-minami-leemujin-service"
-  },
-  "c0436a34e297": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "20261218-2005-leesora-remake-part1"
-  },
-  "daae4f37c7a6": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "32fee5d03884": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "491bc6c41735": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "f0c9f793ce62": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "583f96e89762": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "72d4f297f4b7": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cb49128cec46": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "23c3039714a2": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0f410b80436b": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b4c882d380dc": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "83202017cda9": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3604e15e1f3e": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7971ddb1b440": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a227ebc9880d": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "179d4f1aaafb": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "72ffd9a363d1": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4f20de8a8f4a": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "295251328b6e": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "69f54f9a1a24": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "fc7cf800adb3": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "d976f4d29e9e": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "7aab8a592ad1": {
-   "at": "2026-12-18T11:06:00Z",
-   "result": "skip:excluded"
-  },
   "4dc3402a7c1b": {
    "at": "2026-12-18T15:06:00Z",
    "result": "20261219-0006-bestie-music-bank-first-win"
@@ -2504,6 +2400,62 @@
   "e4891bd816d4": {
    "at": "2026-12-25T06:07:00Z",
    "result": "skip:duplicate"
+  },
+  "d547168ef7c9": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "20261225-2010-hoshi-tteokbokki"
+  },
+  "4eabecfbe547": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "20261225-2010-hoshi-tteokbokki"
+  },
+  "240d94cc408e": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "20261225-2010-hoshi-tteokbokki"
+  },
+  "17b2ebef9f5f": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:duplicate"
+  },
+  "639d57f14978": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:duplicate"
+  },
+  "eb9047a1be43": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "08273a42391c": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "6146cde80b37": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "16681138fb6f": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:excluded"
+  },
+  "6902ca4f86e4": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "dc0935c947d9": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f6dc10fc28df": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6dbf69e61828": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:not-kpop"
+  },
+  "3a3db211066c": {
+   "at": "2026-12-25T11:10:00Z",
+   "result": "skip:not-kpop"
   }
  }
 }
