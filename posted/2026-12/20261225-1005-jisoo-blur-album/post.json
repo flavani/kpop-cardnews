@@ -58,8 +58,19 @@
   "candidate_ids": [
     "8eca2a286e66"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "23939038495769960",
+    "title": "Luxe Motion (Instrumental)",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17945543826404683",
+  "permalink": "https://www.instagram.com/reel/DhWq_0vRIO4/",
+  "published_at": "2026-12-25T02:10:21Z"
 }
