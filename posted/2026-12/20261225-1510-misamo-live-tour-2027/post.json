@@ -60,8 +60,19 @@
     "12544016f6eb"
   ],
   "created_at": "2026-12-25T06:07:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "4367674360124219",
+    "title": "My Everything",
+    "display_artist": "Otis McDonald"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18657118891051308",
+  "permalink": "https://www.instagram.com/reel/DhXUdnUqUpB/",
+  "published_at": "2026-12-25T08:12:39Z"
 }
