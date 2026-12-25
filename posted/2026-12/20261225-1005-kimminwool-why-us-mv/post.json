@@ -28,8 +28,19 @@
   "candidate_ids": [
     "ae352633a033"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "722326343405794",
+    "title": "OK OK",
+    "display_artist": "Company Money"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18115765697242038",
+  "permalink": "https://www.instagram.com/reel/DhW5FilRAEf/",
+  "published_at": "2026-12-25T04:13:35Z"
 }
