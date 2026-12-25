@@ -52,8 +52,19 @@
     "79a8e07c1e8b"
   ],
   "created_at": "2026-12-25T06:07:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "856396656103525",
+    "title": "Wonderful Day (feat. Sharkie J)",
+    "display_artist": "Neko Fuzz"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17967155699996257",
+  "permalink": "https://www.instagram.com/reel/DhXGbjbztvM/",
+  "published_at": "2026-12-25T06:10:01Z"
 }
