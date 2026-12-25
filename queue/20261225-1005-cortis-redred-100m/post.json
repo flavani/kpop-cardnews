@@ -1,0 +1,57 @@
+{
+  "id": "20261225-1005-cortis-redred-100m",
+  "created_at": "2026-12-25T01:05:57Z",
+  "news_key": "cortis-redred-mv-100m-youtube-views-dec25-fastest",
+  "group": "CORTIS",
+  "category": "CHART",
+  "headline": "CORTIS' 'REDRED' MV hits 100 million views",
+  "highlight": "CORTIS",
+  "sub": "Their fastest MV to 100M, beating 'FaSHioN' by nearly 4 months",
+  "photo": "https://i.ytimg.com/vi/U6BDbXIah-Y/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/i/o-640/21/2026/05/2026050317511140320_1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "MV",
+        "'REDRED'"
+      ],
+      [
+        "Released",
+        "Apr 20, 6 PM KST"
+      ],
+      [
+        "Milestone",
+        "100M views, Dec 25 ~2 AM KST"
+      ],
+      [
+        "Time",
+        "About 8 months, 4 days"
+      ],
+      [
+        "Count",
+        "2nd CORTIS MV at 100M"
+      ]
+    ]
+  },
+  "source": "Source: YouTube, via Soompi",
+  "caption": "CORTIS' 'REDRED' music video has crossed 100 million views on YouTube.\n\nThe MV reached the mark around 2 AM KST on Christmas Day, about 8 months and 4 days after its April 20 release. That makes it their fastest MV to 100 million and their second after 'FaSHioN,' which took nearly a year.\n\n📌 Source: YouTube, via Soompi\n#CORTIS #REDRED #코르티스 #BIGHIT #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1900304wpp/cortiss-redred-becomes-their-fastest-mv-to-hit-100-million-views",
+    "https://shiningawards.com/cortiss-redred-surpasses-100-million-views-as-fastest-mv-yet/"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "REDRED",
+    "artist": "CORTIS"
+  },
+  "candidate_ids": [
+    "07f08be89a08"
+  ],
+  "status": "draft"
+}

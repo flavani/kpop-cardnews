@@ -1,50 +1,6 @@
 {
- "last_run": "2026-12-24T20:05:39Z",
+ "last_run": "2026-12-25T01:05:57Z",
  "processed": {
-  "ec97b39c3d94": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "20261218-1005-evan-snuh-childrens-hospital"
-  },
-  "5c3b3a048329": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "20261218-1005-wego6-1004-goguma-remix"
-  },
-  "80c81d30da6e": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "20261218-1005-ahnsolhee-wish-i-could-hold-you"
-  },
-  "dbdc3047622d": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "ed61de3c00e1": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "d895c079d17f": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "4a3dafce52e3": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "b3893c81a1cd": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "ab31e4e0a622": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "137363e9d6c6": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:not-kpop"
-  },
-  "5c163b0ffadb": {
-   "at": "2026-12-18T01:05:28Z",
-   "result": "skip:excluded"
-  },
   "67b1a4b72d9d": {
    "at": "2026-12-18T06:06:15Z",
    "result": "20261218-1505-newjeans-ador-legal-action"
@@ -2488,6 +2444,46 @@
   "d4fe7de08743": {
    "at": "2026-12-24T20:05:39Z",
    "result": "skip:not-kpop"
+  },
+  "8eca2a286e66": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "20261225-1005-jisoo-blur-album"
+  },
+  "cd365939e959": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "20261225-1005-katseye-animal-200m"
+  },
+  "07f08be89a08": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "20261225-1005-cortis-redred-100m"
+  },
+  "ae352633a033": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "20261225-1005-kimminwool-why-us-mv"
+  },
+  "df45ce346ea0": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "skip:not-kpop"
+  },
+  "ef41ed292887": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "skip:not-kpop"
+  },
+  "4ac3ae3e78f2": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "skip:not-kpop"
+  },
+  "d873d8113b6d": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "skip:excluded"
+  },
+  "e396d081ef59": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "skip:excluded"
+  },
+  "0c3cf2fd9f18": {
+   "at": "2026-12-25T01:05:57Z",
+   "result": "skip:excluded"
   }
  }
 }

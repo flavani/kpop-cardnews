@@ -1,0 +1,62 @@
+{
+  "id": "20261225-1005-jisoo-blur-album",
+  "created_at": "2026-12-25T01:05:57Z",
+  "news_key": "blackpink-jisoo-first-studio-album-blur-teaser-apr2-2027-announce-dec24",
+  "group": "JISOO",
+  "category": "TEASER",
+  "headline": "BLACKPINK's Jisoo sets Apr 2 for first full album 'blur'",
+  "highlight": "Jisoo",
+  "sub": "Christmas Eve teaser: 'before it all comes into focus'",
+  "photo": "https://cdn.frame-less.co.kr/news/photo/202612/6675_17887_612.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16308832_2127034_445.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: BLISSOO",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Album",
+        "1st studio album 'blur'"
+      ],
+      [
+        "Release",
+        "Apr 2, 2027"
+      ],
+      [
+        "Teaser",
+        "Dec 24 via official SNS"
+      ],
+      [
+        "Label",
+        "BLISSOO"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Her first full-length solo album",
+      "Follows pre-release singles 'CLICK' and 'ADDICTED'",
+      "Tracklist not revealed yet"
+    ]
+  },
+  "source": "Source: Jisoo's official SNS, via Korean media",
+  "caption": "BLACKPINK's Jisoo is coming with her first full-length solo album, 'blur,' on April 2, 2027.\n\nShe dropped the first teaser on Christmas Eve with the line \"before it all comes into focus\" and the words \"The First Studio Album.\" The album follows her pre-release singles 'CLICK' and 'ADDICTED.' The tracklist hasn't been revealed yet.\n\n📌 Source: Jisoo's official SNS (via Korean media)\n#JISOO #BLACKPINK #blur #지수 #kpopcomeback #kpop #kpopnews",
+  "sources": [
+    "https://www.frame-less.co.kr/news/articleView.html?idxno=6675",
+    "https://www.yahoo.com/entertainment/music/new-albums/articles/jisoo-announces-debut-solo-album-214358302.html",
+    "https://www.pap-magazine.com/article/jisoo-first-solo-album-blur-christmas-eve"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "ADDICTED",
+    "artist": "JISOO"
+  },
+  "candidate_ids": [
+    "8eca2a286e66"
+  ],
+  "status": "draft"
+}
