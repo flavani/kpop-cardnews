@@ -1,0 +1,37 @@
+{
+  "id": "20261226-0005-oftheblue-dfs-teaser",
+  "created_at": "2026-12-25T15:05:00Z",
+  "news_key": "oftheblue-dont-forget-sweet-mv-teaser-dec25",
+  "group": "oftheblue",
+  "category": "TEASER",
+  "headline": "oftheblue tease 'Don't Forget Sweet' MV before debut",
+  "highlight": "oftheblue",
+  "sub": "A Christmas Day first look at a track from debut EP 'out of the blue'",
+  "photo": "https://i.ytimg.com/vi/xR-DUoiqAzQ/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/0SIaCaf6MDQ/maxresdefault.jpg",
+    "https://images.khan.co.kr/article/2026/12/14/news-p.v1.20261214.44b7848b72e84f08aa99d7d7760c1121_P1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "Debut details",
+    "rows": [
+      ["Debut", "Jan 11, 2027, 6 PM KST"],
+      ["EP", "1st EP 'out of the blue'"],
+      ["Title", "'Bye 100 Times'"],
+      ["Tracks", "6 songs incl. 'Don't Forget Sweet'"]
+    ]
+  },
+  "source": "Source: JYP Entertainment",
+  "caption": "oftheblue have dropped the MV teaser for 'Don't Forget Sweet' ahead of their debut.\n\nThe JYP Entertainment boy group from the SQU4D label (Jayden, Shane, Cha Min-joon, Kang Ian) debuts Jan 11, 2027 at 6 PM KST with 1st EP 'out of the blue'. 'Don't Forget Sweet' is one of the EP's six tracks, alongside title track 'Bye 100 Times' and pre-release 'Aerotherapy'. Youngest member Kang Ian helped write its lyrics.\n\n📌 Source: JYP Entertainment (via Korean media)\n#oftheblue #오브더블루 #DontForgetSweet #outoftheblue #JYP #kpopdebut #kpop #kpopnews",
+  "sources": [
+    "https://www.youtube.com/watch?v=xR-DUoiqAzQ",
+    "https://sports.khan.co.kr/en/article/202612220810007"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {"title": "Aerotherapy", "artist": "oftheblue"},
+  "candidate_ids": ["f2bf1a06093d"],
+  "status": "draft"
+}
