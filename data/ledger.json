@@ -1,126 +1,6 @@
 {
- "last_run": "2026-12-25T15:05:00Z",
+ "last_run": "2026-12-25T20:10:38Z",
  "processed": {
-  "4dc3402a7c1b": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-bestie-music-bank-first-win"
-  },
-  "e47a5941e240": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-bestie-music-bank-first-win"
-  },
-  "1c11d6141de5": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-cl-kbs-song-festival-finale"
-  },
-  "45b804bb6522": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-cl-kbs-song-festival-finale"
-  },
-  "09b5ace8e059": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-cl-kbs-song-festival-finale"
-  },
-  "23fda41c745a": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-jinyoung-eulatchacha-drama"
-  },
-  "9f3a6418ac78": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "20261219-0006-kimayeon-debut-tell-me"
-  },
-  "494ea4117947": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "521e59a34155": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "21822e8cd6fd": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "8d05d084163c": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "db9926d144a2": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "34575e162bff": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "58f76c7264ab": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f53395c97970": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "f4bbe5d2c517": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "538e1aaea38b": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "252f7fa6f780": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "5c6121002cfb": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "e7ca38075c48": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4a27d57af5e7": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "9a70e7b55346": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "dcc4dca74c6f": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "72d06a35309b": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "8e3fbbd3ec09": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "2b753714cf46": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "1d1800023a57": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:excluded"
-  },
-  "55e3a2c833af": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "15695548df67": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "90bd03cd5c1a": {
-   "at": "2026-12-18T15:06:00Z",
-   "result": "skip:not-kpop"
-  },
   "2809978ca98c": {
    "at": "2026-12-18T20:12:36Z",
    "result": "skip:not-kpop"
@@ -2543,6 +2423,50 @@
   },
   "f7b5a6885532": {
    "at": "2026-12-25T15:05:00Z",
+   "result": "skip:excluded"
+  },
+  "1211e9869272": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "20261226-0520-cravity-renewal"
+  },
+  "c42f551f28dc": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "20261226-0521-cortis-redred-13th-win"
+  },
+  "635e34fb13a4": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:duplicate"
+  },
+  "226043c4b89f": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:not-kpop"
+  },
+  "df4ca3fce0fb": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:not-kpop"
+  },
+  "d1390307b07d": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:not-kpop"
+  },
+  "e71bef3a2af3": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:not-kpop"
+  },
+  "9e734b82a4b5": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:not-kpop"
+  },
+  "08766dc129f7": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:not-kpop"
+  },
+  "99bc3c2e79cc": {
+   "at": "2026-12-25T20:10:38Z",
+   "result": "skip:excluded"
+  },
+  "5f0517368729": {
+   "at": "2026-12-25T20:10:38Z",
    "result": "skip:excluded"
   }
  }
