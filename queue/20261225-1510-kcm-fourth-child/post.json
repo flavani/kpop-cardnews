@@ -30,5 +30,8 @@
     "fa91425a1ce6"
   ],
   "created_at": "2026-12-25T06:07:00Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }
