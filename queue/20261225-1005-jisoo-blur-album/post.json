@@ -7,7 +7,7 @@
   "headline": "BLACKPINK's Jisoo sets Apr 2 for first full album 'blur'",
   "highlight": "Jisoo",
   "sub": "Christmas Eve teaser: 'before it all comes into focus'",
-  "photo": "https://cdn.frame-less.co.kr/news/photo/202612/6675_17887_612.jpg",
+  "photo": "https://cdn.topstarnews.net/news/photo/202612/16308832_2127034_445.jpg",
   "photo_alternates": [
     "https://cdn.topstarnews.net/news/photo/202612/16308832_2127034_445.jpg"
   ],
@@ -58,5 +58,8 @@
   "candidate_ids": [
     "8eca2a286e66"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
