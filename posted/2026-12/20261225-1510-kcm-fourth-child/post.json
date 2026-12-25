@@ -30,8 +30,19 @@
     "fa91425a1ce6"
   ],
   "created_at": "2026-12-25T06:07:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1186003979031011",
+    "title": "Hype Track",
+    "display_artist": "bbox"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18172924723484633",
+  "permalink": "https://www.instagram.com/reel/DhXNcBHCn3O/",
+  "published_at": "2026-12-25T07:11:16Z"
 }
