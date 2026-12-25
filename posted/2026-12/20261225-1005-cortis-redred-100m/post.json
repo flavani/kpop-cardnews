@@ -53,8 +53,19 @@
   "candidate_ids": [
     "07f08be89a08"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "710139809801795",
+    "title": "Return Of Slim (feat. Defiant Kings iZZ)",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17922145251515744",
+  "permalink": "https://www.instagram.com/reel/DhWj_nyhkIa/",
+  "published_at": "2026-12-25T01:09:00Z"
 }
