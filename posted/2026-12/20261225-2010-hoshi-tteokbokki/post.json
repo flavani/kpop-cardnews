@@ -53,8 +53,19 @@
     "4eabecfbe547",
     "240d94cc408e"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2091179171467889",
+    "title": "Hyperlane",
+    "display_artist": "Bloom"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18142761268711038",
+  "permalink": "https://www.instagram.com/reel/DhXolYpzijH/",
+  "published_at": "2026-12-25T11:08:32Z"
 }
