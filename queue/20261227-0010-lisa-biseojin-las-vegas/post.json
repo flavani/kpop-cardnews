@@ -1,0 +1,64 @@
+{
+  "id": "20261227-0010-lisa-biseojin-las-vegas",
+  "created_at": "2026-12-26T15:05:41Z",
+  "news_key": "lisa-sbs-biseojin-las-vegas-episode-dec25",
+  "group": "LISA",
+  "category": "TV",
+  "headline": "LISA welcomes Lee Seo-jin, Kim Kwang-kyu to Las Vegas",
+  "highlight": "LISA",
+  "sub": "SBS variety 'Biseojin' follows her to her Las Vegas residency",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46811089.1.jpg",
+  "photo_alternates": [
+    "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/24/30001108234_1280.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46811090.1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: SBS 'Biseojin'",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "SBS variety 'Biseojin'"
+      ],
+      [
+        "Aired",
+        "Dec 25, 11:10 PM KST"
+      ],
+      [
+        "Place",
+        "Las Vegas, USA"
+      ],
+      [
+        "Hosts",
+        "Lee Seo-jin, Kim Kwang-kyu"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "The pair serve as LISA's one-day secretaries",
+      "They watch her Las Vegas residency show",
+      "LISA says she's a fan of Kim's dramas",
+      "Her mom and dog Love join the episode"
+    ]
+  },
+  "source": "Source: SBS, Sports Kyunghyang, Tenasia",
+  "caption": "BLACKPINK's LISA welcomed actors Lee Seo-jin and Kim Kwang-kyu to Las Vegas on SBS variety show 'Biseojin'.\n\nIn the episode that aired Dec 25 at 11:10 PM KST, the two worked as LISA's one-day secretaries and watched her Las Vegas residency show. LISA also revealed she's a fan of Kim's dramas, including 'Jewel in the Palace', and her mom and dog Love made an appearance too.\n\n📌 Source: SBS (via Korean media)\n#LISA #BLACKPINK #블랙핑크 #LeeSeojin #KimKwangkyu #Biseojin #kpop #kpopnews",
+  "sources": [
+    "https://news.sbs.co.kr/news/endPage.do?newsId=N1008908108",
+    "https://sports.khan.co.kr/article/202612241030013",
+    "https://www.tenasia.co.kr/article/2026122130124"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Christmas Came Early",
+    "artist": "LISA"
+  },
+  "candidate_ids": [
+    "de09775b1972"
+  ],
+  "status": "draft"
+}
