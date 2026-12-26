@@ -49,8 +49,19 @@
   "candidate_ids": [
     "ec9363395746"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "662365556122699",
+    "title": "Party Time In Rio",
+    "display_artist": "Global Genius"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18123999598782022",
+  "permalink": "https://www.instagram.com/reel/Dhav4oXz36o/",
+  "published_at": "2026-12-26T16:10:22Z"
 }
