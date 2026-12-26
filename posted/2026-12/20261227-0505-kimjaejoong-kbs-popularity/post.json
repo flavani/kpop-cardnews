@@ -29,8 +29,19 @@
   "candidate_ids": [
     "27a7aefb1767"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "873520209798203",
+    "title": "I Am",
+    "display_artist": "Alex G"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18177180898518184",
+  "permalink": "https://www.instagram.com/reel/DhbLK5xBu6q/",
+  "published_at": "2026-12-26T20:08:30Z"
 }
