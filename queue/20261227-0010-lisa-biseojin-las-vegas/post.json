@@ -60,5 +60,8 @@
   "candidate_ids": [
     "de09775b1972"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
