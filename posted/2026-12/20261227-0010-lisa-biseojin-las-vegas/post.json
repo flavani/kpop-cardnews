@@ -60,8 +60,19 @@
   "candidate_ids": [
     "de09775b1972"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "657337382711760",
+    "title": "Let 'Em Roam",
+    "display_artist": "Mignon Geli"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18660995209029022",
+  "permalink": "https://www.instagram.com/reel/Dhao2kXhEk1/",
+  "published_at": "2026-12-26T15:08:40Z"
 }
