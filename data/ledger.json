@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-26T01:04:20Z",
+ "last_run": "2026-12-26T06:05:04Z",
  "processed": {
   "87d167fc5075": {
    "at": "2026-12-19T06:06:11Z",
@@ -2363,6 +2363,38 @@
   },
   "2043aea3ec9f": {
    "at": "2026-12-26T01:04:20Z",
+   "result": "skip:not-kpop"
+  },
+  "c87f1e97c1df": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "20261226-1505-seola-blind-spot"
+  },
+  "315e3862a4e2": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "skip:duplicate"
+  },
+  "871daee0de3d": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "skip:excluded"
+  },
+  "a05e34165453": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "skip:excluded"
+  },
+  "b66481739e0d": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "skip:not-kpop"
+  },
+  "b6dba70fe784": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "skip:not-kpop"
+  },
+  "79c377570eb1": {
+   "at": "2026-12-26T06:05:04Z",
+   "result": "skip:not-kpop"
+  },
+  "3107c7266426": {
+   "at": "2026-12-26T06:05:04Z",
    "result": "skip:not-kpop"
   }
  }
