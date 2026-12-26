@@ -53,8 +53,19 @@
   "candidate_ids": [
     "3a9ea88135fb"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1480766716685385",
+    "title": "Tick Tock",
+    "display_artist": "Arnold & Lane"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17875997985625665",
+  "permalink": "https://www.instagram.com/reel/DhaNkVMhzQ1/",
+  "published_at": "2026-12-26T11:10:09Z"
 }
