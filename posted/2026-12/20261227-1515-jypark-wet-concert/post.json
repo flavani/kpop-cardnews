@@ -63,8 +63,19 @@
   "candidate_ids": [
     "311a6e6046cb"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "363296516438487",
+    "title": "Party",
+    "display_artist": "Sara Jaramillo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17980729356153900",
+  "permalink": "https://www.instagram.com/reel/DhcXEb9NuEV/",
+  "published_at": "2026-12-27T07:11:38Z"
 }
