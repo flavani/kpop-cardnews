@@ -3,49 +3,54 @@
     "ok": true,
     "items": 120,
     "new": 93,
-    "checked": "2026-12-27T06:06:54Z"
+    "checked": "2026-12-27T09:20:01Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
     "new": 15,
-    "checked": "2026-12-27T06:06:55Z"
+    "checked": "2026-12-27T09:20:02Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 0,
-    "checked": "2026-12-27T06:06:55Z"
+    "new": 2,
+    "checked": "2026-12-27T09:20:02Z"
   },
   "HYBE LABELS": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC3IZKseVpdzPSBaWxBxundA",
-    "checked": "2026-12-27T06:06:55Z"
+    "ok": true,
+    "items": 15,
+    "new": 13,
+    "checked": "2026-12-27T09:20:02Z"
   },
   "SMTOWN": {
     "ok": true,
     "items": 15,
     "new": 15,
-    "checked": "2026-12-27T06:06:55Z"
+    "checked": "2026-12-27T09:20:02Z"
   },
   "JYP Entertainment": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCaO6TYtlC8U5ttz62hTrZgg",
-    "checked": "2026-12-27T06:06:55Z"
+    "ok": true,
+    "items": 15,
+    "new": 13,
+    "checked": "2026-12-27T09:20:02Z"
   },
   "1theK": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCweOkPb1wVVH0Q0Tlj4a5Pw",
-    "checked": "2026-12-27T06:06:55Z"
+    "ok": true,
+    "items": 15,
+    "new": 11,
+    "checked": "2026-12-27T09:20:02Z"
   },
   "Mnet K-POP": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbD8EppRX3ZwJSou-TVo90A",
-    "checked": "2026-12-27T06:06:56Z"
+    "ok": true,
+    "items": 15,
+    "new": 12,
+    "checked": "2026-12-27T09:20:02Z"
   },
   "KBS Kpop": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCeLPm9yH_a_QH8n6445G-Ow",
-    "checked": "2026-12-27T06:06:56Z"
+    "ok": true,
+    "items": 15,
+    "new": 1,
+    "checked": "2026-12-27T09:20:02Z"
   }
 }
