@@ -28,8 +28,19 @@
   "candidate_ids": [
     "2d51e2e0668a"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "899566012312624",
+    "title": "Measure (feat. Plum Soul)",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18123577550598407",
+  "permalink": "https://www.instagram.com/reel/DhcQAF-gXpk/",
+  "published_at": "2026-12-27T06:09:55Z"
 }
