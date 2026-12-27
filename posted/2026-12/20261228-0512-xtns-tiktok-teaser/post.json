@@ -50,8 +50,19 @@
   "candidate_ids": [
     "d9b983c4ee80"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "592225504451687",
+    "title": "Seasons",
+    "display_artist": "Jumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17985301053170522",
+  "permalink": "https://www.instagram.com/reel/Dhd-1Ssh2OT/",
+  "published_at": "2026-12-27T22:18:18Z"
 }
