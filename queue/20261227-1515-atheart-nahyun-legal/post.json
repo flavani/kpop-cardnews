@@ -7,7 +7,7 @@
   "headline": "AtHeart's agency vows legal action over Nahyun rumors",
   "highlight": "AtHeart",
   "sub": "TITAN CONTENT says it is gathering evidence of false claims",
-  "photo": "https://static.inews24.com/v1/4ff198524b0641.jpg",
+  "photo": "https://img.tf.co.kr/article/home/2026/08/19/202692381787120262.jpg",
   "photo_alternates": [
     "https://img.tf.co.kr/article/home/2026/08/19/202692381787120262.jpg"
   ],
@@ -28,5 +28,8 @@
   "candidate_ids": [
     "2d51e2e0668a"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 2,
+  "photo_used": true,
+  "approved": true
 }
