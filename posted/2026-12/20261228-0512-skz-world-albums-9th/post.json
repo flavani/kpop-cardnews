@@ -50,8 +50,19 @@
   "candidate_ids": [
     "ec7956ed4a22"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1440685156697944",
+    "title": "Proud (Instrumental)",
+    "display_artist": "d.higgs"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18669367633011970",
+  "permalink": "https://www.instagram.com/reel/Dhd3vuMthRx/",
+  "published_at": "2026-12-27T21:16:34Z"
 }
