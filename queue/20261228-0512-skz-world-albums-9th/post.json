@@ -1,0 +1,54 @@
+{
+  "id": "20261228-0512-skz-world-albums-9th",
+  "created_at": "2026-12-27T20:12:12Z",
+  "news_key": "stray-kids-this-that-billboard-world-albums-no1-9th-week-dec26-chart",
+  "group": "Stray Kids",
+  "category": "CHART",
+  "headline": "Stray Kids' 'THIS & THAT' back at No. 1 on World Albums",
+  "highlight": "Stray Kids",
+  "sub": "9th week on top, and still on the Billboard 200 in week 19",
+  "photo": "https://images.khan.co.kr/article/2026/08/06/news-p.v1.20260806.d4ed8f1a928543179d65d0e8d25eb49e_P1.jpg",
+  "photo_alternates": [
+    "https://img.tenasia.co.kr/photo/202608/BF.45370905.1.jpg",
+    "https://img.tenasia.co.kr/photo/202608/BF.45370907.1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "Chart check",
+    "rows": [
+      [
+        "Chart",
+        "Billboard World Albums"
+      ],
+      [
+        "Week",
+        "Ending Dec 26"
+      ],
+      [
+        "Rank",
+        "No. 1 (9th week at top)"
+      ],
+      [
+        "Billboard 200",
+        "No. 115, 19th week"
+      ]
+    ]
+  },
+  "source": "Source: Billboard",
+  "caption": "Stray Kids' 'THIS & THAT' has returned to No. 1 on Billboard's World Albums chart.\n\nOn the chart for the week ending Dec 26, the mini album claimed its ninth non-consecutive week at the top. It also climbed back to No. 115 on the Billboard 200 in its 19th week on the chart, while KARMA (No. 10), DO IT (No. 14) and ATE (No. 21) stayed in the World Albums top 25.\n\n📌 Source: Billboard\n#StrayKids #스트레이키즈 #THISandTHAT #Billboard #WorldAlbums #STAY #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1900685wpp/stray-kids-cortis-txt-ateez-illit-enhypen-p1harmony-newjeans-and-more-sweep-top-spots-on-billboard-world-albums-chart",
+    "https://shiningawards.com/stray-kids-this-that-returns-to-no-1-on-billboard-world-albums-chart/"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "THIS & THAT",
+    "artist": "Stray Kids"
+  },
+  "candidate_ids": [
+    "ec7956ed4a22"
+  ],
+  "status": "draft"
+}

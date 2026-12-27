@@ -1,0 +1,50 @@
+{
+  "id": "20261228-0512-nmixx-sullyoon-kwonder",
+  "created_at": "2026-12-27T20:12:12Z",
+  "news_key": "nmixx-sullyoon-k-wonder-concert-taipei-absence-health-jyp-dec27",
+  "group": "NMIXX",
+  "category": "OFFICIAL",
+  "headline": "NMIXX's Sullyoon sits out Taipei concert over health",
+  "highlight": "NMIXX",
+  "sub": "JYP: she felt suddenly unwell and will focus on recovery",
+  "photo": "https://images.khan.co.kr/article/2026/07/31/news-p.v1.20260731.7250f86293974a159afae06b2bf40a65_P1.jpg",
+  "focus": "50% 40%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "What happened",
+    "rows": [
+      [
+        "Event",
+        "2026 K-WONDER Concert"
+      ],
+      [
+        "Date",
+        "Dec 27"
+      ],
+      [
+        "City",
+        "Taoyuan (Taipei area), Taiwan"
+      ],
+      [
+        "Lineup",
+        "Performed as five members"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from JYP Entertainment",
+  "caption": "NMIXX's Sullyoon did not perform at the 2026 K-WONDER Concert in Taiwan on Dec 27.\n\nJYP Entertainment said she had to miss the show \"due to a sudden decline in her condition\" and that the agency will \"put the artist's health first\" so she can focus on recovering. Lily, Haewon, Bae, Jiwoo and Kyujin took the stage as five. Wishing Sullyoon a quick recovery 🤍\n\n📌 Source: Official statement from JYP Entertainment, via Korean media\n#NMIXX #엔믹스 #Sullyoon #KWONDER #NSWER #kpop #kpopnews",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16311228",
+    "https://www.soompi.com/article/1900682wpp/nmixxs-sullyoon-sits-out-2026-k-wonder-concert-due-to-health"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "Heavy Serenade",
+    "artist": "NMIXX"
+  },
+  "candidate_ids": [
+    "b6b7e67606b2"
+  ],
+  "status": "draft"
+}
