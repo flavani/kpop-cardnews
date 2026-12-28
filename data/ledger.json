@@ -1,170 +1,6 @@
 {
- "last_run": "2026-12-28T06:06:52Z",
+ "last_run": "2026-12-28T11:06:30Z",
  "processed": {
-  "7b66dc721102": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "20261221-2005-bts-gallup-singer-2026"
-  },
-  "92aa894331ad": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "20261221-2005-bts-gallup-singer-2026"
-  },
-  "766662236a14": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "20261221-2005-ken-1x5-xmas-concert"
-  },
-  "c7411cfe15f8": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "d24bb86057f1": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "0a342dcea21f": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7068fd47aa88": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "cdd16459e997": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "18c7f664071e": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "bdb47131b384": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "c247d5ee347d": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "17b60bf2fcd4": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "1dd3f0314f00": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2a43442f1d1b": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3f979aa959d0": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "213c979663dc": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "2fb0c72eb717": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e488933498b9": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b28d6f5c5531": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "415c4c03aba3": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a473e65674e1": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "ec1255d419b1": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "561f2a4a7596": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "dfc22a6c6633": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7c645fca5cfe": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "7d302190d624": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "427bd9df9c4b": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a2ba25f0e3a6": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "50b8ed11a142": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a57abfda1b0a": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "8b139866e8ce": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "daa1ae75d134": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "16a0853e3095": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "3ee5cd0dc208": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "aa2ed7dc5035": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "0bc839c73382": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b5a6aa24c169": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b554d2bdcd67": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "a46c9f8b362e": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b6181fc26566": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
-  "06859338d9a4": {
-   "at": "2026-12-21T11:05:00Z",
-   "result": "skip:excluded"
-  },
   "5e8a7b8915a9": {
    "at": "2026-12-21T15:04:38Z",
    "result": "skip:excluded"
@@ -2247,6 +2083,94 @@
   },
   "4921757f91cd": {
    "at": "2026-12-28T06:06:52Z",
+   "result": "skip:not-kpop"
+  },
+  "aaf4899ae85f": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "20261228-2020-finkl-now-finkl-concert"
+  },
+  "1f8e1fdde501": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "20261228-2020-kim-junsu-zhouzhuang-song"
+  },
+  "c0da9f03a5ea": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "20261228-2020-young-k-a2o-lite-sbs-drama-awards"
+  },
+  "545ab7b6764f": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "20261228-2020-nouera-toast-teaser1"
+  },
+  "dd34e948ce32": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "2fcac1c0b227": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "3a86dba72992": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "2308bd51b5a7": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "d32ae018b64e": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "1aa2f43f6f0a": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "37c2bbedb5e3": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "e43da30139d9": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "a271c8141ce8": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "440718599028": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "e3ab03b43a34": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "fad9769e1ed7": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "4312f311e89e": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:not-kpop"
+  },
+  "affaae04ab59": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:excluded"
+  },
+  "ee4aa2feb34d": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:excluded"
+  },
+  "1553f2bc4efa": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:excluded"
+  },
+  "4e1ade38fbf8": {
+   "at": "2026-12-28T11:06:30Z",
+   "result": "skip:duplicate"
+  },
+  "205d01b215de": {
+   "at": "2026-12-28T11:06:30Z",
    "result": "skip:not-kpop"
   }
  }

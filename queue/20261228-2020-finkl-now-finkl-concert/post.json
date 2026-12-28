@@ -1,0 +1,68 @@
+{
+  "id": "20261228-2020-finkl-now-finkl-concert",
+  "news_key": "finkl-now-finkl-seollal-comeback-concert-jangchung-jan21-kbs2-feb7-2027",
+  "group": "Fin.K.L",
+  "category": "CONCERT",
+  "headline": "Fin.K.L set Seollal comeback concert 'Now Fin.K.L'",
+  "highlight": "Fin.K.L",
+  "sub": "Live at Jangchung Arena Jan 21, on KBS 2TV over the holiday",
+  "photo": "https://www.bntnews.co.kr/data/bnt/image/2026/12/28/bnt20261228000440.jpg",
+  "photo_alternates": [
+    "https://www.bntnews.co.kr/data/bnt/image/2026/12/28/bnt20261228000438.jpg",
+    "https://img.tenasia.co.kr/photo/202612/BF.46827154.1.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: KBS",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "'Now Fin.K.L'"
+      ],
+      [
+        "Date",
+        "Jan 21, 2027, 7 PM KST"
+      ],
+      [
+        "Venue",
+        "Jangchung Arena, Seoul"
+      ],
+      [
+        "Airs",
+        "Feb 7 on KBS 2TV"
+      ],
+      [
+        "Tickets",
+        "Free audience draw via KBS"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "First full-group show in 22 years",
+      "Lee Hyori, Ok Joo-hyun, Lee Jin, Sung Yu-ri",
+      "KBS 2027 Seollal (Lunar New Year) special",
+      "'Fin.K.L Company' premieres first, Jan 15"
+    ]
+  },
+  "source": "Source: KBS, via Korean media",
+  "caption": "Fin.K.L are taking their reunion to the stage: KBS will host the group's comeback concert 'Now Fin.K.L' as its 2027 Seollal (Lunar New Year) special.\n\nLee Hyori, Ok Joo-hyun, Lee Jin and Sung Yu-ri perform together on Jan 21, 2027 at 7 PM KST at Jangchung Arena in Seoul, their first full-group show in 22 years. The concert airs Feb 7 on KBS 2TV during the holiday. KBS is taking audience applications on its official website from Dec 28, with seats given out by draw. Their reality show 'Fin.K.L Company' premieres first, on Jan 15.\n\n📌 Source: KBS, via Korean media\n#FinKL #핑클 #LeeHyori #OkJoohyun #LeeJin #SungYuri #NowFinKL #kpop #kpopnews",
+  "sources": [
+    "https://www.bntnews.co.kr/article/view/bnt202612280211",
+    "https://www.mydaily.co.kr/page/view/2026122817031203966",
+    "https://www.news1.kr/entertain/music/6400551"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Blue Rain",
+    "artist": "Fin.K.L"
+  },
+  "candidate_ids": [
+    "aaf4899ae85f"
+  ],
+  "created_at": "2026-12-28T11:06:30Z",
+  "status": "draft"
+}
