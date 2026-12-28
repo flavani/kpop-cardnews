@@ -59,5 +59,8 @@
     "5c52f06934d5"
   ],
   "created_at": "2026-12-28T06:06:52Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
