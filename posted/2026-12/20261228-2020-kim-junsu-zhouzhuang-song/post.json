@@ -58,8 +58,19 @@
     "1f8e1fdde501"
   ],
   "created_at": "2026-12-28T11:06:30Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "573987979763828",
+    "title": "Party People",
+    "display_artist": "Christian Davis"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18113248828951069",
+  "permalink": "https://www.instagram.com/reel/DhfeLOwPjrO/",
+  "published_at": "2026-12-28T12:11:33Z"
 }
