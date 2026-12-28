@@ -47,8 +47,19 @@
     "2afc2cf5c711"
   ],
   "created_at": "2026-12-28T06:06:52Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "5996085227156818",
+    "title": "In A Pickle (Instrumental)",
+    "display_artist": "Neko Fuzz"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18118849028334917",
+  "permalink": "https://www.instagram.com/reel/DhfJ9oKRfSW/",
+  "published_at": "2026-12-28T09:14:50Z"
 }
