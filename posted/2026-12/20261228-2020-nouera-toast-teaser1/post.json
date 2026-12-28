@@ -46,8 +46,19 @@
     "545ab7b6764f"
   ],
   "created_at": "2026-12-28T11:06:30Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "618717582894093",
+    "title": "I Choose You",
+    "display_artist": "Jonny Houlihan"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18384867964208193",
+  "permalink": "https://www.instagram.com/reel/DhflONsgOCg/",
+  "published_at": "2026-12-28T13:13:07Z"
 }
