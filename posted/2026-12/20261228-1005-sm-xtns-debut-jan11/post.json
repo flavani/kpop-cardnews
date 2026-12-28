@@ -56,8 +56,19 @@
     "6a20ee7bcaf5"
   ],
   "created_at": "2026-12-28T01:05:54Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1232530197323594",
+    "title": "Reflect And Rise",
+    "display_artist": "Abby Posner"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18107812025392490",
+  "permalink": "https://www.instagram.com/reel/DheZYzKKR_h/",
+  "published_at": "2026-12-28T02:10:15Z"
 }
