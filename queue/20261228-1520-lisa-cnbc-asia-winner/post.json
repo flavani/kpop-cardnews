@@ -1,0 +1,62 @@
+{
+  "id": "20261228-1520-lisa-cnbc-asia-winner",
+  "news_key": "lisa-cnbc-asia-biggest-winner-2026-year-end-dec27",
+  "group": "LISA",
+  "category": "NEWS",
+  "headline": "LISA named Asia's biggest winner of 2026 by CNBC",
+  "highlight": "LISA",
+  "sub": "CNBC's year-end roundup picks the BLACKPINK star as Asia's top winner",
+  "photo": "https://i.ytimg.com/vi/FyS5dAywkEo/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/FyS5dAywkEo/hqdefault.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: LLOUD",
+  "info": {
+    "title": "Her 2026",
+    "rows": [
+      [
+        "June",
+        "FIFA World Cup opening ceremony"
+      ],
+      [
+        "VMAs",
+        "Best Pop for 'Dream'"
+      ],
+      [
+        "Chart",
+        "'SaWaDiKa' on Billboard Hot 100"
+      ],
+      [
+        "Vegas",
+        "'Viva La Lisa' residency"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "First Asian solo act to win VMA Best Pop",
+      "2nd K-pop winner of the category after BTS",
+      "Doc 'Always Lalisa' premiered at TIFF",
+      "First K-pop residency at Caesars Palace"
+    ]
+  },
+  "source": "Source: CNBC, via Korean media",
+  "caption": "BLACKPINK's LISA has been named the biggest winner in Asia this year by CNBC.\n\nIn its year-end roundup published Dec 27 (local time), CNBC picked LISA as the person who had the best year in Asia in 2026. Her year included a performance at the FIFA World Cup opening ceremony, a VMA Best Pop win for 'Dream', 'SaWaDiKa' entering the Billboard Hot 100, a TIFF premiere for her documentary 'Always Lalisa', and her 'Viva La Lisa' residency at Caesars Palace in Las Vegas.\n\n📌 Source: CNBC, via Korean media (Herald Economy, Korea Economic TV)\n#LISA #LALISA #BLACKPINK #블랙핑크 #SaWaDiKa #VivaLaLisa #kpop #kpopnews",
+  "sources": [
+    "https://biz.heraldcorp.com/article/10981681",
+    "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280079"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "SaWaDiKa",
+    "artist": "LISA"
+  },
+  "candidate_ids": [
+    "e19b57a66676"
+  ],
+  "created_at": "2026-12-28T06:06:52Z",
+  "status": "draft"
+}
