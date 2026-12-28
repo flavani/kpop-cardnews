@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-28T15:06:00Z",
+ "last_run": "2026-12-28T20:05:00Z",
  "processed": {
   "763e62464154": {
    "at": "2026-12-21T20:06:10Z",
@@ -2047,6 +2047,62 @@
   },
   "68e95bc96964": {
    "at": "2026-12-28T15:06:00Z",
+   "result": "skip:excluded"
+  },
+  "1cdb5dd4e0b3": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "20261229-0505-kwonjinah-this-winter-wrap"
+  },
+  "7624050fed44": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "04307bfc95c7": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "c7865d4f9593": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "2721c1ae4fc2": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f54e8d37a76c": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a5bc9082549c": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "d66083576a8f": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "5255a59d2067": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "9efa19d0d580": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "6d0721ae42bd": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:no-photo"
+  },
+  "6174d9175528": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "473a5a49a9a3": {
+   "at": "2026-12-28T20:05:00Z",
+   "result": "skip:excluded"
+  },
+  "19d12bb2b0c4": {
+   "at": "2026-12-28T20:05:00Z",
    "result": "skip:excluded"
   }
  }
