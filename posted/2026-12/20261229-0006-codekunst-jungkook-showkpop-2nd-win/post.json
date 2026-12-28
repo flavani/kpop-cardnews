@@ -54,8 +54,19 @@
   "candidate_ids": [
     "d41532242187"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1866145838120653",
+    "title": "Party Floor",
+    "display_artist": "bbox"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17907502053378496",
+  "permalink": "https://www.instagram.com/reel/DhfzMkFtv0H/",
+  "published_at": "2026-12-28T15:15:14Z"
 }
