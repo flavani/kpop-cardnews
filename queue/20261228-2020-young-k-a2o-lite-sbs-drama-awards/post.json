@@ -49,5 +49,8 @@
     "c0da9f03a5ea"
   ],
   "created_at": "2026-12-28T11:06:30Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }

@@ -46,5 +46,8 @@
     "545ab7b6764f"
   ],
   "created_at": "2026-12-28T11:06:30Z",
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
