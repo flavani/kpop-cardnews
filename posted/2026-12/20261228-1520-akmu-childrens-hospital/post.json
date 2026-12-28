@@ -46,8 +46,19 @@
     "f767828570b4"
   ],
   "created_at": "2026-12-28T06:06:52Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1200512693897959",
+    "title": "Feel Good",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18129278725941539",
+  "permalink": "https://www.instagram.com/reel/Dhe0y4yBRzQ/",
+  "published_at": "2026-12-28T06:09:55Z"
 }
