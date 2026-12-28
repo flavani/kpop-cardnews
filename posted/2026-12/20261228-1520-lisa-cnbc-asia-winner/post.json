@@ -58,8 +58,19 @@
     "e19b57a66676"
   ],
   "created_at": "2026-12-28T06:06:52Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "821125075805880",
+    "title": "Luv",
+    "display_artist": "Tony Dark Eyes"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18135000871823079",
+  "permalink": "https://www.instagram.com/reel/DhfC3iGsp5s/",
+  "published_at": "2026-12-28T08:12:44Z"
 }
