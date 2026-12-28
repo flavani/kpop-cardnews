@@ -50,8 +50,19 @@
   "candidate_ids": [
     "1b7b9b1a6cd9"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1140588937751449",
+    "title": "New Horizons",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18503716663109818",
+  "permalink": "https://www.instagram.com/reel/DhgBQLYBzMu/",
+  "published_at": "2026-12-28T17:18:02Z"
 }
