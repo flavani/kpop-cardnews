@@ -59,8 +59,19 @@
     "5c52f06934d5"
   ],
   "created_at": "2026-12-28T06:06:52Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "800763324447986",
+    "title": "Party Time",
+    "display_artist": "Black Box"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18083826137405867",
+  "permalink": "https://www.instagram.com/reel/Dhe71LwKPA2/",
+  "published_at": "2026-12-28T07:11:22Z"
 }
