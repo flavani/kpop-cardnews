@@ -64,8 +64,19 @@
     "aaf4899ae85f"
   ],
   "created_at": "2026-12-28T11:06:30Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1068592065620532",
+    "title": "Legendary",
+    "display_artist": "LAVLO"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17925328746467953",
+  "permalink": "https://www.instagram.com/reel/DhfXH8jhP9X/",
+  "published_at": "2026-12-28T11:09:55Z"
 }
