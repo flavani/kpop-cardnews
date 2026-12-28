@@ -49,8 +49,19 @@
     "c0da9f03a5ea"
   ],
   "created_at": "2026-12-28T11:06:30Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1384365937138378",
+    "title": "This Feeling",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18355684015255925",
+  "permalink": "https://www.instagram.com/reel/DhfsX61BYjt/",
+  "published_at": "2026-12-28T14:15:33Z"
 }
