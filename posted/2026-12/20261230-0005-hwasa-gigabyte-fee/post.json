@@ -50,8 +50,19 @@
   "candidate_ids": [
     "aa5369121ac4"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1502210593693676",
+    "title": "Who I Was To You",
+    "display_artist": "Julia Gartha"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18001714341026117",
+  "permalink": "https://www.instagram.com/reel/DhiX6SBiAb8/",
+  "published_at": "2026-12-29T15:14:26Z"
 }
