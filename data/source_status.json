@@ -3,52 +3,54 @@
     "ok": true,
     "items": 120,
     "new": 71,
-    "checked": "2026-12-29T06:06:27Z"
+    "checked": "2026-12-29T09:55:20Z"
   },
   "Soompi": {
     "ok": true,
     "items": 60,
     "new": 15,
-    "checked": "2026-12-29T06:06:27Z"
+    "checked": "2026-12-29T09:55:20Z"
   },
   "Koreaboo": {
     "ok": true,
     "items": 10,
-    "new": 0,
-    "checked": "2026-12-29T06:06:27Z"
+    "new": 3,
+    "checked": "2026-12-29T09:55:20Z"
   },
   "HYBE LABELS": {
     "ok": true,
     "items": 15,
     "new": 15,
-    "checked": "2026-12-29T06:06:27Z"
+    "checked": "2026-12-29T09:55:20Z"
   },
   "SMTOWN": {
     "ok": true,
     "items": 15,
     "new": 15,
-    "checked": "2026-12-29T06:06:27Z"
+    "checked": "2026-12-29T09:55:21Z"
   },
   "JYP Entertainment": {
     "ok": true,
     "items": 15,
     "new": 14,
-    "checked": "2026-12-29T06:06:27Z"
+    "checked": "2026-12-29T09:55:22Z"
   },
   "1theK": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCweOkPb1wVVH0Q0Tlj4a5Pw",
-    "checked": "2026-12-29T06:06:28Z"
+    "ok": true,
+    "items": 15,
+    "new": 10,
+    "checked": "2026-12-29T09:55:22Z"
   },
   "Mnet K-POP": {
-    "ok": false,
-    "error": "503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbD8EppRX3ZwJSou-TVo90A",
-    "checked": "2026-12-29T06:06:28Z"
+    "ok": true,
+    "items": 15,
+    "new": 15,
+    "checked": "2026-12-29T09:55:22Z"
   },
   "KBS Kpop": {
     "ok": true,
     "items": 15,
     "new": 0,
-    "checked": "2026-12-29T06:06:28Z"
+    "checked": "2026-12-29T09:55:22Z"
   }
 }
