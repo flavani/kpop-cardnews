@@ -1,0 +1,50 @@
+{
+  "id": "20261229-1005-leehyori-parkchanghak-35th",
+  "created_at": "2026-12-29T01:05:00Z",
+  "news_key": "park-chang-hak-35th-anniversary-album-ode-to-love-songs-lee-hyori-dec26",
+  "group": "Lee Hyori",
+  "category": "RELEASE",
+  "headline": "Lee Hyori sings on lyricist Park Chang-hak's 35th-year album",
+  "highlight": "Lee Hyori",
+  "sub": "'Ode to Love Songs' is his first album under his own name",
+  "photo": "https://img1.newsis.com/2026/12/26/NISI20261226_0002331656_web.jpg",
+  "photo_alternates": [],
+  "focus": "50% 40%",
+  "credit": "Photo: Team Cabeto",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Album",
+        "'Ode to Love Songs'"
+      ],
+      [
+        "Release",
+        "Dec 26"
+      ],
+      [
+        "Marks",
+        "Park's 35th year as lyricist"
+      ],
+      [
+        "Lee Hyori",
+        "'Maeum, Eoreumcheoreom, Dandanhage'"
+      ]
+    ]
+  },
+  "source": "Source: Team Cabeto via Korean media",
+  "caption": "Lee Hyori lends her voice to veteran lyricist Park Chang-hak's 35th-anniversary album.\n\n'Ode to Love Songs: Lyricist Park Chang-hak SONGBOOK PROJECT', released Dec 26, is the first full album under Park's own name. Lee Hyori sings 'Maeum, Eoreumcheoreom, Dandanhage', and the lineup also includes Lee Sang-soon, Harim, Yoon Seok-cheol, Noh Young-sim and Brazilian musician Celso Fonseca.\n\n📌 Source: Team Cabeto, via Korean media (Newsis, Yonhap)\n#LeeHyori #이효리 #ParkChangHak #LeeSangsoon #OdeToLoveSongs #kpop #kpopnews",
+  "sources": [
+    "https://www.newsis.com/view/NISX20261226_0003924196"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Maeum, Eoreumcheoreom, Dandanhage",
+    "artist": "Lee Hyori"
+  },
+  "candidate_ids": [
+    "f44bac3ab3da"
+  ],
+  "status": "draft"
+}
