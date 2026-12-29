@@ -1,0 +1,53 @@
+{
+  "id": "20261229-1505-tws-jihoon-flu",
+  "created_at": "2026-12-29T06:06:00Z",
+  "news_key": "tws-jihoon-influenza-a-mbc-gayo-daejejeon-prerecording-absence-dec29",
+  "group": "TWS",
+  "category": "OFFICIAL",
+  "headline": "TWS' Jihoon diagnosed with flu, skips MBC year-end show",
+  "highlight": "TWS' Jihoon",
+  "sub": "PLEDIS says he'll rest on doctors' advice",
+  "photo": "https://image.edaily.co.kr/images/photo/files/NP/S/2026/12/PS26122901003498000366621.jpg",
+  "photo_alternates": [
+    "https://cdn.topstarnews.net/news/photo/202612/16312728_2130661_1630.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: PLEDIS Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Diagnosis",
+        "Influenza A (high fever)"
+      ],
+      [
+        "Misses",
+        "MBC Gayo Daejejeon pre-record"
+      ],
+      [
+        "Airs",
+        "Dec 31, 8:50 PM KST"
+      ],
+      [
+        "Next",
+        "Other year-end plans may change"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from PLEDIS Entertainment",
+  "caption": "TWS' Jihoon has been diagnosed with influenza A and will sit out today's MBC Gayo Daejejeon pre-recording 🤒\n\nOn Dec 29, PLEDIS Entertainment said on Weverse that Jihoon went to the hospital with a high fever and cold symptoms and was diagnosed with influenza A. Doctors said he needs \"plenty of rest,\" so he'll focus on recovering. The other members will still appear on the show, which airs Dec 31 at 8:50 PM KST. The agency added that his other year-end schedules may change depending on his recovery.\n\nGet well soon, Jihoon 💙\n\n📌 Source: PLEDIS Entertainment (Weverse notice), via Korean media\n#TWS #투어스 #Jihoon #JIHOON #MBCGayoDaejejeon #PLEDIS #kpop #kpopnews",
+  "sources": [
+    "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03831046645683440",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16312728"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "You, You",
+    "artist": "TWS"
+  },
+  "candidate_ids": [
+    "82596e702b62"
+  ],
+  "status": "draft"
+}
