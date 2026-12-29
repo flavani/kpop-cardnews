@@ -1,0 +1,54 @@
+{
+  "id": "20261230-0005-hwasa-gigabyte-fee",
+  "created_at": "2026-12-29T15:05:00Z",
+  "news_key": "hwasa-gigabyte-40th-year-end-party-taiwan-fee-400m-rumor-p-nation-100m-dec29",
+  "group": "HWASA",
+  "category": "OFFICIAL",
+  "headline": "HWASA's agency: She was paid ₩100M, not ₩400M",
+  "highlight": "HWASA",
+  "sub": "P NATION responds to rumors over her 30-minute Taiwan show",
+  "photo": "https://images.khan.co.kr/article/2026/12/29/news-p.v1.20261229.0cca6ae4f9af469080ea9e97ad8a1fc3_P1.jpg",
+  "photo_alternates": [
+    "https://i.ytimg.com/vi/Qe8fa4b5xNU/maxresdefault.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: P NATION",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Event",
+        "Gigabyte 40th anniversary party"
+      ],
+      [
+        "Date",
+        "Dec 24, Taipei"
+      ],
+      [
+        "Rumor",
+        "NT$10M (about ₩400M)"
+      ],
+      [
+        "Agency",
+        "About ₩100M"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from P NATION via Korean media",
+  "caption": "HWASA's agency P NATION has revealed what she was actually paid for her Taiwan year-end party show.\n\nTaiwanese reports, citing a Gigabyte employee, claimed HWASA earned NT$10 million (about ₩400 million) for a roughly 30-minute set at the tech company's 40th anniversary party on Dec 24. On Dec 29, P NATION told Korean media she received \"about ₩100 million,\" which it said is in line with her usual fee for overseas events.\n\n📌 Source: P NATION, via Korean media (Newsen, Star News)\n#HWASA #화사 #MAMAMOO #PNATION #GoodGoodbye #kpop #kpopnews",
+  "sources": [
+    "https://www.newsen.com/news_view.php?uid=202612291643165710",
+    "https://www.starnewskorea.com/star/2026/12/29/2026122917575214889",
+    "https://sports.khan.co.kr/en/article/202612290931007/"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 6,
+  "song": {
+    "title": "Good Goodbye",
+    "artist": "HWASA"
+  },
+  "candidate_ids": [
+    "aa5369121ac4"
+  ],
+  "status": "draft"
+}

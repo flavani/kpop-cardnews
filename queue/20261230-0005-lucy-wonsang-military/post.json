@@ -1,0 +1,52 @@
+{
+  "id": "20261230-0005-lucy-wonsang-military",
+  "created_at": "2026-12-29T15:05:00Z",
+  "news_key": "lucy-cho-wonsang-military-service-exempt-wartime-labor-long-wait-mystic-dec29",
+  "group": "LUCY",
+  "category": "OFFICIAL",
+  "headline": "LUCY's Cho Won Sang released from military duty",
+  "highlight": "LUCY",
+  "sub": "Reclassified after waiting 3+ years for a social service call-up",
+  "photo": "https://images.khan.co.kr/article/2026/11/12/news-p.v1.20261112.c4e6cfcdbdb24c1bb68d28a018bd3cf0_P1.png",
+  "photo_alternates": [],
+  "focus": "50% 40%",
+  "credit": "Photo: Mystic Story",
+  "info": {
+    "title": "What happened",
+    "rows": [
+      [
+        "Initial",
+        "Grade 4, social service"
+      ],
+      [
+        "Wait",
+        "No call-up for 3+ years"
+      ],
+      [
+        "Now",
+        "Grade 5 wartime reserve"
+      ],
+      [
+        "Result",
+        "Released from duty"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from Mystic Story",
+  "caption": "LUCY bassist and producer Cho Won Sang has been released from mandatory military service.\n\nOn Dec 29, agency Mystic Story said Cho was classified Grade 4 (social service) at his draft exam and had been waiting to be called up. With no call-up for more than three years, he was reclassified as Grade 5 wartime labor reserve under the Military Service Act, ending his duty in peacetime. That means no military hiatus for the band.\n\n📌 Source: Mystic Story, via Korean media (Star News, MK Sports)\n#LUCY #루시 #ChoWonSang #Again #kband #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/music/2026/12/29/2026122913333115772",
+    "https://www.mksports.co.kr/news/entertain/12245150",
+    "https://www.joynews24.com/view/9993003"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Again!",
+    "artist": "LUCY"
+  },
+  "candidate_ids": [
+    "bc1f0cecfa5f"
+  ],
+  "status": "draft"
+}

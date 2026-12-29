@@ -1,158 +1,6 @@
 {
- "last_run": "2026-12-29T11:06:00Z",
+ "last_run": "2026-12-29T15:05:00Z",
  "processed": {
-  "291df05fbccd": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-newjeans-minji-acting-agency"
-  },
-  "4aeb08d238fb": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-cortis-seonghyeon-knee"
-  },
-  "1571457881e3": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-cortis-seonghyeon-knee"
-  },
-  "44622a179ba6": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "31ca61d88d53": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "7248950d786b": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "be57870e1c1a": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "0ef520fba600": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "e12121e2b2a0": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "4e6229e0fc05": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "c8574aa7a8dc": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-riize-the-eve-cover-mbgf-japan"
-  },
-  "2fe5f94c97f0": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "20261222-2006-d-awards-2027-presenters"
-  },
-  "d43a8883a088": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "7252f541192d": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "0f1dfedc3c42": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "75ba0a2395b8": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "60e588e2e860": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "f52427da9b68": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "0a5719288e19": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "b41579858b70": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:duplicate"
-  },
-  "b201ce000166": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "35bde54c5c3d": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "0fc4f50d5c56": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "41f3a42bfd9e": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "4d1d8a4157af": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:excluded"
-  },
-  "ac51aa5552f5": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "7ed8fa8acd83": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a483bd3ee2fb": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "aa0d1baa2b27": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "19433e50883c": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "d5ee11698352": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "81a890f3258f": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "e9a085f7b3a9": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3ff274cedb33": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "0b74166c5ab4": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "3a158884f79c": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "817b4af8232d": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b751f33fb814": {
-   "at": "2026-12-22T11:06:00Z",
-   "result": "skip:not-kpop"
-  },
   "8b8ab2aba757": {
    "at": "2026-12-22T15:10:51Z",
    "result": "20261223-0010-skz-felix-flu"
@@ -2140,6 +1988,122 @@
   "e264f9ba57c8": {
    "at": "2026-12-29T11:06:00Z",
    "result": "skip:excluded"
+  },
+  "aa5369121ac4": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "20261230-0005-hwasa-gigabyte-fee"
+  },
+  "bc1f0cecfa5f": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "20261230-0005-lucy-wonsang-military"
+  },
+  "7f7992942df5": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:no-photo"
+  },
+  "9c6ffc2a463c": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:no-photo"
+  },
+  "a3a3efd75bb3": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "d24e50d45fcc": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e9f1d0e8b4ac": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "60232afa7403": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "485e66eb850a": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "52c0d4ee41c1": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e1a276498400": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:excluded"
+  },
+  "6409dc0bda5a": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:excluded"
+  },
+  "4c9c466c099d": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:excluded"
+  },
+  "0a393268709b": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:excluded"
+  },
+  "c5c212b8508f": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "bc8d7c67953e": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "5a74bdf452e4": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "89413901fcec": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "c8910e7f91aa": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "fa77133dbaf8": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "c737fa313e16": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "273905138b3c": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "4bb96a8e004e": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "9b73486f248f": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "43759e59e959": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "b132e884106e": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "4e573bfded80": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "1ee37ec902a2": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "ecfe9a6c0238": {
+   "at": "2026-12-29T15:05:00Z",
+   "result": "skip:duplicate"
   }
  }
 }
