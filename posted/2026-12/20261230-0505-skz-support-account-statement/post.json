@@ -54,8 +54,19 @@
   "candidate_ids": [
     "88ec44c5245b"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1223134719013093",
+    "title": "Energy",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18109122800531861",
+  "permalink": "https://www.instagram.com/reel/Dhi5lN6gS0S/",
+  "published_at": "2026-12-29T20:08:34Z"
 }
