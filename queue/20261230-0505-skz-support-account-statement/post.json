@@ -1,0 +1,58 @@
+{
+  "id": "20261230-0505-skz-support-account-statement",
+  "created_at": "2026-12-29T20:05:14Z",
+  "news_key": "stray-kids-supporters-account-unauthorized-repost-hyunjin-false-post-jyp-apology-dec29",
+  "group": "Stray Kids",
+  "category": "OFFICIAL",
+  "headline": "Stray Kids' agency apologizes over support account repost",
+  "highlight": "Stray Kids",
+  "sub": "JYP says a false post about Hyunjin was shared without authorization",
+  "photo": "https://img.tenasia.co.kr/photo/202612/BF.46838538.1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/16/news-p.v1.20261216.36f1a10ce8af4753ad84e9701b6ab405_P1.jpg",
+    "https://cdnimage.dailian.co.kr/news/202612/news_1798072181478_1731545_m_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: JYP Entertainment",
+  "info": {
+    "title": "JYP's statement",
+    "rows": [
+      [
+        "When",
+        "Dec 29, around 12:40 AM KST"
+      ],
+      [
+        "Account",
+        "Stray Kids Supporters on X"
+      ],
+      [
+        "Finding",
+        "Login didn't match any staff"
+      ],
+      [
+        "Action",
+        "Repost deleted, security tightened"
+      ],
+      [
+        "Next",
+        "Legal action over false claims"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from JYP Entertainment",
+  "caption": "JYP Entertainment has apologized after Stray Kids' official support account on X reposted a false fan post about Hyunjin.\n\nThe agency said the repost, made around 12:40 AM KST on Dec 29, was not authorized: its internal review found the login records did not match the account manager or any other staff member, and it believes \"unauthorized access by a third party may have occurred.\" JYP deleted the repost, changed access rights and security settings, and said it will take legal action against those spreading false information. The post's claim about Hyunjin was not true.\n\n📌 Source: Official statement from JYP Entertainment\n#StrayKids #Hyunjin #스트레이키즈 #JYPEntertainment #STAY #kpop #kpopnews",
+  "sources": [
+    "https://www.soompi.com/article/1901345wpp/jyp-apologizes-for-and-clarifies-stray-kids-supporters-account-incident",
+    "https://www.yesasia.ru/article/2003414"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 7,
+  "song": {
+    "title": "Irreplaceable",
+    "artist": "Stray Kids"
+  },
+  "candidate_ids": [
+    "88ec44c5245b"
+  ],
+  "status": "draft"
+}
