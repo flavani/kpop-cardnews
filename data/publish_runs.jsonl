@@ -894,3 +894,4 @@
 {"at": "2026-12-29T14:16:15Z", "run": "52507368813", "attempt": 4, "posted": 4, "outcome": "posted", "msg": "published 20261229-2006-seola-pmg: https://www.instagram.com/reel/DhiRQORvqWs/"}
 {"at": "2026-12-29T15:08:02Z", "run": "52548416696", "attempt": 1, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 52 min ago, need 55 min"}
 {"at": "2026-12-29T15:14:26Z", "run": "52548416696", "attempt": 2, "posted": 1, "outcome": "posted", "msg": "published 20261230-0005-hwasa-gigabyte-fee: https://www.instagram.com/reel/DhiX6SBiAb8/"}
+{"at": "2026-12-29T16:15:53Z", "run": "52548416696", "attempt": 3, "posted": 2, "outcome": "posted", "msg": "published 20261230-0005-lucy-wonsang-military: https://www.instagram.com/reel/Dhie8FrBdlb/"}

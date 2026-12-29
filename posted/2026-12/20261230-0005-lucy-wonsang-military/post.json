@@ -48,8 +48,19 @@
   "candidate_ids": [
     "bc1f0cecfa5f"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "3643865365832829",
+    "title": "Lookie Lookie There (Instrumental)",
+    "display_artist": "Dale Stumbo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17920887051584509",
+  "permalink": "https://www.instagram.com/reel/Dhie8FrBdlb/",
+  "published_at": "2026-12-29T16:15:52Z"
 }
