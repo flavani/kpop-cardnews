@@ -50,8 +50,19 @@
   "candidate_ids": [
     "2219cfc8e27d"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "336015428971390",
+    "title": "Glow (prod. by Jayme Stone) (Instrumental)",
+    "display_artist": "KNOTTS"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18179462200415970",
+  "permalink": "https://www.instagram.com/reel/DhhnnWaPUYb/",
+  "published_at": "2026-12-29T08:12:29Z"
 }
