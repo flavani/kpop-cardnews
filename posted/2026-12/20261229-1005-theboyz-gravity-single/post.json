@@ -59,8 +59,19 @@
   "candidate_ids": [
     "bb0f6178e62b"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1701025624085566",
+    "title": "Dance Dance",
+    "display_artist": "Chela Rivas"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17971303289984213",
+  "permalink": "https://www.instagram.com/reel/DhhFOxEPJLd/",
+  "published_at": "2026-12-29T03:12:00Z"
 }
