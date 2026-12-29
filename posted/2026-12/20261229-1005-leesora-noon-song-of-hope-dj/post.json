@@ -49,8 +49,19 @@
   "candidate_ids": [
     "efc68a0a95d7"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "408943599525322",
+    "title": "Groovy Bossa Land",
+    "display_artist": "Scott Dugdale"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18109739999032945",
+  "permalink": "https://www.instagram.com/reel/Dhg-NHqAidm/",
+  "published_at": "2026-12-29T02:10:38Z"
 }
