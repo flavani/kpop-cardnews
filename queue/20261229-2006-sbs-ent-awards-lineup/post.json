@@ -1,0 +1,54 @@
+{
+  "id": "20261229-2006-sbs-ent-awards-lineup",
+  "created_at": "2026-12-29T11:06:00Z",
+  "news_key": "sbs-entertainment-awards-2026-performers-bestie-rescene-presenters-dec30",
+  "group": "BESTie",
+  "category": "TV",
+  "headline": "BESTie, RESCENE to perform at SBS Entertainment Awards",
+  "highlight": "BESTie, RESCENE",
+  "sub": "Live Dec 30 at 8:50 PM KST",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/12/20261229160436_2440657_1080_1350.png",
+  "photo_alternates": [
+    "https://img.mydaily.co.kr/photos/2026/12/29/2026122914000738418_l.png"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: SBS",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Show",
+        "2026 SBS Entertainment Awards"
+      ],
+      [
+        "Date",
+        "Dec 30, 8:50 PM KST (live)"
+      ],
+      [
+        "BESTie",
+        "Their resurgent hit 'Love Options'"
+      ],
+      [
+        "RESCENE",
+        "'Pretty Girl'"
+      ]
+    ]
+  },
+  "source": "Source: SBS via Korean media",
+  "caption": "BESTie and RESCENE are taking the stage at the 2026 SBS Entertainment Awards! ✨\n\nThe ceremony airs live on Dec 30 at 8:50 PM KST. BESTie, whose song 'Love Options' made a comeback 13 years after release and even earned them a music show win, will perform. RESCENE will perform 'Pretty Girl', and member Won-i will also present an award. The top 6 of 'Our Ballad 2' and singer Jung Seung-hwan are on the lineup too.\n\n📌 Source: SBS, via Korean media\n#BESTie #베스티 #RESCENE #리센느 #SBS연예대상 #SBSEntertainmentAwards #kpop #kpopnews",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2666510",
+    "https://sports.khan.co.kr/article/202612291434003/",
+    "https://www.mydaily.co.kr/page/view/2026122913533150111"
+  ],
+  "hook": 3,
+  "song": {
+    "title": "Love Options",
+    "artist": "BESTie"
+  },
+  "candidate_ids": [
+    "26dfbdb89032"
+  ],
+  "sensitivity": "normal",
+  "status": "draft"
+}
