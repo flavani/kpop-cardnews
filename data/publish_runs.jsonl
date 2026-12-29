@@ -892,3 +892,4 @@
 {"at": "2026-12-29T12:12:13Z", "run": "52507368813", "attempt": 2, "posted": 2, "outcome": "posted", "msg": "published 20261229-2006-parcjaejung-while-not: https://www.instagram.com/reel/DhiDDVLhYpx/"}
 {"at": "2026-12-29T13:13:47Z", "run": "52507368813", "attempt": 3, "posted": 3, "outcome": "posted", "msg": "published 20261229-2006-sbs-ent-awards-lineup: https://www.instagram.com/reel/DhiKGBPB7tw/"}
 {"at": "2026-12-29T14:16:15Z", "run": "52507368813", "attempt": 4, "posted": 4, "outcome": "posted", "msg": "published 20261229-2006-seola-pmg: https://www.instagram.com/reel/DhiRQORvqWs/"}
+{"at": "2026-12-29T15:08:02Z", "run": "52548416696", "attempt": 1, "posted": 0, "outcome": "gap", "msg": "interval limit: last post 52 min ago, need 55 min"}
