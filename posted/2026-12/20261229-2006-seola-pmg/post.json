@@ -50,8 +50,19 @@
     "f29dc207e373"
   ],
   "sensitivity": "normal",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2453139431847057",
+    "title": "Party On Aisle 3",
+    "display_artist": "Lightbox Music"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18146135959626264",
+  "permalink": "https://www.instagram.com/reel/DhiRQORvqWs/",
+  "published_at": "2026-12-29T14:16:15Z"
 }
