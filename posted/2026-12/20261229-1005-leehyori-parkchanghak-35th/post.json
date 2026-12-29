@@ -46,8 +46,19 @@
   "candidate_ids": [
     "f44bac3ab3da"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1186003979031011",
+    "title": "Hype Track",
+    "display_artist": "bbox"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18131617297924709",
+  "permalink": "https://www.instagram.com/reel/Dhg3LR6PeIf/",
+  "published_at": "2026-12-29T01:09:14Z"
 }
