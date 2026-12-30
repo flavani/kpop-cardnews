@@ -55,5 +55,8 @@
   "candidate_ids": [
     "88533412e66f"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
