@@ -1,0 +1,59 @@
+{
+  "id": "20261231-0005-iu-music-show-return",
+  "created_at": "2026-12-30T15:05:00Z",
+  "news_key": "iu-unknown-person-terrestrial-music-shows-first-in-6-years-music-bank-music-core-inkigayo-dec30",
+  "group": "IU",
+  "category": "TV",
+  "headline": "IU returns to TV music shows after nearly 6 years",
+  "highlight": "IU",
+  "sub": "She'll promote 'Unknown Person' on Music Bank, Music Core and Inkigayo",
+  "photo": "https://images.khan.co.kr/article/2026/12/28/news-p.v1.20261228.e9444b46466542ee81fc5ffa49faa5e0_P1.png",
+  "photo_alternates": [
+    "https://img.etoday.co.kr/pto_db/2026/12/20261228084321_2439600_1200_675.png",
+    "https://img.etoday.co.kr/pto_db/2026/12/20261228084317_2439598_1200_675.png"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: EDAM Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Album",
+        "6th full album 'Unknown Person'"
+      ],
+      [
+        "Release",
+        "Jan 4"
+      ],
+      [
+        "Shows",
+        "Music Bank, Music Core, Inkigayo"
+      ],
+      [
+        "Last time",
+        "Mar 2021, with 'LILAC'"
+      ],
+      [
+        "Tour",
+        "Starts Jan 16-17 in Bangkok"
+      ]
+    ]
+  },
+  "source": "Source: Korean media reports",
+  "caption": "IU is heading back to Korea's big three TV music shows for the first time in about six years.\n\nWith her 6th full album 'Unknown Person' out Jan 4, IU will perform on KBS 'Music Bank' first, then MBC 'Show! Music Core' and SBS 'Inkigayo', Korean media report. Her last terrestrial music show run was in March 2021 with 'LILAC'. Reports say the stages are a gift for her fans in Korea. Her 'A Known Person' world tour kicks off Jan 16-17 in Bangkok.\n\n📌 Source: Herald Corp, Global Economic (via Korean media)\n#IU #아이유 #UnknownPerson #GoodGirlRecipe #MusicBank #IUcomeback #kpop #kpopnews",
+  "sources": [
+    "https://www.heraldk.com/article/2026123004290360454",
+    "https://www.g-enews.com/article/Entertainment/2026/12/202612302154442432056c162803_1",
+    "https://sports.khan.co.kr/en/article/202612280847007"
+  ],
+  "sensitivity": "normal",
+  "hook": 9,
+  "song": {
+    "title": "Good girl recipe",
+    "artist": "IU"
+  },
+  "candidate_ids": [
+    "88533412e66f"
+  ],
+  "status": "draft"
+}

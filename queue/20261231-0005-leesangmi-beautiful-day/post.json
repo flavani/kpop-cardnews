@@ -1,0 +1,61 @@
+{
+  "id": "20261231-0005-leesangmi-beautiful-day",
+  "created_at": "2026-12-30T15:05:00Z",
+  "news_key": "lee-sang-mi-ex-its-a-beautiful-day-remake-jan1-2027-cho-wonsang-lucy-soyeon-mbc-gayo",
+  "group": "Lee Sang Mi",
+  "category": "RELEASE",
+  "headline": "Lee Sang Mi remakes EX classic 'It's a Beautiful Day'",
+  "highlight": "Lee Sang Mi",
+  "sub": "Produced by LUCY's Cho Won Sang, out Jan 1 at 6 PM KST",
+  "photo": "https://img1.newsis.com/2026/12/27/NISI20261227_0002331794_web.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/28/news-p.v1.20261228.23ec211f3c6c438080bd31480d811e08_P1.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: New Era Project",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Jan 1, 6 PM KST"
+      ],
+      [
+        "Song",
+        "'It's a Beautiful Day' (remake)"
+      ],
+      [
+        "Producer",
+        "Cho Won Sang of LUCY"
+      ],
+      [
+        "Original",
+        "EX, 2005 college song festival"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Back 22 years after EX won the 2005 festival",
+      "Renewed buzz after i-dle's SOYEON's homage",
+      "Joint stage with SOYEON at MBC Gayo Dec 31"
+    ]
+  },
+  "source": "Source: New Era Project via Korean media",
+  "caption": "Lee Sang Mi, the voice of the band EX, is bringing back their signature song 'It's a Beautiful Day' (잘 부탁드립니다).\n\nThe remake, produced by Cho Won Sang of LUCY, drops Jan 1 at 6 PM KST. The original won the grand prize at MBC's 2005 college song festival, and the song found new fans after i-dle's SOYEON paid homage to it. Lee will also perform it with SOYEON at the 2026 MBC Gayo Daejejeon on Dec 31.\n\n📌 Source: New Era Project (via Korean media)\n#LeeSangMi #이상미 #EX #ItsABeautifulDay #LUCY #CHOWONSANG #SOYEON #kpop #kpopnews",
+  "sources": [
+    "https://www.newsis.com/view/NISX20261227_0003924517",
+    "https://sports.khan.co.kr/article/202612282156003"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "It's a Beautiful Day",
+    "artist": "Lee Sang Mi"
+  },
+  "candidate_ids": [
+    "b9bbbf0812b1"
+  ],
+  "status": "draft"
+}

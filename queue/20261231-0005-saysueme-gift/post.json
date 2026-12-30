@@ -1,0 +1,52 @@
+{
+  "id": "20261231-0005-saysueme-gift",
+  "created_at": "2026-12-30T15:05:00Z",
+  "news_key": "say-sue-me-gift-kim-chang-hoon-sanullim-50th-project-single-dec30",
+  "group": "Say Sue Me",
+  "category": "RELEASE",
+  "headline": "Say Sue Me release 'Gift' for Sanullim's 50th",
+  "highlight": "Say Sue Me",
+  "sub": "A new dream pop song written by Sanullim bassist Kim Chang-hoon",
+  "photo": "https://korean-vibe.com/news/data/20261230/yna1065624916335943_627_h2.jpg",
+  "photo_alternates": [
+    "https://korean-vibe.com/news/data/20261230/yna1065624916335943_627_thum.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Kim Chang-hoon",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "Dec 30"
+      ],
+      [
+        "Song",
+        "'Gift' (선물)"
+      ],
+      [
+        "Writer",
+        "Kim Chang-hoon of Sanullim"
+      ],
+      [
+        "Genre",
+        "Dream pop"
+      ]
+    ]
+  },
+  "source": "Source: Yonhap News",
+  "caption": "Busan indie band Say Sue Me have released 'Gift' (선물), a new song for legendary rock band Sanullim's 50th anniversary project.\n\nSanullim bassist Kim Chang-hoon wrote the song, and Say Sue Me arranged it into a dreamy pop track about the nerves of picking out a gift. Kim's project pairs Sanullim's songs, old and new, with younger musicians.\n\n📌 Source: Yonhap News (via Korean media)\n#SaySueMe #세이수미 #Sanullim #KimChangHoon #Gift #kindie #koreanindie #kpopnews",
+  "sources": [
+    "https://korean-vibe.com/article/179562606644050"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Gift",
+    "artist": "Say Sue Me"
+  },
+  "candidate_ids": [
+    "944d478c107c"
+  ],
+  "status": "draft"
+}
