@@ -47,8 +47,19 @@
     "3c9897f204cc"
   ],
   "created_at": "2026-12-30T06:20:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1421983721945227",
+    "title": "Fantastic Cello",
+    "display_artist": "Daria Novo"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18092391641387026",
+  "permalink": "https://www.instagram.com/reel/DhkTd8uo7l3/",
+  "published_at": "2026-12-30T09:14:08Z"
 }
