@@ -1,0 +1,63 @@
+{
+  "id": "20261230-1505-exo-chen-baekhyun-xiumin-depart",
+  "news_key": "exo-chen-baekhyun-xiumin-leave-exo-contract-end-jan7-2027-sm-statement-dec30",
+  "group": "EXO",
+  "category": "OFFICIAL",
+  "headline": "EXO's Chen, Baekhyun and Xiumin to leave the group",
+  "highlight": "EXO",
+  "sub": "SM says the trio are no longer EXO members from Jan 8, 2027",
+  "photo": "https://img.khan.co.kr/news/2026/12/30/news-p.v1.20261230.f20e3013b1f4426f92e89b935c145798_P1.jpg",
+  "photo_alternates": [],
+  "focus": "50% 35%",
+  "credit": "Photo: INB100",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Effective",
+        "Jan 8, 2027"
+      ],
+      [
+        "Contract",
+        "Ends Jan 7, 2027"
+      ],
+      [
+        "Leaving",
+        "Chen, Baekhyun, Xiumin"
+      ],
+      [
+        "EXO now",
+        "Suho, Chanyeol, D.O., Kai, Sehun, Lay"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Their SM contracts and June 2023 deal expire",
+      "They can no longer use the EXO or EXO-CBX names",
+      "SM: a contract expiry, not a separate action",
+      "SM vows to keep backing the six-member EXO"
+    ]
+  },
+  "source": "Source: Official statement from SM Entertainment",
+  "caption": "Chen, Baekhyun and Xiumin are leaving EXO.\n\nOn Dec 30, SM Entertainment announced that the trio's exclusive contracts and their June 18, 2023 agreement expire on Jan 7, 2027. From Jan 8, they are no longer EXO members and can no longer use the EXO and EXO-CBX names, logos or images. SM said this is \"not a separate measure\" but the natural end of the license with the contract, and thanked the members who have \"quietly protected EXO.\" EXO continues as six: Suho, Chanyeol, D.O., Kai, Sehun and Lay.\n\n📌 Source: SM Entertainment official statement (via Korean media)\n#EXO #엑소 #Chen #Baekhyun #Xiumin #EXOCBX #SMEntertainment #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2026123003284",
+    "https://www.etoday.co.kr/news/view/2666861",
+    "https://www.khan.co.kr/article/202612301050011/"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 9,
+  "song": {
+    "title": "Crown",
+    "artist": "EXO"
+  },
+  "candidate_ids": [
+    "ea8ad5c7e4cd",
+    "fe0ec7368051",
+    "49bf2d1d131a"
+  ],
+  "created_at": "2026-12-30T06:20:00Z",
+  "status": "draft"
+}

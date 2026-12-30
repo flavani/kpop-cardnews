@@ -1,0 +1,53 @@
+{
+  "id": "20261230-1505-bestie-unauthorized-distribution",
+  "news_key": "bestie-love-options-unauthorized-overseas-distribution-legal-action-dec30",
+  "group": "BESTie",
+  "category": "OFFICIAL",
+  "headline": "BESTie to take legal action over unauthorized song uploads",
+  "highlight": "BESTie",
+  "sub": "'Love Options' was put on overseas platforms without consent",
+  "photo": "https://image.starnewskorea.com/i/o-640/21/2026/12/2026123010020987321_1.jpg",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/30/news-p.v1.20261230.8b11e68e231047c6835d81c55113e600_P1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BESTie",
+  "info": {
+    "title": "What happened",
+    "rows": [
+      [
+        "Songs",
+        "'Love Options' and more"
+      ],
+      [
+        "Issue",
+        "Unauthorized overseas release"
+      ],
+      [
+        "Step 1",
+        "Kakao Ent. asked to block"
+      ],
+      [
+        "Next",
+        "Civil and criminal action"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from BESTie's side",
+  "caption": "BESTie are taking legal action after their songs were distributed overseas without permission.\n\nOn Dec 30, BESTie's side said it found that past releases, including the chart-climbing 'Love Options' (2013), were registered on major overseas music platforms without the rights holder's consent, listing an overseas distributor that was never given any rights. It has asked official distributor Kakao Entertainment to block the tracks and will check the registration path and royalty records. Depending on the findings, it plans \"all possible measures,\" including civil and criminal action.\n\n📌 Source: BESTie official statement (via Korean media)\n#BESTie #베스티 #LoveOptions #kpop #kpopnews #kpopupdate",
+  "sources": [
+    "https://sports.khan.co.kr/article/202612301023013/",
+    "https://www.starnewskorea.com/music/2026/12/30/2026123010020987321"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Love Options",
+    "artist": "BESTie"
+  },
+  "candidate_ids": [
+    "0ce9a596a88f"
+  ],
+  "created_at": "2026-12-30T06:20:00Z",
+  "status": "draft"
+}
