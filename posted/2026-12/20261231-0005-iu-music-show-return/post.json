@@ -55,8 +55,19 @@
   "candidate_ids": [
     "88533412e66f"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1678552559829911",
+    "title": "너랑 나",
+    "display_artist": "아이유(IU)"
+  },
+  "music_reason": "artist's song",
+  "media_id": "18026659493949509",
+  "permalink": "https://www.instagram.com/reel/Dhk8tHuBdQz/",
+  "published_at": "2026-12-30T15:14:29Z"
 }
