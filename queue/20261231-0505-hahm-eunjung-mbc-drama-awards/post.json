@@ -47,10 +47,7 @@
   ],
   "sensitivity": "normal",
   "hook": 5,
-  "song": {
-    "title": "Number Nine",
-    "artist": "T-ARA"
-  },
+  "song": null,
   "candidate_ids": [
     "0f195a1d92c5"
   ],
