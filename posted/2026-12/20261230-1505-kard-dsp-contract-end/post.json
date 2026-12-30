@@ -50,8 +50,19 @@
     "42ab31060ed4"
   ],
   "created_at": "2026-12-30T06:20:00Z",
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1252482222387865",
+    "title": "Good Times",
+    "display_artist": "Adam Griffith"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18158774428539584",
+  "permalink": "https://www.instagram.com/reel/DhkMbiHNiEQ/",
+  "published_at": "2026-12-30T08:12:42Z"
 }
