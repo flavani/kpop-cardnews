@@ -8,17 +8,56 @@
   "highlight": "YG",
   "sub": "A first for the agency: two rookie teams in the same year",
   "photo": "https://images.khan.co.kr/article/2026/12/30/news-p.v1.20261230.c6a5c46002e8481d91aa0c1055884566_P1.jpg",
-  "photo_alternates": ["https://cdnimage.dailian.co.kr/news/202610/news_1791956525514_1701466_m_1.jpg"],
+  "photo_alternates": [
+    "https://cdnimage.dailian.co.kr/news/202610/news_1791956525514_1701466_m_1.jpg"
+  ],
   "focus": "50% 40%",
   "credit": "Photo: YG Entertainment",
-  "info": {"title": "At a glance", "rows": [["Debut", "2027 (dates TBA)"], ["Boy group", "First since TREASURE (2020)"], ["Girl group", "First since BABYMONSTER (2024)"], ["Producer", "Yang Hyun Suk"]]},
-  "points": {"title": "What to know", "items": ["Demo recordings run through the end of 2026", "Debut dates roll out once title tracks are set", "Girl group 'NEXT MONSTER' (working title) has revealed 3 members", "TREASURE, BABYMONSTER albums also in the works"]},
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Debut",
+        "2027 (dates TBA)"
+      ],
+      [
+        "Boy group",
+        "First since TREASURE (2020)"
+      ],
+      [
+        "Girl group",
+        "First since BABYMONSTER (2024)"
+      ],
+      [
+        "Producer",
+        "Yang Hyun Suk"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Demo recordings run through the end of 2026",
+      "Debut dates roll out once title tracks are set",
+      "Girl group 'NEXT MONSTER' (working title) has revealed 3 members",
+      "TREASURE, BABYMONSTER albums also in the works"
+    ]
+  },
   "source": "Source: YG Entertainment via Korean media",
   "caption": "YG Entertainment will launch a new boy group and a new girl group in 2027 — the first time in the agency's history that two rookie teams debut in the same year.\n\nThe boy group would be YG's first since TREASURE in 2020, and the girl group its first since BABYMONSTER in 2024. Both teams are recording demos through the end of this year, and YG says debut schedules will be revealed step by step once the title tracks are confirmed. Yang Hyun Suk is overseeing production, while new albums from TREASURE and BABYMONSTER are also being prepared.\n\n📌 Source: YG Entertainment (via Korean media: Sports Kyunghyang, Ilgan Sports)\n#YG #YGEntertainment #NEXTMONSTER #TREASURE #BABYMONSTER #kpopdebut #kpop #kpopnews",
-  "sources": ["https://sports.khan.co.kr/article/202612300928003/", "https://isplus.com/article/view/isp202612300033", "https://www.topstarnews.net/news/articleView.html?idxno=16313393"],
+  "sources": [
+    "https://sports.khan.co.kr/article/202612300928003/",
+    "https://isplus.com/article/view/isp202612300033",
+    "https://www.topstarnews.net/news/articleView.html?idxno=16313393"
+  ],
   "sensitivity": "normal",
   "hook": 7,
   "song": null,
-  "candidate_ids": ["1c0a910606ba"],
-  "status": "draft"
+  "candidate_ids": [
+    "1c0a910606ba"
+  ],
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
