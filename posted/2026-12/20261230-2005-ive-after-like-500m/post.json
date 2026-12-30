@@ -49,8 +49,19 @@
   "candidate_ids": [
     "267a151fbca6"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1440136826661872",
+    "title": "Hyper Brat",
+    "display_artist": "bbox"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18116679533337935",
+  "permalink": "https://www.instagram.com/reel/Dhk130jpS3s/",
+  "published_at": "2026-12-30T14:14:46Z"
 }
