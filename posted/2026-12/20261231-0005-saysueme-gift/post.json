@@ -48,8 +48,19 @@
   "candidate_ids": [
     "944d478c107c"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1552173488815171",
+    "title": "Be Mindful (Instrumental)",
+    "display_artist": "Global Genius"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17899471536436492",
+  "permalink": "https://www.instagram.com/reel/DhlKyGARytt/",
+  "published_at": "2026-12-30T17:17:31Z"
 }
