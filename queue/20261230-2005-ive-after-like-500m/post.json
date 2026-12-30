@@ -1,0 +1,53 @@
+{
+  "id": "20261230-2005-ive-after-like-500m",
+  "created_at": "2026-12-30T11:05:00Z",
+  "news_key": "ive-after-like-spotify-500m-bang-bang-100m-dec30",
+  "group": "IVE",
+  "category": "CHART",
+  "headline": "IVE's 'After LIKE' passes 500 million Spotify streams",
+  "highlight": "IVE",
+  "sub": "Their second song to hit the mark, after 'LOVE DIVE'",
+  "photo": "https://images.khan.co.kr/article/2026/12/30/news-p.v1.20261230.d673921c8cdb41e6ae6133c44222d736_P1.png",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/30/news-p.v1.20261230.bdff4344947d4690ad5a1de6df73de5e_P1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Starship Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Song",
+        "'After LIKE' (2022)"
+      ],
+      [
+        "Milestone",
+        "500M Spotify streams"
+      ],
+      [
+        "Also",
+        "'BANG BANG' tops 100M"
+      ],
+      [
+        "Count",
+        "10th IVE song past 100M"
+      ]
+    ]
+  },
+  "source": "Source: Starship Entertainment via Korean media",
+  "caption": "IVE's 'After LIKE' has surpassed 500 million streams on Spotify.\n\nThe 2022 hit is the group's second song to reach the milestone, following 'LOVE DIVE'. At the same time, 'BANG BANG', one of the title tracks from 'REVIVE+', passed 100 million streams, making it IVE's 10th song to do so.\n\n📌 Source: Starship Entertainment (via Korean media)\n#IVE #아이브 #AfterLIKE #BANGBANG #Spotify #kpop #kpopnews",
+  "sources": [
+    "https://sports.khan.co.kr/en/article/202612301707007/",
+    "http://www.breaknews.com/1265599"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "After LIKE",
+    "artist": "IVE"
+  },
+  "candidate_ids": [
+    "267a151fbca6"
+  ],
+  "status": "draft"
+}

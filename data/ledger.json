@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-30T06:20:00Z",
+ "last_run": "2026-12-30T11:05:00Z",
  "processed": {
   "768c6256b26f": {
    "at": "2026-12-23T11:06:00Z",
@@ -2043,6 +2043,162 @@
   },
   "a9a11ae43285": {
    "at": "2026-12-30T06:20:00Z",
+   "result": "skip:excluded"
+  },
+  "328b85ee76bf": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "878f9ce98a1e": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "31b7e815e62e": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "576dcea39a52": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "f64392cc9b1b": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "fa53e808c00e": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "e494bac5ec9a": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "20261230-2005-haerin-elle-jan-cover"
+  },
+  "084ca2d6bdeb": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "20261230-2005-enhypen-sunghoon-unification-award"
+  },
+  "1ee1f347231f": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "23e04465b72a": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "bbf4ef6c0423": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "4359032a22f7": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "b889e0b302bb": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "8b1e4543494c": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "267a151fbca6": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "20261230-2005-ive-after-like-500m"
+  },
+  "cd8ce8479a39": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "790e50f1b5c5": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "576a6c18c6e3": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "20261230-2005-iu-good-girl-recipe-kbs-unfit"
+  },
+  "3c16a4895fb0": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a880827e46fb": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:duplicate"
+  },
+  "09fc356e392e": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "3fe369da59e5": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "f7b446cecd41": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "258daa19a7a6": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "273335a6e25d": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "e13fa4191a56": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:not-kpop"
+  },
+  "432a265f8293": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "80a390741f93": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "e7f66a20d7d4": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "16f203e23426": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "c9e20507ff18": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "53a033625893": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "7334365c05c8": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "0619b7195fdf": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "1b202cc2e148": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "8daba44ae262": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "04ab6b930652": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "59cfa676522e": {
+   "at": "2026-12-30T11:05:00Z",
+   "result": "skip:excluded"
+  },
+  "d2f6b31677c8": {
+   "at": "2026-12-30T11:05:00Z",
    "result": "skip:excluded"
   }
  }
