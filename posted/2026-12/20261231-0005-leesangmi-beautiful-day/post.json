@@ -57,8 +57,19 @@
   "candidate_ids": [
     "b9bbbf0812b1"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "362725189744805",
+    "title": "Way Up (feat. G7MBL3)",
+    "display_artist": "d.higgs"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18451902568177798",
+  "permalink": "https://www.instagram.com/reel/DhlDvXnpK8i/",
+  "published_at": "2026-12-30T16:15:59Z"
 }
