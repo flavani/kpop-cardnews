@@ -51,8 +51,19 @@
   "candidate_ids": [
     "04f544a7f745"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2243880519448914",
+    "title": "Monaco (Instrumental)",
+    "display_artist": "Tony Dark Eyes"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18117687221352960",
+  "permalink": "https://www.instagram.com/reel/DhlstILKZuG/",
+  "published_at": "2026-12-30T22:13:52Z"
 }
