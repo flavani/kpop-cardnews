@@ -51,8 +51,19 @@
   "candidate_ids": [
     "0f195a1d92c5"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "111592121784382",
+    "title": "You (Instrumental)",
+    "display_artist": "Tash"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17923996104495876",
+  "permalink": "https://www.instagram.com/reel/DhlelpyujeD/",
+  "published_at": "2026-12-30T20:10:30Z"
 }
