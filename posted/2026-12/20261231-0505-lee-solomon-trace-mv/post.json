@@ -27,8 +27,19 @@
   "candidate_ids": [
     "adc48fe8ee96"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1749551222900583",
+    "title": "The Lobby",
+    "display_artist": "Mark Rudin"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18160249810523739",
+  "permalink": "https://www.instagram.com/reel/DhlllzgBg2k/",
+  "published_at": "2026-12-30T21:11:44Z"
 }
