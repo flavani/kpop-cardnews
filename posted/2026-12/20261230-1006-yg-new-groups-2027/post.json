@@ -56,8 +56,19 @@
   "candidate_ids": [
     "1c0a910606ba"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "541489485587108",
+    "title": "Glamour Walk",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18101291978671895",
+  "permalink": "https://www.instagram.com/reel/DhjjSRdKKlH/",
+  "published_at": "2026-12-30T02:13:10Z"
 }
