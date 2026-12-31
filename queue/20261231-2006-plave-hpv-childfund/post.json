@@ -1,55 +1,58 @@
 {
- "id": "20261231-2006-plave-hpv-childfund",
- "created_at": "2026-12-31T11:06:00Z",
- "news_key": "plave-childfund-korea-hpv-vaccine-support-60-male-high-schoolers-dec31",
- "group": "PLAVE",
- "category": "NEWS",
- "headline": "PLAVE fund HPV vaccines for 60 high school boys",
- "highlight": "PLAVE",
- "sub": "Teamed with ChildFund Korea to cover teens left out of free shots",
- "photo": "https://www.bntnews.co.kr/data/bnt/image/2026/12/31/bnt20261231000406.png",
- "photo_alternates": [
-  "https://cdn.newstap.co.kr/news/photo/202612/341598_454490_545.jpg",
-  "https://cdn.slist.kr/news/photo/202612/793962_1210742_46.jpg"
- ],
- "focus": "50% 40%",
- "credit": "Photo: ChildFund Korea",
- "info": {
-  "title": "At a glance",
-  "rows": [
-   [
-    "Who",
-    "~60 male high schoolers"
-   ],
-   [
-    "Where",
-    "Seoul metropolitan area"
-   ],
-   [
-    "Vaccine",
-    "9-valent HPV, 3 doses"
-   ],
-   [
-    "Partner",
-    "ChildFund Korea"
-   ]
-  ]
- },
- "source": "Source: ChildFund Korea via Korean media",
- "caption": "Virtual idol group PLAVE is helping teens get vaccinated against HPV. 💙\n\nThrough a donation to child welfare organization ChildFund Korea, PLAVE is funding the full 3-dose 9-valent HPV vaccine for about 60 male high school students in the Seoul metropolitan area. Boys this age aren't covered by Korea's free national HPV program, so the support helps ease the cost.\n\n\"Getting the vaccinations you need on time as a teenager is an important foundation for healthy growth,\" ChildFund Korea said.\n\n📌 Source: ChildFund Korea, via Korean media\n#PLAVE #플레이브 #ChildFundKorea #KpopForGood #virtualidol #kpop #kpopnews",
- "sources": [
-  "https://www.newstap.co.kr/news/articleView.html?idxno=341598",
-  "https://www.slist.kr/news/articleView.html?idxno=793962",
-  "https://www.bntnews.co.kr/article/view/bnt202612310197"
- ],
- "sensitivity": "normal",
- "hook": 6,
- "song": {
-  "title": "Star Trace",
-  "artist": "PLAVE"
- },
- "candidate_ids": [
-  "a85308cc4f99"
- ],
- "status": "draft"
+  "id": "20261231-2006-plave-hpv-childfund",
+  "created_at": "2026-12-31T11:06:00Z",
+  "news_key": "plave-childfund-korea-hpv-vaccine-support-60-male-high-schoolers-dec31",
+  "group": "PLAVE",
+  "category": "NEWS",
+  "headline": "PLAVE fund HPV vaccines for 60 high school boys",
+  "highlight": "PLAVE",
+  "sub": "Teamed with ChildFund Korea to cover teens left out of free shots",
+  "photo": "https://www.bntnews.co.kr/data/bnt/image/2026/12/31/bnt20261231000406.png",
+  "photo_alternates": [
+    "https://cdn.newstap.co.kr/news/photo/202612/341598_454490_545.jpg",
+    "https://cdn.slist.kr/news/photo/202612/793962_1210742_46.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: ChildFund Korea",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Who",
+        "~60 male high schoolers"
+      ],
+      [
+        "Where",
+        "Seoul metropolitan area"
+      ],
+      [
+        "Vaccine",
+        "9-valent HPV, 3 doses"
+      ],
+      [
+        "Partner",
+        "ChildFund Korea"
+      ]
+    ]
+  },
+  "source": "Source: ChildFund Korea via Korean media",
+  "caption": "Virtual idol group PLAVE is helping teens get vaccinated against HPV. 💙\n\nThrough a donation to child welfare organization ChildFund Korea, PLAVE is funding the full 3-dose 9-valent HPV vaccine for about 60 male high school students in the Seoul metropolitan area. Boys this age aren't covered by Korea's free national HPV program, so the support helps ease the cost.\n\n\"Getting the vaccinations you need on time as a teenager is an important foundation for healthy growth,\" ChildFund Korea said.\n\n📌 Source: ChildFund Korea, via Korean media\n#PLAVE #플레이브 #ChildFundKorea #KpopForGood #virtualidol #kpop #kpopnews",
+  "sources": [
+    "https://www.newstap.co.kr/news/articleView.html?idxno=341598",
+    "https://www.slist.kr/news/articleView.html?idxno=793962",
+    "https://www.bntnews.co.kr/article/view/bnt202612310197"
+  ],
+  "sensitivity": "normal",
+  "hook": 6,
+  "song": {
+    "title": "Star Trace",
+    "artist": "PLAVE"
+  },
+  "candidate_ids": [
+    "a85308cc4f99"
+  ],
+  "status": "approved",
+  "rendered": 3,
+  "photo_used": true,
+  "approved": true
 }
