@@ -28,8 +28,19 @@
   "candidate_ids": [
     "773a5de571d5"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1140588937751449",
+    "title": "New Horizons",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18002117601028308",
+  "permalink": "https://www.instagram.com/reel/DhnoEryhdSV/",
+  "published_at": "2026-12-31T16:11:56Z"
 }
