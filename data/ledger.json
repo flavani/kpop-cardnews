@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T06:06:16Z",
+ "last_run": "2026-12-31T11:06:00Z",
  "processed": {
   "b5e47fe01a2d": {
    "at": "2026-12-24T11:12:00Z",
@@ -2087,6 +2087,134 @@
   },
   "cc6a25a62713": {
    "at": "2026-12-31T06:06:16Z",
+   "result": "skip:excluded"
+  },
+  "a85308cc4f99": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "20261231-2006-plave-hpv-childfund"
+  },
+  "86e3d872902e": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "20261231-2006-nflying-jaehyun-countdown"
+  },
+  "64c8a4d7a5da": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "b7fe27b05912": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "4054063ee855": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:duplicate"
+  },
+  "fd5a4e0b7155": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "f32a3b6fc762": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "fda66dcf083c": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "84afe8fa8966": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "7fed3a6d393f": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "56bd3b731a8d": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "614806fc7ec0": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "a55ed8235353": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "8d4397bee351": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "eaae61af468e": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "179e36996457": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:not-kpop"
+  },
+  "6d4fa942a934": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "f297ab2d842f": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "8e2805f291c5": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "6d81320e3e26": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "bd0db476539a": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "c8fbdda2db09": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "2a698c2a6373": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "7cc2b0bba4f7": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "46a8ac34a0f1": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "109ea8e5cec4": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "9ac7497ec073": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "4ea6193896c9": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "73ea01989d20": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "bd4fa7a1347a": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "61bf6c70f624": {
+   "at": "2026-12-31T11:06:00Z",
+   "result": "skip:excluded"
+  },
+  "7419b9430b45": {
+   "at": "2026-12-31T11:06:00Z",
    "result": "skip:excluded"
   }
  }
