@@ -1,0 +1,66 @@
+{
+  "id": "20261231-1505-jaehyun-stereo-tour",
+  "created_at": "2026-12-31T06:06:16Z",
+  "news_key": "nct-jaehyun-first-solo-concert-tour-no001-stereo-8-cities-mar13-2027-2nd-album-jan25",
+  "group": "NCT",
+  "category": "TOUR",
+  "headline": "NCT's JAEHYUN announces first solo concert tour",
+  "highlight": "JAEHYUN",
+  "sub": "'NO.001 : STEREO' kicks off at KSPO DOME, plus a new album Jan 25",
+  "photo": "https://image.starnewskorea.com/i/43-860/21/2026/12/2026123114073745811_1.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026123114073745811_1.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "Tour details",
+    "rows": [
+      [
+        "Tour",
+        "'JAEHYUN CONCERT NO.001 : STEREO'"
+      ],
+      [
+        "Seoul",
+        "Mar 13–14, KSPO DOME"
+      ],
+      [
+        "Shows",
+        "11 shows in 8 cities"
+      ],
+      [
+        "Tickets",
+        "Seoul via Melon Ticket, Jan 8"
+      ],
+      [
+        "Album",
+        "2nd solo album, Jan 25"
+      ]
+    ]
+  },
+  "points": {
+    "title": "Asia dates",
+    "items": [
+      "Kuala Lumpur Apr 3, Macao Apr 24",
+      "Bangkok May 1–2, Jakarta May 8",
+      "Hong Kong May 15, Tokyo May 22–23",
+      "Wraps in Kaohsiung on Jun 19"
+    ]
+  },
+  "source": "Source: Official announcement from SM Entertainment",
+  "caption": "NCT's JAEHYUN is going on his first-ever solo concert tour.\n\nSM Entertainment unveiled 'JAEHYUN CONCERT NO.001 : STEREO' on Dec 31. Under the theme 'BEYOND THE FRAME,' the tour opens at Seoul's KSPO DOME on Mar 13–14, then visits Kuala Lumpur, Macao, Bangkok, Jakarta, Hong Kong and Tokyo before closing in Kaohsiung on Jun 19 — 11 shows in 8 cities. Seoul fan club presales open Jan 6 (domestic) and Jan 7 (global), with general sales Jan 8 on Melon Ticket. Before that, his 2nd solo album arrives Jan 25.\n\n📌 Source: SM Entertainment (via Korean media)\n#JAEHYUN #NCT #재현 #NCTJAEHYUN #STEREO #NCTzen #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/en/music/2026/12/31/2026123114073745811",
+    "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "99 Degrees",
+    "artist": "JAEHYUN"
+  },
+  "candidate_ids": [
+    "fc4ee245c339"
+  ],
+  "status": "draft"
+}

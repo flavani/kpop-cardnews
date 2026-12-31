@@ -1,0 +1,54 @@
+{
+  "id": "20261231-1505-iu-yearend-donation",
+  "created_at": "2026-12-31T06:06:16Z",
+  "news_key": "iu-year-end-donation-300m-won-6-organizations-2026-total-900m-dec31",
+  "group": "IU",
+  "category": "NEWS",
+  "headline": "IU donates ₩300M to 6 charities to close out 2026",
+  "highlight": "IU",
+  "sub": "Her publicly shared giving this year now totals ₩900M",
+  "photo": "https://img.etoday.co.kr/pto_db/2026/09/20260918154902_2390427_1200_1799.jpg",
+  "photo_alternates": [
+    "https://img.etoday.co.kr/pto_db/2026/09/600/20260918154902_2390427_1200_1799.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: EDAM Entertainment",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Total",
+        "₩300M (₩50M each)"
+      ],
+      [
+        "Groups",
+        "6 charities, incl. Snail of Love"
+      ],
+      [
+        "Name",
+        "Donated as 'IUaena'"
+      ],
+      [
+        "2026",
+        "₩900M across 4 donations"
+      ]
+    ]
+  },
+  "source": "Source: IU's agency EDAM Entertainment via Korean media",
+  "caption": "IU ended 2026 with another big round of giving: ₩300 million to six organizations.\n\nHer agency EDAM Entertainment shared the donation certificates on Dec 31. Each group received ₩50 million under the name 'IUaena' (IU + her fandom UAENA), supporting 100 community children's centers, seniors living alone, people with hearing loss, homeless women, kids with cancer and patients with rare diseases. Counting Children's Day, her birthday and her debut anniversary, her publicly shared donations this year add up to ₩900 million.\n\n📌 Source: EDAM Entertainment (via Korean media)\n#IU #아이유 #UAENA #IUaena #kpop #kpopnews #kpopidol",
+  "sources": [
+    "https://www.etoday.co.kr/news/view/2667392",
+    "https://www.starnewskorea.com/star/2026/12/31/2026123113273564339"
+  ],
+  "sensitivity": "normal",
+  "hook": 7,
+  "song": {
+    "title": "Good girl recipe",
+    "artist": "IU"
+  },
+  "candidate_ids": [
+    "89992df3bb44",
+    "fec16f06ddfa"
+  ],
+  "status": "draft"
+}

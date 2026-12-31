@@ -1,0 +1,54 @@
+{
+  "id": "20261231-1505-bestie-youtube-200m",
+  "created_at": "2026-12-31T06:06:16Z",
+  "news_key": "bestie-youtube-monthly-viewers-200m-love-options-reverse-run-dec31",
+  "group": "BESTie",
+  "category": "CHART",
+  "headline": "BESTie pass 200M monthly viewers on YouTube",
+  "highlight": "BESTie",
+  "sub": "Fueled by the viral comeback of 2013 song 'Love Options'",
+  "photo": "https://image.starnewskorea.com/i/o-640/21/2026/12/2026123110011292339_1.jpg",
+  "photo_alternates": [
+    "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1027841_2059732_3834.jpg",
+    "https://image.starnewskorea.com/i/43-860/21/2026/12/2026123110011292339_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BESTie",
+  "info": {
+    "title": "By the numbers",
+    "rows": [
+      [
+        "Viewers",
+        "200M+ monthly on YouTube"
+      ],
+      [
+        "Song",
+        "'Love Options' (Oct 2013)"
+      ],
+      [
+        "Plays",
+        "180M on YouTube Music"
+      ],
+      [
+        "Short-form",
+        "About 5.7M videos"
+      ]
+    ]
+  },
+  "source": "Source: YouTube Music data via Korean media",
+  "caption": "BESTie now have more than 200 million monthly viewers on YouTube.\n\nThe milestone, reported by Korean media on Dec 31 based on YouTube Music data, comes as their 2013 track 'Love Options' keeps climbing more than a decade after release. The song passed 100 million YouTube Music plays on Nov 29 and hit 180 million about a month later, and it has been used in about 5.7 million short-form videos across TikTok, YouTube Shorts and Instagram Reels.\n\n📌 Source: YouTube Music data (via Korean media)\n#BESTie #베스티 #LoveOptions #kpop #kpopnews #kpopviral",
+  "sources": [
+    "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027841",
+    "https://www.starnewskorea.com/music/2026/12/31/2026123110011292339"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "Love Options",
+    "artist": "BESTie"
+  },
+  "candidate_ids": [
+    "4f8721a47d65"
+  ],
+  "status": "draft"
+}

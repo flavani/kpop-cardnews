@@ -1,0 +1,64 @@
+{
+  "id": "20261231-1505-bts-arirang-tour-483m",
+  "created_at": "2026-12-31T06:06:16Z",
+  "news_key": "bts-arirang-world-tour-2026-total-4-83m-77-shows-30-cities-sold-out-dec31",
+  "group": "BTS",
+  "category": "TOUR",
+  "headline": "BTS draw 4.83M fans on 'ARIRANG' tour in 2026",
+  "highlight": "BTS",
+  "sub": "All 77 shows in 30 cities sold out, from Goyang to Jakarta",
+  "photo": "https://newsimg.koreatimes.co.kr/2026/12/31/c74b3bd7-367e-45ab-856f-71e6efaea590.jpg",
+  "photo_alternates": [
+    "https://image.koreajoongangdaily.com/13048941.jpg?imageId=13048941&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026123110351610057_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: BIGHIT MUSIC",
+  "info": {
+    "title": "2026 by the numbers",
+    "rows": [
+      [
+        "Fans",
+        "About 4.83 million"
+      ],
+      [
+        "Shows",
+        "77, all sold out"
+      ],
+      [
+        "Cities",
+        "30 across 4 continents"
+      ],
+      [
+        "Run",
+        "Apr (Goyang) – Dec (Jakarta)"
+      ]
+    ]
+  },
+  "points": {
+    "title": "What to know",
+    "items": [
+      "Kuala Lumpur drew about 92,000 per show",
+      "That ties the tour's record set in Paris in July",
+      "Singapore got 4 shows, the most in one Asian city",
+      "Tour resumes in Melbourne and Sydney in February"
+    ]
+  },
+  "source": "Source: BIGHIT MUSIC via Korean media",
+  "caption": "BTS wrapped up 2026 with about 4.83 million fans at their 'ARIRANG' world tour.\n\nAccording to BIGHIT MUSIC, all 77 shows across 30 cities in Asia, North America, Europe and South America sold out, from the April kickoff in Goyang to the final 2026 shows in Jakarta on Dec 26, 27 and 29. Kuala Lumpur drew about 92,000 fans per show, matching the tour's per-show record from Paris in July. The tour picks back up in Melbourne and Sydney in February.\n\n📌 Source: BIGHIT MUSIC (via Korean media)\n#BTS #방탄소년단 #ARIRANG #BTSWorldTour #ARMY #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/en/music/2026/12/31/2026123110351610057",
+    "https://www.koreatimes.co.kr/entertainment/k-pop/20261231/bts-world-tour-draws-483-mil-fans-across-77-sold-out-shows-this-year",
+    "https://www.koreajoongangdaily.com/entertainment/bts-draws-nearly-5-million-fans-to-77-shows-during-2026-leg-of-arirang-world-tour/13048933"
+  ],
+  "sensitivity": "normal",
+  "hook": 10,
+  "song": {
+    "title": "SWIM",
+    "artist": "BTS"
+  },
+  "candidate_ids": [
+    "5e84f68afc3e"
+  ],
+  "status": "draft"
+}
