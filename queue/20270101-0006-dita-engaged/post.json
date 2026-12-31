@@ -1,0 +1,32 @@
+{
+  "id": "20270101-0006-dita-engaged",
+  "created_at": "2026-12-31T15:06:59Z",
+  "news_key": "dita-jun-curry-ahn-engagement",
+  "group": "SECRET NUMBER",
+  "category": "NEWS",
+  "headline": "Dita, ex-SECRET NUMBER member, gets engaged to Jun Curry Ahn",
+  "highlight": "Dita",
+  "sub": "She shared his proposal on Instagram: \"I'll be yours\"",
+  "photo": "https://image.koreaboo.com/2026/12/SECRET_NUMBER_Dita_Starlight_teaser_photo-1-640x960.jpg",
+  "photo_alternates": [
+    "https://image.koreaboo.com/2026/12/1bcbaff0-aa1e-11ea-bf1b-7541df8028ff_image_hires_104856-457x640.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Vine Entertainment",
+  "source": "Source: Dita's official Instagram",
+  "caption": "Former SECRET NUMBER member Dita is engaged to violinist and YouTuber Jun Curry Ahn.\n\nDita shared photos and videos of Jun's proposal on Instagram, showing off her engagement ring with the caption \"I'll be yours.\" The two went public with their relationship in August 2026. Dita left SECRET NUMBER in April 2025 and has since been active as a solo artist. Congratulations to the couple! 💍\n\n📌 Source: Dita's Instagram (@hey__deets)\n#Dita #SECRETNUMBER #시크릿넘버 #JunCurryAhn #engagement #kpop #kpopnews",
+  "sources": [
+    "https://www.koreaboo.com/news/4th-gen-idol-announces-marriage-popular-musician-romantic-engagement/",
+    "https://cnnindonesia.com/hiburan/20261231111839-234-1444763/dita-karang-dilamar-violinis-jun-curry-ahn-di-grounds-for-sculpture"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Starlight",
+    "artist": "SECRET NUMBER"
+  },
+  "candidate_ids": [
+    "773a5de571d5"
+  ],
+  "status": "draft"
+}

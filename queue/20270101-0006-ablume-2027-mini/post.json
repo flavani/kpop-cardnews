@@ -1,0 +1,58 @@
+{
+  "id": "20270101-0006-ablume-2027-mini",
+  "created_at": "2026-12-31T15:06:59Z",
+  "news_key": "ablume-2027-mini-album-comeback-announce",
+  "group": "ablume",
+  "category": "COMEBACK",
+  "headline": "ablume to return with new mini album in early 2027",
+  "highlight": "ablume",
+  "sub": "Agency apologizes to fans after a 14-month hiatus",
+  "photo": "https://image.starnewskorea.com/cdn-cgi/image/f=auto,w=1200,h=675,fit=cover,g=face,q=high,sharpen=2/21/2026/12/2026123108271075245_1.jpg",
+  "photo_alternates": [
+    "https://image.starnewskorea.com/i/og169/21/2026/12/2026123108271075245_1.jpg",
+    "https://image.starnewskorea.com/i/o-640/21/2026/12/2026123108271075245_1.jpg"
+  ],
+  "focus": "50% 40%",
+  "credit": "Photo: Massive E&C",
+  "info": {
+    "title": "At a glance",
+    "rows": [
+      [
+        "Release",
+        "First half of 2027"
+      ],
+      [
+        "Album",
+        "New mini album"
+      ],
+      [
+        "Members",
+        "Saena, Sio, Aran"
+      ],
+      [
+        "Agency",
+        "Massive E&C"
+      ],
+      [
+        "Teasers",
+        "2 holiday songs out on YouTube"
+      ]
+    ]
+  },
+  "source": "Source: Official announcement from Massive E&C, via Korean media",
+  "caption": "ablume, the trio of former FIFTY FIFTY members Saena, Sio and Aran, will return with a new mini album in the first half of 2027.\n\nTheir agency Massive E&C announced the plan on Dec 31, saying it has reorganized the production team and is working with new producers. \"We sincerely apologize to fans for not sharing enough news about ablume during that time,\" the agency said. Ahead of the album, ablume dropped two year-end greeting songs on YouTube: 'Merry Christmas, My Dear' (Dec 25) and 'Happy New Year, Happy New Days' (Dec 31).\n\n📌 Source: Massive E&C, via Korean media (STARNEWS, Sports Kyunghyang)\n#ablume #어블룸 #Saena #Sio #Aran #kpopcomeback #kpop #kpopnews",
+  "sources": [
+    "https://www.starnewskorea.com/en/music/2026/12/31/2026123108271075245",
+    "https://sports.khan.co.kr/en/article/202612311457017/"
+  ],
+  "sensitivity": "normal",
+  "hook": 5,
+  "song": {
+    "title": "ECHO",
+    "artist": "ablume"
+  },
+  "candidate_ids": [
+    "c371c6031740"
+  ],
+  "status": "draft"
+}
