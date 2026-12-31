@@ -1,74 +1,6 @@
 {
- "last_run": "2026-12-31T15:06:59Z",
+ "last_run": "2026-12-31T20:06:05Z",
  "processed": {
-  "c6e554db06ca": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "20261225-0505-rescene-mbc-prerecording-restored"
-  },
-  "f1e460634f3c": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "20261225-0505-tigerjk-yoonmirae-letmeloveyou-winter"
-  },
-  "fa371626fe4b": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:excluded"
-  },
-  "a1036459137d": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:not-kpop"
-  },
-  "f04255a95607": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:excluded"
-  },
-  "829510969fe3": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:not-kpop"
-  },
-  "0d6d2d6374f7": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:not-kpop"
-  },
-  "95a4ef23a5d6": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "ec202a8bbd51": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "2c51bc7d7978": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:excluded"
-  },
-  "26e96fee4de6": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "6d2a1251d8be": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "932d5c6a6496": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "a9112c5461fe": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "dc7560350bdc": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:duplicate"
-  },
-  "77e645e2975e": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:not-kpop"
-  },
-  "d4fe7de08743": {
-   "at": "2026-12-24T20:05:39Z",
-   "result": "skip:not-kpop"
-  },
   "8eca2a286e66": {
    "at": "2026-12-25T01:05:57Z",
    "result": "20261225-1005-jisoo-blur-album"
@@ -2191,6 +2123,142 @@
   },
   "f69474b95e01": {
    "at": "2026-12-31T15:06:59Z",
+   "result": "skip:excluded"
+  },
+  "648085c5d4d0": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "20270101-0520-riize-personal-instagram"
+  },
+  "28768f91f7f4": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "ae91b85fa19b": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "dfadc3b63e81": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "b7e3531227c2": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "5da90d8a556c": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "a8840fb0db4e": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "d39ed7ef2370": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "c2323bd6725f": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "0cab46a90920": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:not-kpop"
+  },
+  "32123b5cc181": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "aea5bac7d14e": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "5299e5df4bb7": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "d43b5f9bfee2": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "eddefbd70f04": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "f524c6268a23": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "426dd5cb40f0": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "6e438c888731": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "b596f524b12e": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "393900395bcc": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "2c569d4602dc": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "2724d4408646": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "c60ec7794025": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "e436ec067385": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "9039bf03107d": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "41df29804bd6": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "6439cf4505db": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "8c443bb82b0b": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "42e52490ab3f": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "5fed0bffb451": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "2a9d6085b79a": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "52b4dfae921d": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "f57ac5c7fe1f": {
+   "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "7a32df921aeb": {
+   "at": "2026-12-31T20:06:05Z",
    "result": "skip:excluded"
   }
  }
