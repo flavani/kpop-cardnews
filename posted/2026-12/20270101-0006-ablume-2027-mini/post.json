@@ -54,8 +54,19 @@
   "candidate_ids": [
     "c371c6031740"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "548879287364703",
+    "title": "Special Thing",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18188032483438135",
+  "permalink": "https://www.instagram.com/reel/DhnhDwLC8xW/",
+  "published_at": "2026-12-31T15:10:35Z"
 }
