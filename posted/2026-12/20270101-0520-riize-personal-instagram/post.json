@@ -50,8 +50,19 @@
   "candidate_ids": [
     "648085c5d4d0"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1540755600953104",
+    "title": "Stardust (Instrumental)",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18097475876208380",
+  "permalink": "https://www.instagram.com/reel/DhoDPp2BVRe/",
+  "published_at": "2026-12-31T20:09:19Z"
 }
