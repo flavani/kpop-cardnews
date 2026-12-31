@@ -28,8 +28,19 @@
   "candidate_ids": [
     "86e3d872902e"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2061349031006895",
+    "title": "A Grand Adventure",
+    "display_artist": "TRC Orchestral"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18185991427439400",
+  "permalink": "https://www.instagram.com/reel/DhnFhzZAWLq/",
+  "published_at": "2026-12-31T11:10:05Z"
 }
