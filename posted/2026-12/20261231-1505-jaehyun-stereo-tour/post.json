@@ -62,8 +62,19 @@
   "candidate_ids": [
     "fc4ee245c339"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1598738206851995",
+    "title": "Colors of the Rainbow",
+    "display_artist": "Brent Bourgeois"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18083651069425393",
+  "permalink": "https://www.instagram.com/reel/Dhm4PAAhuQS/",
+  "published_at": "2026-12-31T09:13:42Z"
 }
