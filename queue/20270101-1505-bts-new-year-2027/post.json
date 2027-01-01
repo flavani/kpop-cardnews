@@ -7,7 +7,7 @@
   "headline": "BTS greet ARMY with full-group 2027 New Year video",
   "highlight": "BTS",
   "sub": "\"So many moments we want to share with you in 2027\" - Jungkook",
-  "photo": "https://cdn.ize.co.kr/news/photo/202701/84085_131183_221.jpg",
+  "photo": "https://i3n.news1.kr/system/photos/2027/1/1/8291469/high.jpg",
   "photo_alternates": [
     "https://i3n.news1.kr/system/photos/2027/1/1/8291469/high.jpg",
     "https://cdn.newsbuzz.co.kr/news/photo/202701/28415_31904_300.jpg"
@@ -60,5 +60,8 @@
   "candidate_ids": [
     "104019b743a1"
   ],
-  "status": "draft"
+  "status": "approved",
+  "rendered": 4,
+  "photo_used": true,
+  "approved": true
 }
