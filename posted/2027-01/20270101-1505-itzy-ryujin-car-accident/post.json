@@ -50,8 +50,19 @@
     "71bd561a540e",
     "6cf49aac0aae"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "1549299976160614",
+    "title": "Modo Campeon (Instrumental)",
+    "display_artist": "Daza"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18053220044829421",
+  "permalink": "https://www.instagram.com/reel/DhpWDHbt6fQ/",
+  "published_at": "2027-01-01T08:12:55Z"
 }
