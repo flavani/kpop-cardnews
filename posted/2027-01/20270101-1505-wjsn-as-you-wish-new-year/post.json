@@ -29,8 +29,19 @@
   "candidate_ids": [
     "9d8dbfb998e7"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "546771675662388",
+    "title": "Catch Vibes",
+    "display_artist": "Kiri T"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "17869285779696771",
+  "permalink": "https://www.instagram.com/reel/DhpdEyjhRYf/",
+  "published_at": "2027-01-01T09:14:16Z"
 }
