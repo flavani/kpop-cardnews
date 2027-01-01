@@ -60,8 +60,19 @@
   "candidate_ids": [
     "104019b743a1"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 4,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "210125459543131",
+    "title": "Groovy Bossaland (Ciel Eckard-Lee Beats)",
+    "display_artist": "Scott Dugdale"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18110053211647610",
+  "permalink": "https://www.instagram.com/reel/DhpPAqRBp_l/",
+  "published_at": "2027-01-01T07:11:24Z"
 }
