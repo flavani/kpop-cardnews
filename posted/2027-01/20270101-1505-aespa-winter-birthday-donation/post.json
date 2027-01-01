@@ -55,8 +55,19 @@
     "f3e971e86f47",
     "4919d1add9ae"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "158209132866603",
+    "title": "Are You Ready",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18139160563772134",
+  "permalink": "https://www.instagram.com/reel/DhpH-pPSCOo/",
+  "published_at": "2027-01-01T06:09:56Z"
 }
