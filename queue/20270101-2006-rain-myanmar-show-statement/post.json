@@ -1,0 +1,60 @@
+{
+  "id": "20270101-2006-rain-myanmar-show-statement",
+  "created_at": "2027-01-01T11:06:35Z",
+  "news_key": "rain-myanmar-yangon-new-year-countdown-show-rain-company-statement-no-political-purpose-jan1-2027",
+  "group": "Rain",
+  "category": "OFFICIAL",
+  "headline": "Rain's agency on Myanmar show: 'No political purpose'",
+  "highlight": "Rain's agency",
+  "sub": "Rain Company calls the Yangon countdown a private cultural event",
+  "photo": "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.b47e837b96db4e9cb3870786b3286ed6_P1.png",
+  "photo_alternates": [
+    "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.8bb1f05991f64ca8b49d13c01a9e9e32_P1.png",
+    "https://images.khan.co.kr/article/2026/12/07/news-p.v1.20261207.25c43c626bc74d23afaaf597991ab929_P1.png"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: Rain Company",
+  "info": {
+    "title": "The statement",
+    "rows": [
+      [
+        "Show",
+        "New Year countdown, Yangon"
+      ],
+      [
+        "Date",
+        "Dec 31 (local time)"
+      ],
+      [
+        "Statement",
+        "Jan 1, Rain Company"
+      ],
+      [
+        "Stance",
+        "A private cultural event"
+      ],
+      [
+        "Why",
+        "Show was a promise to fans"
+      ]
+    ]
+  },
+  "source": "Source: Official statement from Rain Company",
+  "caption": "Rain's agency Rain Company has issued a statement after his New Year countdown performance in Yangon, Myanmar drew calls for him to cancel.\n\nIn the Jan 1 statement, the agency said the event was a private cultural event with no political purpose, and that reading it as linked to a particular country or political force simply because it was held in Myanmar \"is not true.\" It said the organizer confirmed in writing that it has no military-linked shareholders or executives, and that the artist could not cancel the stage unilaterally over unverified allegations.\n\n📌 Source: Official statement from Rain Company, via Korean media\n#Rain #비 #RainCompany #JungJiHoon #kpop #kpopnews",
+  "sources": [
+    "https://www.joynews24.com/view/9994341",
+    "https://weekly.khan.co.kr/article/202701011029001/",
+    "https://biz.heraldcorp.com/article/10984447"
+  ],
+  "sensitivity": "official_statement",
+  "hook": 5,
+  "song": {
+    "title": "FEEL IT",
+    "artist": "RAIN"
+  },
+  "candidate_ids": [
+    "bcff80b70c00",
+    "8c0076b27ddf"
+  ],
+  "status": "draft"
+}
