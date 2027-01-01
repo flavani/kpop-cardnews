@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T20:06:05Z",
+ "last_run": "2027-01-01T01:05:18Z",
  "processed": {
   "8eca2a286e66": {
    "at": "2026-12-25T01:05:57Z",
@@ -2259,6 +2259,30 @@
   },
   "7a32df921aeb": {
    "at": "2026-12-31T20:06:05Z",
+   "result": "skip:excluded"
+  },
+  "5933acf1dec9": {
+   "at": "2027-01-01T01:05:18Z",
+   "result": "skip:not-kpop"
+  },
+  "a5918a7c5904": {
+   "at": "2027-01-01T01:05:18Z",
+   "result": "skip:not-kpop"
+  },
+  "8dc2a112dc0b": {
+   "at": "2027-01-01T01:05:18Z",
+   "result": "skip:not-kpop"
+  },
+  "6faa5f1d020e": {
+   "at": "2027-01-01T01:05:18Z",
+   "result": "skip:not-kpop"
+  },
+  "36a4a1a5f53e": {
+   "at": "2027-01-01T01:05:18Z",
+   "result": "skip:duplicate"
+  },
+  "1bfbb880318a": {
+   "at": "2027-01-01T01:05:18Z",
    "result": "skip:excluded"
   }
  }
