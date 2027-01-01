@@ -55,8 +55,19 @@
   "candidate_ids": [
     "fb5f9f79fce5"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "287421804185699",
+    "title": "Skyline",
+    "display_artist": "Giulio Cercato"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18115672226247646",
+  "permalink": "https://www.instagram.com/reel/Dhqn83WBzqj/",
+  "published_at": "2027-01-01T20:08:34Z"
 }
