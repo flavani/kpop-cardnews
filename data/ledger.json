@@ -1,94 +1,6 @@
 {
- "last_run": "2027-01-01T15:04:28Z",
+ "last_run": "2027-01-01T20:05:30Z",
  "processed": {
-  "f2bf1a06093d": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "20261226-0005-oftheblue-dfs-teaser"
-  },
-  "90a7f0c2b0fd": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f0132fc218d0": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "9a8667b92115": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:duplicate"
-  },
-  "fcf02613cce2": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "b27d0d4d5725": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "a6d6f1457bc9": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:not-kpop"
-  },
-  "313361c9cce7": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f448fe891c66": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "8e82b65cf32d": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "12b852e5a867": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "21b441c30607": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "26d82f96a274": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b534cc6e3926": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f58bfa555cdc": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "23a61aefe745": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "c5b2de302020": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "d6c774f1b0e9": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "b0af54cd2ea2": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "dccb818e4e09": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "42bed7da9aca": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
-  "f7b5a6885532": {
-   "at": "2026-12-25T15:05:00Z",
-   "result": "skip:excluded"
-  },
   "1211e9869272": {
    "at": "2026-12-25T20:10:38Z",
    "result": "20261226-0520-cravity-renewal"
@@ -2344,6 +2256,110 @@
   "7d486e06c888": {
    "at": "2027-01-01T15:04:28Z",
    "result": "skip:excluded"
+  },
+  "259b73bae77a": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:not-kpop"
+  },
+  "377332ca1bba": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:not-kpop"
+  },
+  "cbd22b6ed6b8": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:not-kpop"
+  },
+  "cceebfc82fe6": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:not-kpop"
+  },
+  "ed8be0981b7f": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:not-kpop"
+  },
+  "6e1936e00c78": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:excluded"
+  },
+  "8e612b2bf593": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "fdae02ed5f51": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "bab4ae06dd76": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "6530cbb728e4": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "43e5f1f9c97c": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "24c884f45596": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "467c7e551169": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "e416417b99c0": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "b00bb689d097": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "13148e780f72": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "38ed77343cfa": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "fb5f9f79fce5": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "20270102-0510-wonderattack-debut-dear-tomorrow"
+  },
+  "955aabb40ddd": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "1b04b3f32dab": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "f8d6d2e7d952": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "e7e6c1ea78a4": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "932994ce18ec": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "cd183cc79100": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "008f6baadce3": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
+  },
+  "a52263489634": {
+   "at": "2027-01-01T20:05:30Z",
+   "result": "skip:duplicate"
   }
  }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "20270102-0510-wonderattack-debut-dear-tomorrow",
+  "created_at": "2027-01-01T20:05:30Z",
+  "news_key": "wonder-attack-debut-single-dear-tomorrow-jan4-2027",
+  "group": "WONDER ATTACK",
+  "category": "DEBUT",
+  "headline": "WONDER ATTACK debut Jan 4 with 'DEAR TOMORROW'",
+  "highlight": "WONDER ATTACK",
+  "sub": "MME's 8-member boy group drops first teaser before debut",
+  "photo": "https://i.ytimg.com/vi/sevD9jaULcY/maxresdefault.jpg",
+  "photo_alternates": [
+    "https://cdn.specialtimes.co.kr/news/photo/202612/499809_480820_3440.jpg",
+    "https://img.newspim.com/news/2026/12/22/2612220827293820.jpg"
+  ],
+  "focus": "50% 35%",
+  "credit": "Photo: 1theK / MME",
+  "info": {
+    "title": "Debut details",
+    "rows": [
+      [
+        "Release",
+        "Jan 4 (Mon), 6 PM KST"
+      ],
+      [
+        "Single",
+        "Debut single 'DEAR TOMORROW'"
+      ],
+      [
+        "Title",
+        "'Gakkaun Miraeeseo Manna'"
+      ],
+      [
+        "Members",
+        "8"
+      ],
+      [
+        "Agency",
+        "MME"
+      ]
+    ]
+  },
+  "source": "Source: MME via Korean media (Newspim, Special Times)",
+  "caption": "WONDER ATTACK are officially debuting on Jan 4 with their debut single 'DEAR TOMORROW'.\n\nThe eight-member boy group from MME (Macaroni Music Entertainment) released a teaser for the title track '가까운 미래에서 만나' (roughly \"See you in the near future\") on 1theK. The single drops Jan 4 at 6 PM KST, following their pre-debut single 'Ready To Dive' in November. The lineup: Kangsan, Sido, Junil, Loik, Yeonjun, Jaeha, Yohan and Jaehyun.\n\n📌 Source: MME, via Korean media (Newspim, Special Times)\n#WONDERATTACK #원더어택 #DEARTOMORROW #MME #kpopdebut #kpoprookies #kpop #kpopnews",
+  "sources": [
+    "https://newspim.com/news/view/20261222000146",
+    "https://www.specialtimes.co.kr/news/articleView.html?idxno=499809",
+    "https://www.youtube.com/watch?v=sevD9jaULcY"
+  ],
+  "sensitivity": "normal",
+  "hook": 4,
+  "song": {
+    "title": "Ready To Dive",
+    "artist": "WONDER ATTACK"
+  },
+  "candidate_ids": [
+    "fb5f9f79fce5"
+  ],
+  "status": "draft"
+}
