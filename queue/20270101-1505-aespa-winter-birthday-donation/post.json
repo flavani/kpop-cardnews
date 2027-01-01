@@ -1,0 +1,59 @@
+{
+  "id": "20270101-1505-aespa-winter-birthday-donation",
+  "created_at": "2027-01-01T06:06:55Z",
+  "news_key": "aespa-winter-birthday-donation-200m-won-hoguk-scholarship-samsung-hospital-jan1-2027",
+  "group": "aespa",
+  "category": "NEWS",
+  "headline": "aespa's Winter donates ₩200M on her birthday",
+  "highlight": "aespa's Winter",
+  "sub": "Half goes to soldiers' families, half in fan club MY's name",
+  "photo": "https://image.mediapen.com/news/202701/news_1148407_1798766920_m.jpg",
+  "photo_alternates": [
+    "https://image.newdaily.co.kr/site/data/img/2027/01/01/2027010150030_0.jpg"
+  ],
+  "focus": "50% 30%",
+  "credit": "Photo: SM Entertainment",
+  "info": {
+    "title": "Where it goes",
+    "rows": [
+      [
+        "Total",
+        "₩200M (Jan 1, her birthday)"
+      ],
+      [
+        "₩100M",
+        "Hoguk Scholarship Foundation"
+      ],
+      [
+        "For",
+        "Fallen and injured soldiers"
+      ],
+      [
+        "₩100M",
+        "Samsung Medical Center fund"
+      ],
+      [
+        "For",
+        "Patients in financial need"
+      ]
+    ]
+  },
+  "source": "Source: SM Entertainment via Korean media",
+  "caption": "aespa's Winter celebrated her Jan 1 birthday by donating a total of ₩200 million (about $140K) 💙\n\nAccording to SM Entertainment, she gave ₩100 million to the Hoguk Scholarship Foundation to support soldiers who died or were injured on duty, a cause close to her as someone from a military family. Another ₩100 million went to Samsung Medical Center's Patient Happiness Fund in the name of aespa's fan club MY, to help patients struggling with medical bills.\n\nThis follows the ₩200 million she donated last March to UNICEF Korea and the same hospital fund.\n\n📌 Source: SM Entertainment, via Korean media\n#aespa #WINTER #윈터 #에스파 #HappyWinterDay #MY #kpop #kpopnews",
+  "sources": [
+    "https://www.tenasia.co.kr/article/2027010148134",
+    "https://www.mediapen.com/news/view/1148407",
+    "https://biz.newdaily.co.kr/site/data/html/2027/01/01/2027010150030.html"
+  ],
+  "sensitivity": "normal",
+  "hook": 8,
+  "song": {
+    "title": "LEMONADE",
+    "artist": "aespa"
+  },
+  "candidate_ids": [
+    "f3e971e86f47",
+    "4919d1add9ae"
+  ],
+  "status": "draft"
+}

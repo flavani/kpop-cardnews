@@ -1,46 +1,6 @@
 {
- "last_run": "2027-01-01T01:05:18Z",
+ "last_run": "2027-01-01T06:06:55Z",
  "processed": {
-  "8eca2a286e66": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "20261225-1005-jisoo-blur-album"
-  },
-  "cd365939e959": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "20261225-1005-katseye-animal-200m"
-  },
-  "07f08be89a08": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "20261225-1005-cortis-redred-100m"
-  },
-  "ae352633a033": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "20261225-1005-kimminwool-why-us-mv"
-  },
-  "df45ce346ea0": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "skip:not-kpop"
-  },
-  "ef41ed292887": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "skip:not-kpop"
-  },
-  "4ac3ae3e78f2": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "skip:not-kpop"
-  },
-  "d873d8113b6d": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "skip:excluded"
-  },
-  "e396d081ef59": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "skip:excluded"
-  },
-  "0c3cf2fd9f18": {
-   "at": "2026-12-25T01:05:57Z",
-   "result": "skip:excluded"
-  },
   "12544016f6eb": {
    "at": "2026-12-25T06:07:00Z",
    "result": "20261225-1510-misamo-live-tour-2027"
@@ -2283,6 +2243,62 @@
   },
   "1bfbb880318a": {
    "at": "2027-01-01T01:05:18Z",
+   "result": "skip:excluded"
+  },
+  "104019b743a1": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "20270101-1505-bts-new-year-2027"
+  },
+  "f3e971e86f47": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "20270101-1505-aespa-winter-birthday-donation"
+  },
+  "4919d1add9ae": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "20270101-1505-aespa-winter-birthday-donation"
+  },
+  "71bd561a540e": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "20270101-1505-itzy-ryujin-car-accident"
+  },
+  "6cf49aac0aae": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "20270101-1505-itzy-ryujin-car-accident"
+  },
+  "9d8dbfb998e7": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "20270101-1505-wjsn-as-you-wish-new-year"
+  },
+  "34a818d2b2de": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "610d8684ebd8": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "27a7975fe6b4": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "045a285e7596": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "1eec0e081429": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "5bebe042903d": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "6d1d029925ed": {
+   "at": "2027-01-01T06:06:55Z",
+   "result": "skip:not-kpop"
+  },
+  "305aee5beec4": {
+   "at": "2027-01-01T06:06:55Z",
    "result": "skip:excluded"
   }
  }
