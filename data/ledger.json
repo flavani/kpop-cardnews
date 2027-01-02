@@ -1,90 +1,6 @@
 {
- "last_run": "2027-01-02T11:04:36Z",
+ "last_run": "2027-01-02T15:05:07Z",
  "processed": {
-  "c9938de5fdaf": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "20261226-2007-skz-the-seasons-xmas"
-  },
-  "a07c55dc586e": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "20261226-2007-skz-the-seasons-xmas"
-  },
-  "3a9ea88135fb": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "20261226-2007-bts-singer-brand-rep-dec"
-  },
-  "bc45899810e5": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:excluded"
-  },
-  "9bc186d1d2a0": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:not-kpop"
-  },
-  "9923f3b91be5": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:not-kpop"
-  },
-  "c7534d30d153": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:not-kpop"
-  },
-  "5d8e70a33788": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:not-kpop"
-  },
-  "a0e75b3dc22b": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "8d165237aee5": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "bcb05bcb34a1": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "0d4205576738": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "2893214aae23": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "c952492de98b": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "f7c6b3a21918": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "351c66b856c1": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "5577a95fde64": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "fcddbd92bcfa": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "3d05e211a8c5": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "f227de52ccae": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
-  "91f016ea129a": {
-   "at": "2026-12-26T11:07:07Z",
-   "result": "skip:duplicate"
-  },
   "de09775b1972": {
    "at": "2026-12-26T15:05:41Z",
    "result": "20261227-0010-lisa-biseojin-las-vegas"
@@ -2412,6 +2328,18 @@
   "2ab133ce405d": {
    "at": "2027-01-02T11:04:36Z",
    "result": "skip:duplicate"
+  },
+  "58fde12cb1ce": {
+   "at": "2027-01-02T15:05:07Z",
+   "result": "20270103-0005-leeknow-phoneme-mvteaser"
+  },
+  "e4f1fe9a98fb": {
+   "at": "2027-01-02T15:05:07Z",
+   "result": "skip:excluded"
+  },
+  "c09b65725e15": {
+   "at": "2027-01-02T15:05:07Z",
+   "result": "skip:not-kpop"
   }
  }
 }
