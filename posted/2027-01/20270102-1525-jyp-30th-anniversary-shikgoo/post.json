@@ -50,8 +50,19 @@
   "candidate_ids": [
     "03f0c9dc94be"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 3,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "4003093963296771",
+    "title": "Euphoria Rave (Instrumental)",
+    "display_artist": "bbox"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18097144427231176",
+  "permalink": "https://www.instagram.com/reel/Dhr6t8qqcHO/",
+  "published_at": "2027-01-02T08:11:44Z"
 }
