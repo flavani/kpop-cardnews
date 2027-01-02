@@ -29,8 +29,19 @@
   "candidate_ids": [
     "0eed8fff0611"
   ],
-  "status": "approved",
+  "status": "published",
   "rendered": 2,
   "photo_used": true,
-  "approved": true
+  "approved": true,
+  "format": "reel",
+  "video_sent_as": "video_url",
+  "music": {
+    "audio_id": "2453139431847057",
+    "title": "Party On Aisle 3",
+    "display_artist": "Lightbox Music"
+  },
+  "music_reason": "artist not in Instagram's API catalog; upbeat catalog track instead",
+  "media_id": "18184751101451234",
+  "permalink": "https://www.instagram.com/reel/DhrzsY2sBso/",
+  "published_at": "2027-01-02T07:10:25Z"
 }
